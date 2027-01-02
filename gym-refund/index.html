@@ -1,0 +1,2068 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>헬스장·필라테스·PT 중도해지 환불 정산기 &amp; 폐업 할부항변권 판별기</title>
+<meta name="description" content="헬스장·요가·필라테스·PT 중도해지 환불액을 체육시설법 시행령 별표 3의2와 2026년 12월 31일 시행 소비자분쟁해결기준에 따라 정산서로 계산합니다. 센터가 할인 전 정상가를 주장할 때 차액 비교, 3영업일 반환 기한·연 15% 지연이자, 폐업·먹튀 시 신용카드 할부항변권(20만 원·3개월) 판별과 카드사·1372 문안 복사까지 무료로 제공합니다.">
+</head>
+<body class="grf-standalone">
+<style id="grf-style">
+/* ===== Scoped styles: every selector lives under #grf-app ===== */
+body.grf-standalone { margin: 0; padding: 0; background: #F6F7F8; }
+#grf-app {
+  --grf-canvas: #F6F7F8;
+  --grf-paper: #FFFFFF;
+  --grf-ink: #111827;
+  --grf-ink2: #4B5563;
+  --grf-ink3: #6B7280;
+  --grf-line: #E5E7EB;
+  --grf-line2: #D1D5DB;
+  --grf-fill: #F3F4F6;
+  --grf-accent: #0F5C4D;
+  --grf-accent-deep: #0B463A;
+  --grf-accent-soft: #EAF2EF;
+  --grf-accent-line: #BFD8D1;
+  --grf-red: #B42318;
+  --grf-red-soft: #FDF2F1;
+  --grf-red-line: #F2C6C1;
+  --grf-bar-used: #94A3B8;
+  --grf-bar-bonus: #6FA898;
+  --grf-pad: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.55;
+  letter-spacing: -0.005em;
+  color: var(--grf-ink);
+  background: var(--grf-canvas);
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 var(--grf-pad) 56px;
+  box-sizing: border-box;
+  text-align: left;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: rgba(15, 92, 77, .10);
+}
+#grf-app *, #grf-app *::before, #grf-app *::after { box-sizing: border-box; }
+#grf-app h1, #grf-app h2, #grf-app h3, #grf-app h4, #grf-app p, #grf-app ul, #grf-app ol, #grf-app li, #grf-app fieldset, #grf-app legend, #grf-app dl, #grf-app dt, #grf-app dd { margin: 0; }
+#grf-app button { font-family: inherit; }
+#grf-app [hidden] { display: none !important; }
+#grf-app a { color: inherit; overflow-wrap: anywhere; }
+#grf-app .grf-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+#grf-app .grf-num { font-variant-numeric: tabular-nums; }
+
+/* ---------- Masthead ---------- */
+#grf-app .grf-masthead { padding: 44px 0 26px; border-bottom: 1px solid var(--grf-line2); }
+#grf-app .grf-kicker { display: flex; align-items: center; gap: 10px; font-size: 12px; font-weight: 700; letter-spacing: .08em; color: var(--grf-accent); margin-bottom: 14px; }
+#grf-app .grf-kicker::before { content: ""; display: inline-block; width: 22px; height: 2px; background: var(--grf-accent); }
+#grf-app .grf-masthead h1 { font-size: 38px; line-height: 1.22; font-weight: 800; letter-spacing: -0.035em; color: var(--grf-ink); word-break: keep-all; overflow-wrap: anywhere; margin: 0 0 14px; max-width: 780px; }
+#grf-app .grf-lede { font-size: 15.5px; line-height: 1.65; color: var(--grf-ink2); max-width: 720px; word-break: keep-all; overflow-wrap: anywhere; }
+#grf-app .grf-lede strong { color: var(--grf-ink); font-weight: 700; }
+#grf-app .grf-meta-line { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--grf-line); display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 12.5px; color: var(--grf-ink3); line-height: 1.55; }
+#grf-app .grf-meta-line b { font-weight: 600; color: var(--grf-ink2); }
+
+/* ---------- Tabs ---------- */
+#grf-app .grf-tabs { position: sticky; top: 0; z-index: 30; display: flex; gap: 30px; margin: 0 calc(var(--grf-pad) * -1); padding: 0 var(--grf-pad); background: var(--grf-canvas); border-bottom: 1px solid var(--grf-line); }
+#grf-app .grf-tab { display: inline-flex; align-items: baseline; gap: 8px; margin-bottom: -1px; padding: 17px 2px 14px; border: 0; border-bottom: 2px solid transparent; background: none; font-size: 15px; font-weight: 700; color: var(--grf-ink3); cursor: pointer; white-space: nowrap; transition: color .12s, border-color .12s; }
+#grf-app .grf-tab:hover { color: var(--grf-ink2); }
+#grf-app .grf-tab[aria-selected="true"] { color: var(--grf-ink); border-bottom-color: var(--grf-accent); }
+#grf-app .grf-tab:focus-visible { outline: 2px solid var(--grf-accent); outline-offset: 3px; border-radius: 3px; }
+#grf-app .grf-tab-no { font-size: 11.5px; font-weight: 700; letter-spacing: .08em; font-variant-numeric: tabular-nums; opacity: .75; }
+#grf-app .grf-panel { padding-top: 30px; }
+#grf-app .grf-panel-head { margin-bottom: 26px; }
+#grf-app .grf-panel-head h2 { font-size: 21px; font-weight: 800; letter-spacing: -0.02em; color: var(--grf-ink); margin-bottom: 5px; word-break: keep-all; }
+#grf-app .grf-panel-head p { font-size: 13.5px; color: var(--grf-ink2); line-height: 1.6; max-width: 640px; word-break: keep-all; overflow-wrap: anywhere; }
+
+/* ---------- Layout ---------- */
+#grf-app .grf-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 30px; }
+#grf-app .grf-col-main { min-width: 0; }
+#grf-app .grf-aside { min-width: 0; }
+
+/* ---------- Form blocks ---------- */
+#grf-app .grf-block { padding: 24px 0 26px; border-top: 1px solid var(--grf-line); }
+#grf-app .grf-block-first { border-top: 0; padding-top: 0; }
+#grf-app .grf-block-title { display: flex; align-items: baseline; gap: 10px; font-size: 16px; font-weight: 800; letter-spacing: -0.015em; color: var(--grf-ink); margin: 0 0 16px; line-height: 1.4; }
+#grf-app .grf-block-no { font-size: 11.5px; font-weight: 700; letter-spacing: .08em; color: var(--grf-accent); font-variant-numeric: tabular-nums; }
+#grf-app .grf-block-desc { margin: -8px 0 16px; font-size: 13px; color: var(--grf-ink2); line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
+#grf-app .grf-field { margin-bottom: 18px; }
+#grf-app .grf-field:last-child { margin-bottom: 0; }
+#grf-app .grf-label { display: block; font-size: 13px; font-weight: 600; color: var(--grf-ink2); margin-bottom: 7px; line-height: 1.4; }
+#grf-app .grf-tag { font-size: 11.5px; font-weight: 500; color: var(--grf-ink3); margin-left: 5px; }
+#grf-app .grf-sub-label { display: block; font-size: 12.5px; font-weight: 600; color: var(--grf-ink2); margin-bottom: 6px; }
+#grf-app .grf-input { display: block; width: 100%; max-width: 100%; height: 48px; padding: 0 13px; border: 1px solid var(--grf-line2); border-radius: 6px; background: #FFFFFF; font-family: inherit; font-size: 16px; line-height: 1.4; color: var(--grf-ink); font-variant-numeric: tabular-nums; -webkit-appearance: none; appearance: none; transition: border-color .12s, box-shadow .12s; }
+#grf-app select.grf-input { -webkit-appearance: menulist; appearance: menulist; padding-right: 8px; }
+#grf-app .grf-input::placeholder { color: #9CA3AF; }
+#grf-app .grf-input:hover { border-color: #9CA3AF; }
+#grf-app .grf-input:focus { outline: none; border-color: var(--grf-accent); box-shadow: 0 0 0 3px rgba(15, 92, 77, .18); }
+#grf-app .grf-input.grf-invalid { border-color: var(--grf-red); box-shadow: 0 0 0 3px rgba(180, 35, 24, .10); }
+#grf-app .grf-unit-wrap { position: relative; }
+#grf-app .grf-input.grf-has-unit { padding-right: 36px; }
+#grf-app .grf-unit { position: absolute; right: 13px; top: 50%; transform: translateY(-50%); font-size: 13.5px; color: var(--grf-ink3); pointer-events: none; }
+#grf-app .grf-help { margin: 6px 0 0; font-size: 12.5px; color: var(--grf-ink3); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+#grf-app .grf-err { display: none; margin: 6px 0 0; font-size: 12.5px; font-weight: 600; color: var(--grf-red); line-height: 1.45; }
+#grf-app .grf-err.grf-show { display: block; }
+#grf-app .grf-grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+
+/* ---------- Segmented control ---------- */
+#grf-app .grf-seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; border: 1px solid var(--grf-line2); border-radius: 6px; overflow: hidden; background: #FFFFFF; }
+#grf-app .grf-seg label { position: relative; display: flex; align-items: center; justify-content: center; min-height: 46px; padding: 8px 6px; border-left: 1px solid var(--grf-line); font-size: 13.5px; font-weight: 600; line-height: 1.3; color: var(--grf-ink2); text-align: center; cursor: pointer; transition: background .12s, color .12s; word-break: keep-all; }
+#grf-app .grf-seg label:first-child { border-left: 0; }
+#grf-app .grf-seg label:hover { background: var(--grf-fill); }
+#grf-app .grf-seg input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
+#grf-app .grf-seg label:has(input:checked) { background: var(--grf-ink); color: #FFFFFF; }
+#grf-app .grf-seg label:has(input:focus-visible) { outline: 2px solid var(--grf-accent); outline-offset: -3px; }
+#grf-app .grf-seg-note { margin: 8px 0 0; font-size: 12.5px; color: var(--grf-ink2); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+#grf-app .grf-seg-note b { color: var(--grf-ink); font-weight: 700; }
+
+/* ---------- Choice rows (radio / checkbox) ---------- */
+#grf-app .grf-choice { position: relative; display: flex; align-items: flex-start; gap: 11px; min-height: 52px; padding: 12px 13px; margin-bottom: 8px; border: 1px solid var(--grf-line2); border-radius: 6px; background: #FFFFFF; cursor: pointer; transition: border-color .12s, background .12s; }
+#grf-app .grf-choice:last-child { margin-bottom: 0; }
+#grf-app .grf-choice:hover { border-color: #9CA3AF; }
+#grf-app .grf-choice input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
+#grf-app .grf-radio-ui { flex: none; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid #9CA3AF; border-radius: 50%; background: #FFFFFF; position: relative; transition: border-color .12s; }
+#grf-app .grf-check-ui { flex: none; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid #9CA3AF; border-radius: 4px; background: #FFFFFF; position: relative; transition: background .12s, border-color .12s; }
+#grf-app .grf-choice input:checked + .grf-radio-ui { border-color: var(--grf-accent); }
+#grf-app .grf-choice input:checked + .grf-radio-ui::after { content: ""; position: absolute; left: 4px; top: 4px; width: 9px; height: 9px; border-radius: 50%; background: var(--grf-accent); }
+#grf-app .grf-choice input:checked + .grf-check-ui { background: var(--grf-accent); border-color: var(--grf-accent); }
+#grf-app .grf-choice input:checked + .grf-check-ui::after { content: ""; position: absolute; left: 6px; top: 2px; width: 4px; height: 9px; border: solid #FFFFFF; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+#grf-app .grf-choice input:focus-visible + .grf-radio-ui, #grf-app .grf-choice input:focus-visible + .grf-check-ui { outline: 2px solid var(--grf-accent); outline-offset: 2px; }
+#grf-app .grf-choice:has(input:checked) { border-color: var(--grf-accent); background: #F7FAF9; }
+#grf-app .grf-choice:has(input:focus-visible) { outline: 2px solid var(--grf-accent); outline-offset: 2px; }
+#grf-app .grf-choice-text { flex: 1; min-width: 0; font-size: 14.5px; line-height: 1.45; color: var(--grf-ink); }
+#grf-app .grf-choice-text b { font-weight: 700; }
+#grf-app .grf-choice-text small { display: block; margin-top: 3px; font-size: 12.5px; font-weight: 400; color: var(--grf-ink3); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; }
+
+/* ---------- Notes list ---------- */
+#grf-app .grf-notes { list-style: none; padding: 0; margin: 0; }
+#grf-app .grf-notes li { position: relative; padding: 8px 0 8px 14px; border-top: 1px solid var(--grf-line); font-size: 13px; line-height: 1.6; color: var(--grf-ink2); word-break: keep-all; overflow-wrap: anywhere; }
+#grf-app .grf-notes li:first-child { border-top: 0; padding-top: 2px; }
+#grf-app .grf-notes li::before { content: ""; position: absolute; left: 0; top: 16px; width: 4px; height: 4px; background: var(--grf-ink3); }
+#grf-app .grf-notes li:first-child::before { top: 10px; }
+#grf-app .grf-notes b { color: var(--grf-ink); font-weight: 700; }
+
+/* ---------- Statement (정산서) ---------- */
+#grf-app .grf-statement { background: var(--grf-paper); border: 1px solid var(--grf-line2); border-top: 3px solid var(--grf-accent); border-radius: 8px; overflow: hidden; }
+#grf-app .grf-stmt-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; padding: 16px 18px 13px; border-bottom: 1px solid var(--grf-line); }
+#grf-app .grf-stmt-kicker { font-size: 11.5px; font-weight: 700; letter-spacing: .08em; color: var(--grf-accent); }
+#grf-app .grf-stmt-sub { margin-top: 3px; font-size: 13px; color: var(--grf-ink2); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; }
+#grf-app .grf-stmt-tag { flex: none; font-size: 11.5px; color: var(--grf-ink3); border: 1px solid var(--grf-line); border-radius: 4px; padding: 2px 6px; white-space: nowrap; }
+#grf-app .grf-stmt-rows { padding: 4px 18px 0; }
+#grf-app .grf-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--grf-line); font-size: 13.5px; color: var(--grf-ink2); line-height: 1.45; }
+#grf-app .grf-row:last-child { border-bottom: 0; }
+#grf-app .grf-row span:first-child { min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
+#grf-app .grf-row b { font-weight: 600; color: var(--grf-ink); font-variant-numeric: tabular-nums; white-space: nowrap; }
+#grf-app .grf-row b.grf-neg { color: var(--grf-red); }
+#grf-app .grf-row b.grf-pos { color: var(--grf-accent); }
+#grf-app .grf-row b.grf-zero { color: var(--grf-ink3); }
+#grf-app .grf-total { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 15px 18px 14px; border-top: 1px solid var(--grf-ink); background: #FAFAFA; }
+#grf-app .grf-total-label { font-size: 14px; font-weight: 700; color: var(--grf-ink); }
+#grf-app .grf-total-value { font-size: 29px; font-weight: 800; letter-spacing: -0.025em; color: var(--grf-accent); font-variant-numeric: tabular-nums; white-space: nowrap; line-height: 1.15; }
+#grf-app .grf-total-value.grf-zero { color: var(--grf-ink3); }
+#grf-app .grf-ratio { padding: 14px 18px 4px; }
+#grf-app .grf-bar { display: flex; width: 100%; height: 8px; background: var(--grf-fill); overflow: hidden; border-radius: 2px; }
+#grf-app .grf-bar span { display: block; height: 100%; width: 0%; transition: width .22s ease; }
+#grf-app .grf-bar .grf-b-used { background: var(--grf-bar-used); }
+#grf-app .grf-bar .grf-b-pen { background: var(--grf-red); }
+#grf-app .grf-bar .grf-b-bonus { background: var(--grf-bar-bonus); }
+#grf-app .grf-bar .grf-b-refund { background: var(--grf-accent); }
+#grf-app .grf-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 8px; font-size: 11.5px; color: var(--grf-ink3); line-height: 1.45; }
+#grf-app .grf-legend span { display: inline-flex; align-items: center; gap: 5px; }
+#grf-app .grf-dot { display: inline-block; width: 8px; height: 8px; border-radius: 1px; }
+#grf-app .grf-dot-used { background: var(--grf-bar-used); }
+#grf-app .grf-dot-pen { background: var(--grf-red); }
+#grf-app .grf-dot-bonus { background: var(--grf-bar-bonus); }
+#grf-app .grf-dot-refund { background: var(--grf-accent); }
+#grf-app .grf-formula { margin: 0; padding: 8px 18px 14px; font-size: 12.5px; color: var(--grf-ink2); line-height: 1.55; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+#grf-app .grf-stmt-foot { padding: 10px 18px 12px; border-top: 1px solid var(--grf-line); background: #FCFCFC; font-size: 11.5px; color: var(--grf-ink3); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+
+/* ---------- Side cards ---------- */
+#grf-app .grf-card { background: var(--grf-paper); border: 1px solid var(--grf-line); border-radius: 8px; padding: 16px 18px 16px; margin-top: 14px; }
+#grf-app .grf-card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 10px; }
+#grf-app .grf-card-title { font-size: 13px; font-weight: 800; letter-spacing: -0.005em; color: var(--grf-ink); }
+#grf-app .grf-card-title span { font-weight: 500; color: var(--grf-ink3); margin-left: 6px; }
+#grf-app .grf-muted { font-size: 12.5px; color: var(--grf-ink3); line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
+
+/* Normal price compare */
+#grf-app .grf-vs { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--grf-line); border-radius: 6px; overflow: hidden; }
+#grf-app .grf-vs-cell { padding: 11px 12px 12px; background: #FFFFFF; min-width: 0; }
+#grf-app .grf-vs-cell + .grf-vs-cell { border-left: 1px solid var(--grf-line); }
+#grf-app .grf-vs-label { display: block; font-size: 11.5px; font-weight: 600; color: var(--grf-ink3); margin-bottom: 4px; line-height: 1.35; }
+#grf-app .grf-vs-cell b { font-size: 18px; font-weight: 800; letter-spacing: -0.02em; color: var(--grf-ink); font-variant-numeric: tabular-nums; white-space: nowrap; display: block; line-height: 1.25; }
+#grf-app .grf-vs-claim b { color: var(--grf-ink2); }
+#grf-app .grf-vs-claim.grf-vs-loss b { color: var(--grf-red); }
+#grf-app .grf-vs-diff { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 3px 10px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--grf-line); }
+#grf-app .grf-vs-diff-label { font-size: 12.5px; color: var(--grf-ink2); font-weight: 600; }
+#grf-app .grf-vs-diff-label em { font-style: normal; font-weight: 800; font-size: 15px; margin-left: 4px; font-variant-numeric: tabular-nums; }
+#grf-app .grf-diff-pos { color: var(--grf-red); }
+#grf-app .grf-diff-neg { color: var(--grf-accent); }
+#grf-app .grf-diff-zero { color: var(--grf-ink3); }
+#grf-app .grf-vs-note { font-size: 11.5px; color: var(--grf-ink3); font-variant-numeric: tabular-nums; }
+#grf-app .grf-vs-detail { margin: 8px 0 0; font-size: 12.5px; color: var(--grf-ink2); line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
+#grf-app .grf-warnline { margin: 8px 0 0; padding: 8px 10px; border-left: 2px solid var(--grf-red); background: var(--grf-red-soft); font-size: 12px; color: #7A1A12; line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+
+/* Deadline */
+#grf-app .grf-dl-rows { margin: 0; }
+#grf-app .grf-dl-row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px solid var(--grf-line); font-size: 13px; color: var(--grf-ink2); }
+#grf-app .grf-dl-row:first-child { border-top: 0; padding-top: 2px; }
+#grf-app .grf-dl-row dt { min-width: 0; }
+#grf-app .grf-dl-row dd { font-weight: 700; color: var(--grf-ink); font-variant-numeric: tabular-nums; text-align: right; }
+#grf-app .grf-dl-row dd.grf-ontime { color: var(--grf-accent); }
+#grf-app .grf-dl-row dd.grf-overdue { color: var(--grf-red); }
+#grf-app .grf-dl-row dd.grf-neutral { color: var(--grf-ink3); font-weight: 600; }
+
+/* ---------- Verdict (tab 2) ---------- */
+#grf-app .grf-verdict { padding: 15px 16px 14px; border: 1px solid var(--grf-line2); border-left-width: 3px; border-radius: 6px; background: #FAFAFA; }
+#grf-app .grf-verdict-title { display: flex; align-items: flex-start; gap: 9px; font-size: 16.5px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.4; color: var(--grf-ink); word-break: keep-all; overflow-wrap: anywhere; }
+#grf-app .grf-vmark { flex: none; width: 18px; height: 18px; margin-top: 2px; }
+#grf-app .grf-verdict-detail { margin: 6px 0 0; font-size: 13px; line-height: 1.6; color: var(--grf-ink2); word-break: keep-all; overflow-wrap: anywhere; }
+#grf-app .grf-v-eligible { background: var(--grf-accent-soft); border-color: var(--grf-accent-line); border-left-color: var(--grf-accent); }
+#grf-app .grf-v-eligible .grf-verdict-title { color: var(--grf-accent-deep); }
+#grf-app .grf-v-no { background: var(--grf-red-soft); border-color: var(--grf-red-line); border-left-color: var(--grf-red); }
+#grf-app .grf-v-no .grf-verdict-title { color: #8F1D14; }
+#grf-app .grf-v-wait .grf-vmark { display: none; }
+#grf-app .grf-v-wait { border-left-color: var(--grf-line2); }
+#grf-app .grf-v-ban { background: #FBF8F1; border-color: #EAD9B0; border-left-color: #B07A12; }
+#grf-app .grf-v-ban .grf-verdict-title { color: #7A5208; }
+
+#grf-app .grf-stats { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--grf-line); border-radius: 6px; overflow: hidden; margin-top: 12px; background: #FFFFFF; }
+#grf-app .grf-stat { padding: 11px 12px 12px; min-width: 0; }
+#grf-app .grf-stat + .grf-stat { border-left: 1px solid var(--grf-line); }
+#grf-app .grf-stat-label { font-size: 11.5px; font-weight: 600; color: var(--grf-ink3); line-height: 1.35; }
+#grf-app .grf-stat-value { margin-top: 3px; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; color: var(--grf-ink); font-variant-numeric: tabular-nums; line-height: 1.25; white-space: nowrap; }
+#grf-app .grf-stat-value.grf-zero { color: var(--grf-ink3); }
+#grf-app .grf-stat-sub { margin-top: 3px; font-size: 11.5px; color: var(--grf-ink3); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+
+#grf-app .grf-issues { list-style: none; margin: 12px 0 0; padding: 0; }
+#grf-app .grf-issue { position: relative; padding: 9px 0 9px 14px; border-top: 1px solid var(--grf-line); font-size: 12.5px; line-height: 1.6; color: var(--grf-ink2); word-break: keep-all; overflow-wrap: anywhere; }
+#grf-app .grf-issue::before { content: ""; position: absolute; left: 0; top: 15px; width: 6px; height: 6px; border-radius: 50%; background: var(--grf-ink3); }
+#grf-app .grf-issue-good::before { background: var(--grf-accent); }
+#grf-app .grf-issue-warn::before { background: var(--grf-red); }
+#grf-app .grf-issue-info::before { background: var(--grf-ink3); }
+#grf-app .grf-issue b { color: var(--grf-ink); font-weight: 700; }
+
+#grf-app .grf-steps { list-style: none; margin: 0; padding: 0; counter-reset: grfstep; }
+#grf-app .grf-step { position: relative; padding: 10px 0 10px 30px; border-top: 1px solid var(--grf-line); counter-increment: grfstep; font-size: 12.5px; line-height: 1.55; color: var(--grf-ink2); word-break: keep-all; overflow-wrap: anywhere; }
+#grf-app .grf-step:first-child { border-top: 0; padding-top: 2px; }
+#grf-app .grf-step::before { content: counter(grfstep); position: absolute; left: 0; top: 9px; width: 20px; height: 20px; border: 1px solid var(--grf-line2); border-radius: 50%; font-size: 11px; font-weight: 700; color: var(--grf-ink2); display: flex; align-items: center; justify-content: center; line-height: 1; font-variant-numeric: tabular-nums; }
+#grf-app .grf-step:first-child::before { top: 1px; }
+#grf-app .grf-step b { display: block; color: var(--grf-ink); font-weight: 700; }
+
+/* ---------- Letters ---------- */
+#grf-app .grf-letters { margin-top: 34px; padding-top: 24px; border-top: 1px solid var(--grf-line2); }
+#grf-app .grf-letters-head { margin-bottom: 16px; }
+#grf-app .grf-letters-head h3 { display: flex; align-items: baseline; gap: 10px; font-size: 16px; font-weight: 800; letter-spacing: -0.015em; color: var(--grf-ink); margin-bottom: 4px; }
+#grf-app .grf-letters-head h3 span { font-size: 11.5px; font-weight: 700; letter-spacing: .08em; color: var(--grf-accent); }
+#grf-app .grf-letters-head p { font-size: 13px; color: var(--grf-ink2); line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
+#grf-app .grf-letter-fields { display: grid; grid-template-columns: 1fr; gap: 0 14px; margin-bottom: 4px; }
+#grf-app .grf-ltabs { display: flex; flex-wrap: wrap; gap: 0 22px; border-bottom: 1px solid var(--grf-line); margin-top: 6px; }
+#grf-app .grf-ltab { position: relative; margin-bottom: -1px; padding: 13px 0 11px; border: 0; border-bottom: 2px solid transparent; background: none; font-size: 13.5px; font-weight: 700; color: var(--grf-ink3); cursor: pointer; line-height: 1.35; text-align: left; }
+#grf-app .grf-ltab:hover { color: var(--grf-ink2); }
+#grf-app .grf-ltab[aria-selected="true"] { color: var(--grf-ink); border-bottom-color: var(--grf-accent); }
+#grf-app .grf-ltab:focus-visible { outline: 2px solid var(--grf-accent); outline-offset: 3px; border-radius: 3px; }
+#grf-app .grf-larea-wrap { position: relative; margin-top: 14px; }
+#grf-app .grf-letter-area { display: block; width: 100%; min-height: 380px; padding: 16px 16px; border: 1px solid var(--grf-line2); border-radius: 6px; background: #FFFFFF; font-family: inherit; font-size: 13.5px; line-height: 1.7; color: var(--grf-ink); resize: vertical; white-space: pre-wrap; word-break: keep-all; overflow-wrap: anywhere; }
+#grf-app .grf-letter-area:focus { outline: none; border-color: var(--grf-accent); box-shadow: 0 0 0 3px rgba(15, 92, 77, .18); }
+#grf-app .grf-letter-area:disabled { background: var(--grf-fill); color: var(--grf-ink3); }
+#grf-app .grf-lactions { display: flex; align-items: center; justify-content: flex-end; gap: 14px; margin-top: 12px; flex-wrap: wrap; }
+#grf-app .grf-copy-status { font-size: 12.5px; font-weight: 700; color: var(--grf-accent); min-height: 1.4em; }
+#grf-app .grf-copy-status.grf-copy-bad { color: var(--grf-red); }
+#grf-app .grf-btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 46px; padding: 0 20px; border: 1px solid var(--grf-accent); border-radius: 6px; background: var(--grf-accent); color: #FFFFFF; font-size: 14px; font-weight: 700; cursor: pointer; line-height: 1.3; transition: background .12s, border-color .12s; }
+#grf-app .grf-btn:hover { background: var(--grf-accent-deep); border-color: var(--grf-accent-deep); }
+#grf-app .grf-btn:active { background: #093A30; }
+#grf-app .grf-btn:focus-visible { outline: 2px solid var(--grf-accent); outline-offset: 3px; }
+#grf-app .grf-btn:disabled { background: var(--grf-line); border-color: var(--grf-line); color: var(--grf-ink3); cursor: default; }
+#grf-app .grf-ico { flex: none; }
+
+/* ---------- Footer ---------- */
+#grf-app .grf-foot { margin-top: 40px; padding-top: 22px; border-top: 1px solid var(--grf-line2); }
+#grf-app .grf-foot h3 { font-size: 13px; font-weight: 800; color: var(--grf-ink); margin-bottom: 8px; }
+#grf-app .grf-foot p { font-size: 12.5px; color: var(--grf-ink2); line-height: 1.65; word-break: keep-all; overflow-wrap: anywhere; }
+#grf-app .grf-disclaimer { padding: 14px 16px; border: 1px solid var(--grf-line); border-radius: 6px; background: #FFFFFF; margin-bottom: 14px; }
+#grf-app .grf-src { list-style: none; padding: 0; margin: 0; }
+#grf-app .grf-src li { padding: 7px 0; border-top: 1px solid var(--grf-line); font-size: 12.5px; color: var(--grf-ink2); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+#grf-app .grf-src li:first-child { border-top: 0; }
+#grf-app .grf-src a { color: var(--grf-accent-deep); text-decoration: underline; text-underline-offset: 2px; word-break: break-all; }
+#grf-app .grf-foot-meta { margin-top: 14px; font-size: 11.5px; color: var(--grf-ink3); line-height: 1.55; }
+
+/* ---------- Mobile live summary bar ---------- */
+#grf-app .grf-mbar { display: none; }
+#grf-app .grf-statement, #grf-app #grf-inst-verdict { scroll-margin-top: 72px; }
+@media (max-width: 959px) {
+  #grf-app { padding-bottom: 92px; }
+  #grf-app .grf-mbar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; background: #FFFFFF; border-top: 1px solid var(--grf-line2); }
+  #grf-app .grf-mbar-info { min-width: 0; flex: 1 1 auto; }
+  #grf-app .grf-mbar-label { display: block; font-size: 11px; font-weight: 700; color: var(--grf-ink3); letter-spacing: .06em; line-height: 1.3; }
+  #grf-app .grf-mbar-value { display: block; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: var(--grf-accent); font-variant-numeric: tabular-nums; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #grf-app .grf-mbar-value.grf-mbar-zero { color: var(--grf-ink3); }
+  #grf-app .grf-mbar-value.grf-mbar-text { font-size: 15px; letter-spacing: -0.01em; color: var(--grf-ink); }
+  #grf-app .grf-mbar-btn { flex: none; min-height: 42px; padding: 0 15px; border: 1px solid var(--grf-accent); border-radius: 6px; background: var(--grf-accent); color: #FFFFFF; font-family: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; }
+  #grf-app .grf-mbar-btn:active { background: var(--grf-accent-deep); }
+  #grf-app .grf-mbar-btn:focus-visible { outline: 2px solid var(--grf-accent); outline-offset: 2px; }
+}
+@media (max-width: 480px) {
+  #grf-app { --grf-pad: 14px; padding-bottom: 44px; }
+  #grf-app .grf-masthead { padding: 28px 0 20px; }
+  #grf-app .grf-masthead h1 { font-size: 27px; letter-spacing: -0.03em; }
+  #grf-app .grf-lede { font-size: 14.5px; }
+  #grf-app .grf-tabs { gap: 22px; }
+  #grf-app .grf-tab { font-size: 14px; padding: 14px 2px 12px; }
+  #grf-app .grf-panel { padding-top: 22px; }
+  #grf-app .grf-panel-head h2 { font-size: 19px; }
+  #grf-app .grf-total-value { font-size: 25px; }
+  #grf-app .grf-vs-cell b { font-size: 16px; }
+  #grf-app .grf-stat-value { font-size: 16px; }
+  #grf-app .grf-seg label { font-size: 12.5px; padding: 8px 4px; }
+  #grf-app .grf-letter-area { min-height: 420px; padding: 13px 13px; font-size: 13px; }
+  #grf-app .grf-lactions { justify-content: stretch; }
+  #grf-app .grf-lactions .grf-btn { flex: 1 1 100%; }
+  #grf-app .grf-copy-status { flex: 1 1 100%; text-align: right; }
+}
+@media (max-width: 360px) {
+  #grf-app .grf-masthead h1 { font-size: 24px; }
+  #grf-app .grf-tab { font-size: 13px; }
+  #grf-app .grf-tabs { gap: 16px; }
+  #grf-app .grf-total-value { font-size: 23px; }
+  #grf-app .grf-vs-cell { padding: 10px 9px 11px; }
+  #grf-app .grf-vs-cell b { font-size: 15px; }
+  #grf-app .grf-stat { padding: 10px 9px 11px; }
+  #grf-app .grf-stat-value { font-size: 15px; }
+}
+@media (min-width: 600px) {
+  #grf-app .grf-letter-fields { grid-template-columns: 1fr 1fr; }
+}
+@media (min-width: 960px) {
+  #grf-app { --grf-pad: 28px; }
+  #grf-app .grf-masthead { padding: 52px 0 30px; }
+  #grf-app .grf-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 44px; align-items: start; }
+  #grf-app .grf-aside { position: sticky; top: 70px; }
+  #grf-app .grf-tab { font-size: 15.5px; }
+}
+@media (min-width: 1100px) {
+  #grf-app .grf-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 470px); }
+}
+</style>
+
+<div id="grf-app" class="grf-app">
+
+  <header class="grf-masthead">
+    <div class="grf-kicker">무료 계산 도구 · 2026.12.31 시행 기준 반영</div>
+    <h1>헬스장·필라테스·PT<br>중도해지 환불 정산과 할부항변권</h1>
+    <p class="grf-lede">결제액과 이용일수, 해지 사유를 넣으면 <strong>법정 기준 예상 환불액</strong>을 정산서로 정리합니다. 센터가 할인 전 정상가를 주장하면 차액을 비교하고, 폐업·먹튀가 의심되면 <strong>신용카드 할부항변권</strong> 대상인지 판별해 카드사·1372에 보낼 문안까지 만들어 드립니다.</p>
+    <div class="grf-meta-line">
+      <span>근거 <b>체육시설법 시행령 별표 3의2</b></span>
+      <span><b>소비자분쟁해결기준</b> (2026.12.31 시행)</span>
+      <span><b>할부거래법</b> 제8조·제16조</span>
+      <span>기준일 <b id="grf-today" class="grf-num">—</b></span>
+    </div>
+  </header>
+
+  <div class="grf-tabs" role="tablist" aria-label="계산 도구 선택">
+    <button type="button" class="grf-tab" id="grf-tab-calc" role="tab" aria-selected="true" aria-controls="grf-panel-calc" tabindex="0"><span class="grf-tab-no">01</span><span>환불 정산 계산</span></button>
+    <button type="button" class="grf-tab" id="grf-tab-install" role="tab" aria-selected="false" aria-controls="grf-panel-install" tabindex="-1"><span class="grf-tab-no">02</span><span>할부항변권 판별·문안</span></button>
+  </div>
+
+  <!-- ============================================================ -->
+  <!-- PANEL 1 : 환불 정산                                          -->
+  <!-- ============================================================ -->
+  <section class="grf-panel" id="grf-panel-calc" role="tabpanel" aria-labelledby="grf-tab-calc">
+    <div class="grf-panel-head">
+      <h2>중도해지 환불 정산</h2>
+      <p>결제액·이용일수·해지 사유를 고르면 오른쪽(모바일에서는 아래) 정산서가 실시간으로 바뀝니다. 입력한 내용은 서버로 전송되지 않습니다.</p>
+    </div>
+
+    <div class="grf-layout">
+      <div class="grf-col-main">
+
+        <section class="grf-block grf-block-first" aria-labelledby="grf-h-type">
+          <h3 class="grf-block-title" id="grf-h-type"><span class="grf-block-no">01</span>계약 유형</h3>
+
+          <div class="grf-field">
+            <span class="grf-label" id="grf-lbl-industry">업종</span>
+            <div class="grf-seg" role="radiogroup" aria-labelledby="grf-lbl-industry">
+              <label><input type="radio" name="grf-industry" id="grf-ind-gym" value="gym" checked><span>헬스장</span></label>
+              <label><input type="radio" name="grf-industry" id="grf-ind-yoga" value="yoga"><span>요가·필라테스</span></label>
+              <label><input type="radio" name="grf-industry" id="grf-ind-pt" value="pt"><span>PT·개인레슨</span></label>
+            </div>
+            <p class="grf-seg-note" id="grf-industry-note">체육시설법 시행령 별표 3의2와 소비자분쟁해결기준 체육시설업 기준을 적용합니다.</p>
+          </div>
+
+          <div class="grf-field">
+            <span class="grf-label" id="grf-lbl-mode">이용 방식</span>
+            <div class="grf-seg" role="radiogroup" aria-labelledby="grf-lbl-mode">
+              <label><input type="radio" name="grf-mode" id="grf-mode-period" value="period" checked><span>기간제</span></label>
+              <label><input type="radio" name="grf-mode" id="grf-mode-count" value="count"><span>횟수제</span></label>
+              <label><input type="radio" name="grf-mode" id="grf-mode-pre" value="pre"><span>개시 전 해지</span></label>
+            </div>
+            <p class="grf-seg-note" id="grf-mode-note">기간제는 결제액 × 경과일수 ÷ 총일수로 사용료를 뺍니다.</p>
+          </div>
+        </section>
+
+        <section class="grf-block" aria-labelledby="grf-h-reason">
+          <h3 class="grf-block-title" id="grf-h-reason"><span class="grf-block-no">02</span>해지 사유</h3>
+          <div class="grf-seg" role="radiogroup" aria-labelledby="grf-h-reason">
+            <label><input type="radio" name="grf-reason" id="grf-reason-consumer" value="consumer" checked><span>개인 사정</span></label>
+            <label><input type="radio" name="grf-reason" id="grf-reason-business" value="business"><span>사업자 귀책</span></label>
+            <label><input type="radio" name="grf-reason" id="grf-reason-force" value="force"><span>불가항력 휴관</span></label>
+          </div>
+          <p class="grf-seg-note" id="grf-reason-note">위약금 = 결제액의 10%를 공제합니다.</p>
+        </section>
+
+        <section class="grf-block" aria-labelledby="grf-h-pay">
+          <h3 class="grf-block-title" id="grf-h-pay"><span class="grf-block-no">03</span>결제·이용 내역</h3>
+
+          <div class="grf-field">
+            <label class="grf-label" for="grf-amount">실결제 총액<span class="grf-tag">가입비·입회금·부대시설 포함, 보증금 제외</span></label>
+            <div class="grf-unit-wrap">
+              <input type="text" id="grf-amount" class="grf-input grf-has-unit" inputmode="numeric" autocomplete="off" placeholder="예: 600,000" data-money="amount" aria-describedby="grf-err-amount grf-help-amount">
+              <span class="grf-unit">원</span>
+            </div>
+            <p class="grf-err" id="grf-err-amount">결제 금액을 입력하세요.</p>
+            <p class="grf-help" id="grf-help-amount">계약서·카드 명세서에 찍힌 실제 결제금액을 넣으세요. 할인 전 정상가가 아닙니다.</p>
+          </div>
+
+          <div id="grf-group-period" class="grf-grid2">
+            <div class="grf-field">
+              <label class="grf-label" for="grf-days-total">총 이용기간</label>
+              <div class="grf-unit-wrap">
+                <input type="text" id="grf-days-total" class="grf-input grf-has-unit" inputmode="numeric" autocomplete="off" placeholder="예: 90" data-int="totalDays" aria-describedby="grf-err-totalDays">
+                <span class="grf-unit">일</span>
+              </div>
+              <p class="grf-err" id="grf-err-totalDays">총 기간을 1일 이상 입력하세요.</p>
+            </div>
+            <div class="grf-field">
+              <label class="grf-label" for="grf-days-used">경과 일수</label>
+              <div class="grf-unit-wrap">
+                <input type="text" id="grf-days-used" class="grf-input grf-has-unit" inputmode="numeric" autocomplete="off" placeholder="예: 30" data-int="elapsedDays" aria-describedby="grf-err-elapsedDays grf-help-used">
+                <span class="grf-unit">일</span>
+              </div>
+              <p class="grf-err" id="grf-err-elapsedDays">경과 일수는 총 기간을 넘을 수 없습니다.</p>
+            </div>
+          </div>
+          <p class="grf-help" id="grf-help-used" style="margin-top:-10px;margin-bottom:18px;">해지 통지가 센터에 도달한 날까지를 이용일수로 봅니다. 미출석 기간도 포함됩니다.</p>
+
+          <div id="grf-group-count" class="grf-grid2" hidden>
+            <div class="grf-field">
+              <label class="grf-label" for="grf-count-total">총 횟수</label>
+              <div class="grf-unit-wrap">
+                <input type="text" id="grf-count-total" class="grf-input grf-has-unit" inputmode="numeric" autocomplete="off" placeholder="예: 20" data-int="totalCount" aria-describedby="grf-err-totalCount">
+                <span class="grf-unit">회</span>
+              </div>
+              <p class="grf-err" id="grf-err-totalCount">총 횟수를 1회 이상 입력하세요.</p>
+            </div>
+            <div class="grf-field">
+              <label class="grf-label" for="grf-count-used">이용 횟수</label>
+              <div class="grf-unit-wrap">
+                <input type="text" id="grf-count-used" class="grf-input grf-has-unit" inputmode="numeric" autocomplete="off" placeholder="예: 5" data-int="usedCount" aria-describedby="grf-err-usedCount grf-help-count">
+                <span class="grf-unit">회</span>
+              </div>
+              <p class="grf-err" id="grf-err-usedCount">이용 횟수는 총 횟수를 넘을 수 없습니다.</p>
+            </div>
+          </div>
+          <p class="grf-help" id="grf-help-count" style="margin-top:-10px;margin-bottom:18px;" hidden>아직 받지 않은 보강수업도 이용한 횟수에 포함합니다(요가·필라테스 표준약관 제9조②).</p>
+
+          <p class="grf-help" id="grf-help-pre" hidden>이용을 시작하기 전에 해지하는 경우입니다. 사용료 없이 결제액에서 위약금만 정산합니다.</p>
+        </section>
+
+        <section class="grf-block" aria-labelledby="grf-h-normal">
+          <h3 class="grf-block-title" id="grf-h-normal"><span class="grf-block-no">04</span>센터의 정상가 공제 주장 <span class="grf-tag">선택</span></h3>
+
+          <label class="grf-choice">
+            <input type="checkbox" id="grf-normal-check">
+            <span class="grf-check-ui"></span>
+            <span class="grf-choice-text"><b>센터가 할인 전 정상가를 기준으로 공제한다고 합니다</b>
+              <small>계약서에 적힌 정상가(1일·1회 요금 또는 정상가 총액)를 넣으면 법정 실결제 기준과 차액을 비교합니다.</small>
+            </span>
+          </label>
+
+          <div id="grf-group-normal" hidden style="margin-top:14px;">
+            <div class="grf-field">
+              <span class="grf-label" id="grf-lbl-normal-basis">정상가 입력 기준</span>
+              <div class="grf-seg" role="radiogroup" aria-labelledby="grf-lbl-normal-basis">
+                <label><input type="radio" name="grf-normal-basis" id="grf-nbasis-unit" value="unit" checked><span>1일·1회당 정상가</span></label>
+                <label><input type="radio" name="grf-normal-basis" id="grf-nbasis-total" value="total"><span>정상가 총액</span></label>
+              </div>
+            </div>
+
+            <div class="grf-field" id="grf-wrap-normal-unit">
+              <label class="grf-label" for="grf-normal-unit">정상가 1일(1회) 요금</label>
+              <div class="grf-unit-wrap">
+                <input type="text" id="grf-normal-unit" class="grf-input grf-has-unit" inputmode="numeric" autocomplete="off" placeholder="예: 20,000" data-money="normalUnit" aria-describedby="grf-err-normalUnit">
+                <span class="grf-unit">원</span>
+              </div>
+              <p class="grf-err" id="grf-err-normalUnit">정상가 1일(1회) 요금을 입력하세요.</p>
+            </div>
+
+            <div class="grf-field" id="grf-wrap-normal-total" hidden>
+              <label class="grf-label" for="grf-normal-total">정상가 총액</label>
+              <div class="grf-unit-wrap">
+                <input type="text" id="grf-normal-total" class="grf-input grf-has-unit" inputmode="numeric" autocomplete="off" placeholder="예: 1,800,000" data-money="normalTotal" aria-describedby="grf-err-normalTotal">
+                <span class="grf-unit">원</span>
+              </div>
+              <p class="grf-err" id="grf-err-normalTotal">정상가 총액을 입력하세요.</p>
+            </div>
+
+            <p class="grf-help" style="margin-top:-8px;">계약서에 정상가 조항이 없다면 표준약관(요가·필라테스 제9조)과 소비자분쟁해결기준은 실제 결제금액을 기준으로 산정하도록 정하고 있습니다.</p>
+          </div>
+        </section>
+
+        <section class="grf-block" aria-labelledby="grf-h-notice">
+          <h3 class="grf-block-title" id="grf-h-notice"><span class="grf-block-no">05</span>해지 통지일 <span class="grf-tag">선택</span></h3>
+          <div class="grf-field">
+            <label class="grf-label" for="grf-notice-date">해지 의사를 센터에 통지한 날</label>
+            <input type="date" id="grf-notice-date" class="grf-input" autocomplete="off" aria-describedby="grf-err-noticeDate grf-help-notice">
+            <p class="grf-err" id="grf-err-noticeDate">오늘 이후 날짜는 넣을 수 없습니다.</p>
+            <p class="grf-help" id="grf-help-notice">문자·내용증명이 센터에 도달한 날입니다. 이 날부터 3영업일 안에 환불해야 하며, 넘기면 연 15% 지연이자가 붙습니다(체육시설법 시행령 제21조의3).</p>
+          </div>
+        </section>
+
+        <section class="grf-block" aria-labelledby="grf-h-notes">
+          <h3 class="grf-block-title" id="grf-h-notes"><span class="grf-block-no">06</span>함께 확인할 것</h3>
+          <ul class="grf-notes">
+            <li><b>이용료 범위</b> — 가입비·입회금·부대시설 이용료·계약금을 모두 더한 실제 결제액이 기준이고, 보증금은 빠집니다.</li>
+            <li><b>언제든 해지</b> — 1개월 이상 계속거래는 언제든 해지할 수 있습니다(방문판매법 제31조). “이벤트가·환불 불가” 약정도 부당하면 다툴 수 있습니다.</li>
+            <li><b>정상가 공제</b> — 계약서에 별도 특약이 없으면 실제 결제금액 기준이 원칙입니다. 특약이 있어도 지나치게 과다하면 약관규제법 제9조·방문판매법 제32조로 무효를 주장할 수 있으니 1372 상담으로 확인하세요.</li>
+            <li><b>사은품·락커</b> — 개인 사정 해지 시 쓰지 않은 사은품은 그대로 돌려주면 되고(포장만 뜬 것은 미사용), 쓴 사은품은 손율을 반영한 금액을 정산합니다. 락커·개인 물품 이용료는 별도로 정산합니다. 사업자 귀책 해지라면 사은품을 돌려주지 않아도 됩니다.</li>
+            <li><b>휴·폐업 예고</b> — 사업자는 휴업·폐업 예정일 14일 전까지 회원에게 알려야 합니다(표준약관 제12조). 이를 어기고 문을 닫았다면 환급과 함께 다툴 근거가 됩니다.</li>
+            <li><b>환급 기한</b> — 해지 통지일부터 3영업일 안에 돌려받아야 하고, 늦어지면 연 15%의 지연이자를 더해 받습니다. 사업자 귀책이면 위약금 10%를 공제하지 않고 같은 금액을 더해 배상받습니다.</li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- Sticky statement column -->
+      <aside class="grf-aside" aria-label="실시간 정산 결과">
+        <div class="grf-statement" id="grf-stmt-card">
+          <div class="grf-stmt-head">
+            <div>
+              <div class="grf-stmt-kicker">예상 환불 정산서</div>
+              <div class="grf-stmt-sub" id="grf-stmt-sub">헬스장 · 기간제 · 개인 사정</div>
+            </div>
+            <span class="grf-stmt-tag">참고용</span>
+          </div>
+          <div class="grf-stmt-rows">
+            <div class="grf-row"><span>결제액 (이용료)</span><b id="grf-out-amount">—</b></div>
+            <div class="grf-row"><span id="grf-out-used-label">사용료</span><b class="grf-neg" id="grf-out-used">—</b></div>
+            <div class="grf-row"><span id="grf-out-pen-label">위약금 (결제액의 10%)</span><b class="grf-neg" id="grf-out-pen">—</b></div>
+          </div>
+          <div class="grf-total" aria-live="polite" aria-atomic="true">
+            <span class="grf-total-label">예상 환불액</span>
+            <strong class="grf-total-value grf-zero" id="grf-out-refund">0원</strong>
+          </div>
+          <div class="grf-ratio">
+            <div class="grf-bar" aria-hidden="true">
+              <span class="grf-b-used" id="grf-bar-used"></span>
+              <span class="grf-b-pen" id="grf-bar-pen"></span>
+              <span class="grf-b-refund" id="grf-bar-refund"></span>
+            </div>
+            <div class="grf-legend">
+              <span><i class="grf-dot grf-dot-used"></i>이용 공제</span>
+              <span><i class="grf-dot grf-dot-pen" id="grf-dot-pen"></i><span id="grf-legend-pen">위약금 공제</span></span>
+              <span><i class="grf-dot grf-dot-refund"></i>예상 환불</span>
+            </div>
+          </div>
+          <p class="grf-formula" id="grf-formula">결제액과 이용 내역을 입력하면 산식이 표시됩니다.</p>
+          <div class="grf-stmt-foot">반환 기한은 해지 통지일부터 3영업일, 지연 시 연 15% 지연이자. 계산 결과는 참고용 추정치입니다.</div>
+        </div>
+
+        <div class="grf-card" id="grf-compare-card" aria-live="polite">
+          <div class="grf-card-head">
+            <div class="grf-card-title">정상가 공제 대비 <span>실결제 기준 vs 센터 주장</span></div>
+          </div>
+          <p class="grf-muted" id="grf-compare-empty">04번에서 “센터가 정상가를 기준으로 공제한다”를 체크하고 정상가를 넣으면, 법정 기준 환불액과의 차액을 여기에 표시합니다.</p>
+          <div id="grf-compare-body" hidden>
+            <div class="grf-vs">
+              <div class="grf-vs-cell grf-vs-legal">
+                <span class="grf-vs-label">법정 기준 · 실결제</span>
+                <b id="grf-cmp-legal">—</b>
+              </div>
+              <div class="grf-vs-cell grf-vs-claim" id="grf-cmp-claim-cell">
+                <span class="grf-vs-label">센터 주장 · 정상가</span>
+                <b id="grf-cmp-claim">—</b>
+              </div>
+            </div>
+            <div class="grf-vs-diff">
+              <span class="grf-vs-diff-label">차액<em id="grf-cmp-diff">—</em></span>
+              <span class="grf-vs-note" id="grf-cmp-note"></span>
+            </div>
+            <p class="grf-vs-detail" id="grf-cmp-detail"></p>
+            <p class="grf-warnline" id="grf-cmp-warn" hidden></p>
+          </div>
+        </div>
+
+        <div class="grf-card" id="grf-deadline-card" aria-live="polite">
+          <div class="grf-card-head">
+            <div class="grf-card-title">반환 기한 · 지연이자</div>
+          </div>
+          <p class="grf-muted" id="grf-dl-empty">05번에서 해지 통지일을 넣으면 3영업일 반환 기한과 지연이자를 계산합니다.</p>
+          <dl class="grf-dl-rows" id="grf-dl-body" hidden>
+            <div class="grf-dl-row"><dt>해지 통지일</dt><dd id="grf-dl-notice" class="grf-num">—</dd></div>
+            <div class="grf-dl-row"><dt>반환 기한 (3영업일)</dt><dd id="grf-dl-due" class="grf-num">—</dd></div>
+            <div class="grf-dl-row"><dt>오늘 기준</dt><dd id="grf-dl-status" class="grf-ontime grf-num">—</dd></div>
+          </dl>
+          <p class="grf-muted" id="grf-dl-note" hidden style="margin-top:8px;">주말만 제외한 영업일 기준이며 공휴일은 반영하지 않습니다.</p>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- PANEL 2 : 할부항변권 판별·문안                                -->
+  <!-- ============================================================ -->
+  <section class="grf-panel" id="grf-panel-install" role="tabpanel" aria-labelledby="grf-tab-install" hidden>
+    <div class="grf-panel-head">
+      <h2>폐업·먹튀 할부항변권 판별</h2>
+      <p>신용카드 할부로 결제했다면 센터가 문을 닫거나 서비스를 주지 않을 때 아직 내지 않은 할부금의 지급을 거절할 수 있습니다. 결제 조건을 넣으면 대상 여부와 남은 할부금, 보낼 문안을 만들어 드립니다.</p>
+    </div>
+
+    <div class="grf-layout">
+      <div class="grf-col-main">
+
+        <section class="grf-block grf-block-first" aria-labelledby="grf-h-method">
+          <h3 class="grf-block-title" id="grf-h-method"><span class="grf-block-no">01</span>결제 수단</h3>
+          <div role="radiogroup" aria-labelledby="grf-h-method">
+            <label class="grf-choice">
+              <input type="radio" name="grf-method" id="grf-method-installment" value="card_installment">
+              <span class="grf-radio-ui"></span>
+              <span class="grf-choice-text"><b>신용카드 할부</b><small>3개월 이상 할부. 카드사에 잔여 할부금 지급 거절을 통지할 수 있습니다.</small></span>
+            </label>
+            <label class="grf-choice">
+              <input type="radio" name="grf-method" id="grf-method-lump" value="card_lump">
+              <span class="grf-radio-ui"></span>
+              <span class="grf-choice-text"><b>신용카드 일시불</b><small>할부가 아니라 잔여 할부금이 없습니다.</small></span>
+            </label>
+            <label class="grf-choice">
+              <input type="radio" name="grf-method" id="grf-method-debit" value="debit">
+              <span class="grf-radio-ui"></span>
+              <span class="grf-choice-text"><b>체크카드</b><small>할부 거래가 아니어서 할부항변권 대상이 아닙니다.</small></span>
+            </label>
+            <label class="grf-choice">
+              <input type="radio" name="grf-method" id="grf-method-cash" value="cash">
+              <span class="grf-radio-ui"></span>
+              <span class="grf-choice-text"><b>현금·계좌이체</b><small>카드사 할부항변권을 쓸 수 없습니다. 센터에 직접 환불을 청구해야 합니다.</small></span>
+            </label>
+            <label class="grf-choice">
+              <input type="radio" name="grf-method" id="grf-method-convert" value="convert">
+              <span class="grf-radio-ui"></span>
+              <span class="grf-choice-text"><b>일시불 후 할부 전환</b><small>일시불로 낸 뒤 할부로 돌린 경우는 할부계약으로 보지 않습니다.</small></span>
+            </label>
+          </div>
+        </section>
+
+        <section class="grf-block" aria-labelledby="grf-h-cond">
+          <h3 class="grf-block-title" id="grf-h-cond"><span class="grf-block-no">02</span>결제·할부 조건</h3>
+
+          <div class="grf-field">
+            <label class="grf-label" for="grf-amount2">결제금액</label>
+            <div class="grf-unit-wrap">
+              <input type="text" id="grf-amount2" class="grf-input grf-has-unit" inputmode="numeric" autocomplete="off" placeholder="예: 1,200,000" data-money="amount" aria-describedby="grf-err-amount2">
+              <span class="grf-unit">원</span>
+            </div>
+            <p class="grf-err" id="grf-err-amount2">결제 금액을 입력하세요.</p>
+            <p class="grf-help">1번 계산기의 실결제 총액과 같은 값입니다. 어느 쪽에서 바꿔도 함께 바뀝니다.</p>
+          </div>
+
+          <div class="grf-field" id="grf-group-months">
+            <label class="grf-label" for="grf-months">할부 개월 수</label>
+            <select id="grf-months" class="grf-input" autocomplete="off">
+              <option value="2">2개월</option>
+              <option value="3" selected>3개월</option>
+              <option value="4">4개월</option>
+              <option value="5">5개월</option>
+              <option value="6">6개월</option>
+              <option value="7">7개월</option>
+              <option value="8">8개월</option>
+              <option value="9">9개월</option>
+              <option value="10">10개월</option>
+              <option value="12">12개월</option>
+              <option value="15">15개월</option>
+              <option value="18">18개월</option>
+              <option value="24">24개월</option>
+            </select>
+            <p class="grf-help">카드 명세서의 할부 개월 수를 고르세요. 3개월 이상이어야 항변권 대상입니다.</p>
+          </div>
+
+          <div class="grf-field">
+            <label class="grf-label" for="grf-paid-date">결제일 <span class="grf-tag">계약서를 받은 날</span></label>
+            <input type="date" id="grf-paid-date" class="grf-input" autocomplete="off" aria-describedby="grf-err-paidDate grf-help-paid">
+            <p class="grf-err" id="grf-err-paidDate">결제일이 오늘보다 뒤입니다. 날짜를 확인하세요.</p>
+            <p class="grf-help" id="grf-help-paid">결제일을 넣으면 청약철회 7일 기간이 남았는지, 할부 회차가 몇 번 남았는지 계산합니다.</p>
+          </div>
+
+          <div class="grf-field">
+            <label class="grf-choice">
+              <input type="checkbox" id="grf-paid-off">
+              <span class="grf-check-ui"></span>
+              <span class="grf-choice-text"><b>할부금을 이미 전부 납부했습니다</b><small>잔여 할부금이 없으면 카드사에 거절할 금액이 없습니다.</small></span>
+            </label>
+            <label class="grf-choice" style="margin-top:8px;">
+              <input type="checkbox" id="grf-business-purpose">
+              <span class="grf-check-ui"></span>
+              <span class="grf-choice-text"><b>사업자(법인) 명의 카드, 사업 목적 결제입니다</b><small>할부거래법이 보호하는 소비자 거래가 아닙니다.</small></span>
+            </label>
+          </div>
+        </section>
+
+        <section class="grf-block" aria-labelledby="grf-h-ireason">
+          <h3 class="grf-block-title" id="grf-h-ireason"><span class="grf-block-no">03</span>사유</h3>
+          <div role="radiogroup" aria-labelledby="grf-h-ireason">
+            <label class="grf-choice">
+              <input type="radio" name="grf-install-reason" id="grf-ireason-closed" value="closed" checked>
+              <span class="grf-radio-ui"></span>
+              <span class="grf-choice-text"><b>폐업·영업 중단</b><small>센터가 문을 닫았거나 운영을 멈췄습니다.</small></span>
+            </label>
+            <label class="grf-choice">
+              <input type="radio" name="grf-install-reason" id="grf-ireason-breach" value="breach">
+              <span class="grf-radio-ui"></span>
+              <span class="grf-choice-text"><b>시설·서비스 미제공</b><small>예약 거부, 프로그램 중단처럼 서비스를 주지 않습니다(채무불이행).</small></span>
+            </label>
+            <label class="grf-choice">
+              <input type="radio" name="grf-install-reason" id="grf-ireason-nonrefund" value="nonrefund">
+              <span class="grf-radio-ui"></span>
+              <span class="grf-choice-text"><b>해지 후 환불 거부</b><small>해지는 했는데 정산금을 주지 않거나 미루고 있습니다.</small></span>
+            </label>
+          </div>
+          <p class="grf-help" style="margin-top:12px;">세 사유 모두 할부거래법 제16조 제1항의 항변 사유(계약 해지·재화 미공급·채무불이행)에 해당합니다.</p>
+        </section>
+      </div>
+
+      <aside class="grf-aside" aria-label="할부항변권 판별 결과">
+        <div class="grf-card" style="margin-top:0;" aria-live="polite">
+          <div class="grf-verdict grf-v-wait" id="grf-inst-verdict">
+            <div class="grf-verdict-title">
+              <svg class="grf-vmark" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M6.8 10.2l2.2 2.2 4.2-4.6"/></svg>
+              <span id="grf-inst-title">결제 수단을 고르면 바로 판별합니다</span>
+            </div>
+            <p class="grf-verdict-detail" id="grf-inst-detail">신용카드 할부·3개월 이상·20만 원 이상이면 잔여 할부금 지급을 거절할 수 있습니다.</p>
+          </div>
+
+          <div class="grf-stats">
+            <div class="grf-stat">
+              <div class="grf-stat-label">예상 잔여 할부금</div>
+              <div class="grf-stat-value grf-zero" id="grf-tile-remaining-main">—</div>
+              <div class="grf-stat-sub" id="grf-tile-remaining-sub">결제일을 넣으면 계산</div>
+            </div>
+            <div class="grf-stat">
+              <div class="grf-stat-label">결제일 경과</div>
+              <div class="grf-stat-value grf-zero" id="grf-tile-elapsed-main">—</div>
+              <div class="grf-stat-sub" id="grf-tile-elapsed-sub">결제일 입력 시 계산</div>
+            </div>
+          </div>
+
+          <ul class="grf-issues" id="grf-inst-issues"></ul>
+        </div>
+
+        <div class="grf-card">
+          <div class="grf-card-head">
+            <div class="grf-card-title">지금 해야 할 순서</div>
+          </div>
+          <ol class="grf-steps">
+            <li class="grf-step"><b>센터에 해지·환불 통보</b>문자로 보내고 캡처를 남기거나 내용증명을 보냅니다. 해지 통지일이 3영업일 기한의 출발점입니다.</li>
+            <li class="grf-step"><b>카드사에 할부항변권 행사 통지</b>아래 ② 사유서를 카드사 앱·팩스·내용증명으로 접수합니다. 서면 발송일부터 효력이 생깁니다.</li>
+            <li class="grf-step"><b>7영업일 안에 회신 확인</b>카드사가 기한 안에 거절 통지와 이유를 보내지 않으면 항변을 수용한 것으로 봅니다(할부거래법 제16조).</li>
+            <li class="grf-step"><b>이미 낸 금액은 센터에 청구</b>카드사는 잔여 할부금만 거절 대상입니다. 이미 낸 할부금과 일시불은 센터에 요구하고, 응하지 않으면 지급명령·소액심판을 검토합니다.</li>
+            <li class="grf-step"><b>1372·소비자원·보증보험 확인</b>분쟁 조정을 신청하고, 폐업이면 센터의 보증보험 가입 여부와 사업자 등록 상태를 확인합니다.</li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+
+    <section class="grf-letters" aria-labelledby="grf-h-letters">
+      <div class="grf-letters-head">
+        <h3 id="grf-h-letters">보낼 문안 만들기 <span>AUTO-FILL</span></h3>
+        <p>위 입력값이 그대로 채워집니다. 센터명·카드사명을 넣으면 문안에 반영되고, 빈칸은 ○○로 남습니다.</p>
+      </div>
+
+      <div class="grf-letter-fields">
+        <div class="grf-field">
+          <label class="grf-label" for="grf-center-name">센터 이름 <span class="grf-tag">선택</span></label>
+          <input type="text" id="grf-center-name" class="grf-input" autocomplete="off" placeholder="예: ○○필라테스 ○○점">
+        </div>
+        <div class="grf-field">
+          <label class="grf-label" for="grf-card-name">카드사 <span class="grf-tag">선택</span></label>
+          <input type="text" id="grf-card-name" class="grf-input" autocomplete="off" placeholder="예: 신한카드">
+        </div>
+        <div class="grf-field">
+          <label class="grf-label" for="grf-sender-name">보내는 사람 <span class="grf-tag">선택</span></label>
+          <input type="text" id="grf-sender-name" class="grf-input" autocomplete="off" placeholder="예: 홍길동">
+        </div>
+        <div class="grf-field">
+          <label class="grf-label" for="grf-contact">회신 연락처 <span class="grf-tag">선택</span></label>
+          <input type="text" id="grf-contact" class="grf-input" autocomplete="off" placeholder="예: 010-0000-0000">
+        </div>
+      </div>
+
+      <div class="grf-ltabs" role="tablist" aria-label="문안 종류">
+        <button type="button" class="grf-ltab" id="grf-ltab-notice" role="tab" aria-selected="true" aria-controls="grf-letter-area" data-letter="notice" tabindex="0">① 해지·환불 통보 문자</button>
+        <button type="button" class="grf-ltab" id="grf-ltab-card" role="tab" aria-selected="false" aria-controls="grf-letter-area" data-letter="card" tabindex="-1">② 카드사 할부항변권 사유서</button>
+        <button type="button" class="grf-ltab" id="grf-ltab-1372" role="tab" aria-selected="false" aria-controls="grf-letter-area" data-letter="1372" tabindex="-1">③ 1372 상담 접수 문안</button>
+      </div>
+
+      <div class="grf-larea-wrap">
+        <label class="grf-sr" for="grf-letter-area">선택한 문안 내용</label>
+        <textarea id="grf-letter-area" class="grf-letter-area" readonly aria-describedby="grf-letter-hint grf-copy-status">결제금액과 이용 내역(1번 탭)을 입력하면 문안이 자동으로 채워집니다.</textarea>
+      </div>
+      <div class="grf-lactions">
+        <span class="grf-copy-status" id="grf-copy-status" role="status" aria-live="polite"></span>
+        <button type="button" class="grf-btn" id="grf-copy" disabled>
+          <svg class="grf-ico" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="6.5" width="9" height="10.5" rx="1.5"/><path d="M13 6.5V4.8A1.3 1.3 0 0 0 11.7 3.5H5.8A1.3 1.3 0 0 0 4.5 4.8v8.2A1.3 1.3 0 0 0 5.8 14.3H7"/></svg>
+          <span>문안 복사</span>
+        </button>
+      </div>
+      <p class="grf-help" id="grf-letter-hint">복사한 문안은 문자·카드사 앱·내용증명에 붙여 넣어 보내세요. 이름·계좌·연락처처럼 ○○로 남은 자리는 직접 채우면 됩니다.</p>
+    </section>
+  </section>
+
+  <!-- ============================================================ -->
+  <!-- Footer                                                       -->
+  <!-- ============================================================ -->
+  <footer class="grf-foot">
+    <div class="grf-disclaimer">
+      <h3>면책 안내</h3>
+      <p>본 계산기는 공정위 소비자분쟁해결기준·체육시설법 시행령·할부거래법 요약을 바탕으로 한 참고용 도구이며, 개별 계약서 특약이나 사은품·할부 수수료·지연손해금은 1372 소비자상담센터 및 카드사 심사로 최종 확인하세요.</p>
+    </div>
+    <h3>공식 출처</h3>
+    <ul class="grf-src">
+      <li><a href="https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&amp;key=12&amp;nttSn=48394" target="_blank" rel="noopener">공정거래위원회 보도자료 — 소비자분쟁해결기준 개정·시행 (2026-12-28)</a></li>
+      <li><a href="https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&amp;key=12&amp;nttSn=47757" target="_blank" rel="noopener">공정거래위원회 보도자료 — 요가·필라테스 표준약관 제정 (2026-07-20)</a></li>
+      <li><a href="https://www.law.go.kr/LSW/lsInfoP.do?efYd=20260326&amp;lsiSeq=270135" target="_blank" rel="noopener">국가법령정보센터 — 체육시설의 설치·이용에 관한 법률 시행령 별표 3의2 (이용료의 반환기준)</a></li>
+      <li><a href="https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1025033069" target="_blank" rel="noopener">국가법령정보센터 — 할부거래에 관한 법률 제16조 (소비자의 항변권)</a></li>
+      <li><a href="https://www.law.go.kr/LSW/lsLinkProc.do?joNo=001100&amp;lsClsCd=L&amp;lsNm=%ED%95%A0%EB%B6%80%EA%B1%B0%EB%9E%98%EC%97%90+%EA%B4%80%ED%95%9C+%EB%B2%95%EB%A5%A0+%EC%8B%9C%ED%96%89%EB%A0%B9&amp;mode=11" target="_blank" rel="noopener">국가법령정보센터 — 할부거래법 시행령 제11조 (항변권 행사 금액)</a></li>
+      <li><a href="https://www.ccn.go.kr" target="_blank" rel="noopener">1372 소비자상담센터</a> · <a href="https://www.consumer.go.kr" target="_blank" rel="noopener">소비자24</a></li>
+    </ul>
+    <p class="grf-foot-meta">기준 시행일 2026-12-31 · 할부거래법 시행 2026-09-08 · 입력값은 브라우저 안에서만 계산되며 어디에도 저장·전송되지 않습니다.</p>
+  </footer>
+
+  <div class="grf-mbar" id="grf-mbar">
+    <div class="grf-mbar-info">
+      <span class="grf-mbar-label" id="grf-mbar-label">예상 환불액</span>
+      <strong class="grf-mbar-value grf-mbar-zero" id="grf-mbar-value">0원</strong>
+    </div>
+    <button type="button" class="grf-mbar-btn" id="grf-mbar-btn">정산서 보기</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var CONST = {
+    AS_OF: '2026-12-31',
+    PENALTY_RATE: 0.10,
+    RETURN_BUSINESS_DAYS: 3,
+    LATE_RATE: 0.15,
+    INSTALLMENT_MIN_AMOUNT: 200000,
+    INSTALLMENT_MIN_MONTHS: 3,
+    WITHDRAW_DAYS: 7,
+    CARD_REPLY_BUSINESS_DAYS: 7,
+    MERCHANT_REPLY_BUSINESS_DAYS: 5,
+    CLOSURE_NOTICE_DAYS: 14,
+    MAX_AMOUNT: 1000000000,
+    MAX_DAYS: 3650,
+    MAX_COUNT: 1000,
+    MAX_NORMAL: 100000000
+  };
+
+  var INDUSTRIES = {
+    gym: { label: '헬스장', note: '체육시설법 시행령 별표 3의2와 소비자분쟁해결기준 체육시설업 기준을 적용합니다.' },
+    yoga: { label: '요가·필라테스', note: '2026.12.31 시행 소비자분쟁해결기준에 편입됐습니다. 요가·필라테스 표준약관 제9조(실제 결제금액 기준·위약금 10%)와 같습니다.' },
+    pt: { label: 'PT·개인레슨', note: '체육시설법 시행령 별표 3의2를 적용합니다. 1:1 레슨은 보통 횟수제로 정산합니다.' }
+  };
+
+  var MODES = {
+    period: { label: '기간제', unit: '일', unitShort: '일', note: '기간제는 결제액 × 경과일수 ÷ 총일수로 사용료를 뺍니다.' },
+    count: { label: '횟수제', unit: '회', unitShort: '회', note: '횟수제는 결제액 × 이용횟수 ÷ 총횟수로 사용료를 뺍니다.' },
+    pre: { label: '개시 전 해지', unit: '', unitShort: '', note: '이용을 시작하기 전이라 사용료 없이 위약금만 정산합니다.' }
+  };
+
+  var REASONS = {
+    consumer: { label: '개인 사정', penaltyRate: 0.10, sign: -1, penaltyLabel: '위약금', note: '위약금 = 결제액의 10%를 공제합니다.' },
+    business: { label: '사업자 귀책', penaltyRate: 0.10, sign: 1, penaltyLabel: '배상금', note: '위약금 10%를 공제하지 않고 같은 금액을 더해 배상합니다(폐업·일방 변경·서비스 중단).' },
+    force: { label: '불가항력 휴관', penaltyRate: 0, sign: 0, penaltyLabel: '위약금 없음', note: '천재지변 등 불가항력 휴관으로 해지하면 위약금 없이 이용분만 공제합니다(표준약관 제11조③).' }
+  };
+
+  var METHODS = {
+    card_installment: { label: '신용카드 할부' },
+    card_lump: { label: '신용카드 일시불' },
+    debit: { label: '체크카드' },
+    cash: { label: '현금·계좌이체' },
+    convert: { label: '일시불 후 할부 전환' }
+  };
+
+  var INSTALL_REASONS = {
+    closed: { label: '폐업·영업 중단' },
+    breach: { label: '시설·서비스 미제공' },
+    nonrefund: { label: '해지 후 환불 거부' }
+  };
+
+  var WEEKDAYS = ['일', '월', '화', '수', '목', '금', '토'];
+
+  /* ---------- number helpers ---------- */
+  function toNumber(value) {
+    if (typeof value === 'number') return value;
+    if (value === null || value === undefined) return NaN;
+    var s = String(value).replace(/[,\s원]/g, '');
+    if (s === '' || !/^-?\d+(\.\d+)?$/.test(s)) return NaN;
+    return Number(s);
+  }
+
+  function addThousands(intStr) {
+    return String(intStr).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+  }
+
+  function formatNumber(n) {
+    if (n === null || n === undefined || typeof n !== 'number' || !isFinite(n)) return '—';
+    var neg = n < 0;
+    var v = Math.round(Math.abs(n));
+    return (neg ? '-' : '') + addThousands(String(v));
+  }
+
+  function formatWon(n) {
+    if (n === null || n === undefined || typeof n !== 'number' || !isFinite(n)) return '—';
+    return formatNumber(n) + '원';
+  }
+
+  function signedWon(n, plus) {
+    var s = formatWon(Math.abs(n));
+    if (n > 0) return (plus ? '+' : '−') + ' ' + s;
+    if (n < 0) return '− ' + s;
+    return s;
+  }
+
+  /* ---------- date helpers ---------- */
+  function parseDate(str) {
+    if (typeof str !== 'string') return null;
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(str.trim());
+    if (!m) return null;
+    var y = Number(m[1]), mo = Number(m[2]), d = Number(m[3]);
+    var dt = new Date(Date.UTC(y, mo - 1, d));
+    if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== mo - 1 || dt.getUTCDate() !== d) return null;
+    return dt;
+  }
+
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+
+  function fmtDate(dt) {
+    if (!dt) return null;
+    return dt.getUTCFullYear() + '-' + pad2(dt.getUTCMonth() + 1) + '-' + pad2(dt.getUTCDate());
+  }
+
+  function formatDateKo(str) {
+    var dt = parseDate(str);
+    if (!dt) return null;
+    return fmtDate(dt) + ' (' + WEEKDAYS[dt.getUTCDay()] + ')';
+  }
+
+  function addDays(str, n) {
+    var dt = parseDate(str);
+    if (!dt || !isFinite(n)) return null;
+    dt.setUTCDate(dt.getUTCDate() + Number(n));
+    return fmtDate(dt);
+  }
+
+  function addBusinessDays(str, n) {
+    var dt = parseDate(str);
+    if (!dt || !isFinite(n)) return null;
+    var count = 0;
+    var target = Math.round(n);
+    if (target <= 0) return fmtDate(dt);
+    var guard = 0;
+    while (count < target && guard < 4000) {
+      dt.setUTCDate(dt.getUTCDate() + 1);
+      var w = dt.getUTCDay();
+      if (w !== 0 && w !== 6) count++;
+      guard++;
+    }
+    return fmtDate(dt);
+  }
+
+  function addMonths(str, m) {
+    var dt = parseDate(str);
+    if (!dt) return null;
+    var total = dt.getUTCFullYear() * 12 + dt.getUTCMonth() + Math.round(m);
+    var y = Math.floor(total / 12);
+    var mo = ((total % 12) + 12) % 12;
+    var day = dt.getUTCDate();
+    var lastDay = new Date(Date.UTC(y, mo + 1, 0)).getUTCDate();
+    return fmtDate(new Date(Date.UTC(y, mo, Math.min(day, lastDay))));
+  }
+
+  function diffDays(a, b) {
+    var da = parseDate(a), db = parseDate(b);
+    if (!da || !db) return null;
+    return Math.round((db.getTime() - da.getTime()) / 86400000);
+  }
+
+  /* ---------- validation ---------- */
+  function validateCalc(input) {
+    var e = {};
+    input = input || {};
+    if (!MODES[input.mode]) e.mode = '이용 방식을 선택하세요.';
+    if (!REASONS[input.reason]) e.reason = '해지 사유를 선택하세요.';
+
+    var amount = toNumber(input.amount);
+    if (!isFinite(amount) || amount <= 0) e.amount = '결제 금액을 입력하세요.';
+    else if (amount > CONST.MAX_AMOUNT) e.amount = '10억 원 이하로 입력하세요.';
+    else if (Math.floor(amount) !== amount) e.amount = '원 단위 정수로 입력하세요.';
+
+    if (input.mode === 'period') {
+      var td = toNumber(input.totalDays), ed = toNumber(input.elapsedDays);
+      if (!isFinite(td) || Math.floor(td) !== td || td < 1) e.totalDays = '총 기간을 1일 이상 입력하세요.';
+      else if (td > CONST.MAX_DAYS) e.totalDays = '10년(3,650일) 이하로 입력하세요.';
+      if (!isFinite(ed) || Math.floor(ed) !== ed || ed < 0) e.elapsedDays = '경과 일수를 0일 이상 입력하세요.';
+      else if (isFinite(td) && ed > td) e.elapsedDays = '경과 일수는 총 기간을 넘을 수 없습니다.';
+    } else if (input.mode === 'count') {
+      var tc = toNumber(input.totalCount), uc = toNumber(input.usedCount);
+      if (!isFinite(tc) || Math.floor(tc) !== tc || tc < 1) e.totalCount = '총 횟수를 1회 이상 입력하세요.';
+      else if (tc > CONST.MAX_COUNT) e.totalCount = '1,000회 이하로 입력하세요.';
+      if (!isFinite(uc) || Math.floor(uc) !== uc || uc < 0) e.usedCount = '이용 횟수를 0회 이상 입력하세요.';
+      else if (isFinite(tc) && uc > tc) e.usedCount = '이용 횟수는 총 횟수를 넘을 수 없습니다.';
+    }
+    return e;
+  }
+
+  function validateNormal(input) {
+    var e = {};
+    if (!input || !input.useNormal) return e;
+    if (input.mode === 'pre') return e;
+    var basis = input.normalBasis === 'total' ? 'total' : 'unit';
+    var key = basis === 'unit' ? 'normalUnit' : 'normalTotal';
+    var v = toNumber(input[key]);
+    if (!isFinite(v) || v <= 0) e[key] = basis === 'unit' ? '정상가 1일(1회) 요금을 입력하세요.' : '정상가 총액을 입력하세요.';
+    else if (v > CONST.MAX_NORMAL) e[key] = '1억 원 이하로 입력하세요.';
+    return e;
+  }
+
+  function validateNotice(noticeDate, todayStr) {
+    var e = {};
+    if (!noticeDate) return e;
+    if (!parseDate(noticeDate)) { e.noticeDate = '날짜 형식이 올바르지 않습니다.'; return e; }
+    var diff = diffDays(noticeDate, todayStr);
+    if (diff !== null && diff < 0) e.noticeDate = '오늘 이후 날짜는 넣을 수 없습니다.';
+    return e;
+  }
+
+  function validatePaidDate(paidDate, todayStr) {
+    var e = {};
+    if (!paidDate) return e;
+    if (!parseDate(paidDate)) { e.paidDate = '날짜 형식이 올바르지 않습니다.'; return e; }
+    var diff = diffDays(paidDate, todayStr);
+    if (diff !== null && diff < 0) e.paidDate = '결제일이 오늘보다 뒤입니다. 날짜를 확인하세요.';
+    return e;
+  }
+
+  /* ---------- refund calculation ---------- */
+  function computeRefund(input) {
+    if (!input || typeof input !== 'object') return null;
+    var errs = validateCalc(input);
+    var keys = Object.keys(errs);
+    if (keys.length > 0) return null;
+
+    var amount = Math.round(toNumber(input.amount));
+    var mode = input.mode;
+    var reason = input.reason;
+    var totalUnits = 0, usedUnits = 0;
+
+    if (mode === 'period') { totalUnits = toNumber(input.totalDays); usedUnits = toNumber(input.elapsedDays); }
+    else if (mode === 'count') { totalUnits = toNumber(input.totalCount); usedUnits = toNumber(input.usedCount); }
+
+    var usedRatio = mode === 'pre' ? 0 : usedUnits / totalUnits;
+    var usedAmount = Math.round(amount * usedRatio);
+    var penaltyRate = REASONS[reason].penaltyRate;
+    var penaltyAmount = Math.round(amount * penaltyRate);
+    var remaining = amount - usedAmount;
+    var refund, clamped = false;
+
+    if (reason === 'business') refund = remaining + penaltyAmount;
+    else if (reason === 'force') refund = remaining;
+    else { refund = remaining - penaltyAmount; if (refund < 0) { refund = 0; clamped = true; } }
+
+    var bar;
+    if (reason === 'business') bar = { used: usedAmount, penalty: penaltyAmount, refund: remaining, total: usedAmount + penaltyAmount + remaining };
+    else if (reason === 'force') bar = { used: usedAmount, penalty: 0, refund: refund, total: usedAmount + refund };
+    else bar = { used: usedAmount, penalty: penaltyAmount, refund: refund, total: usedAmount + penaltyAmount + refund };
+
+    return {
+      amount: amount,
+      mode: mode,
+      reason: reason,
+      industry: input.industry || 'gym',
+      totalUnits: totalUnits,
+      usedUnits: usedUnits,
+      usedRatio: usedRatio,
+      usedAmount: usedAmount,
+      penaltyAmount: penaltyAmount,
+      penaltyRate: penaltyRate,
+      penaltySign: REASONS[reason].sign,
+      remaining: remaining,
+      refund: refund,
+      clamped: clamped,
+      bar: bar,
+      formula: formulaText(amount, usedAmount, penaltyAmount, refund, mode, reason, clamped)
+    };
+  }
+
+  function formulaText(amount, usedAmount, penaltyAmount, refund, mode, reason, clamped) {
+    var a = formatNumber(amount), u = formatNumber(usedAmount), p = formatNumber(penaltyAmount), r = formatNumber(refund);
+    if (mode === 'pre') {
+      if (reason === 'business') return a + ' + ' + p + ' = ' + r + '원';
+      if (reason === 'force') return a + '원 (이용 개시 전 해지 · 위약금 없음)';
+      return a + ' − ' + p + ' = ' + r + '원';
+    }
+    if (reason === 'business') return a + ' − ' + u + ' + ' + p + ' = ' + r + '원';
+    if (reason === 'force') return a + ' − ' + u + ' = ' + r + '원';
+    if (clamped) return a + ' − ' + u + ' − ' + p + ' → 0원 (공제 합계가 결제액을 넘어 환불액은 0원)';
+    return a + ' − ' + u + ' − ' + p + ' = ' + r + '원';
+  }
+
+  /* ---------- normal-price comparison ---------- */
+  function compareNormalPrice(input, base) {
+    if (!base) base = computeRefund(input);
+    if (!base) return null;
+    if (!input || !input.useNormal) return null;
+    if (base.mode === 'pre') return null;
+
+    var basis = input.normalBasis === 'total' ? 'total' : 'unit';
+    var raw = toNumber(basis === 'total' ? input.normalTotal : input.normalUnit);
+    if (!isFinite(raw) || raw <= 0) return null;
+
+    var totalUnits = base.totalUnits;
+    var normalUnit, normalTotal;
+    if (basis === 'unit') { normalUnit = raw; normalTotal = Math.round(raw * totalUnits); }
+    else { normalTotal = Math.round(raw); normalUnit = raw / totalUnits; }
+
+    var normalUsed = Math.round(normalUnit * base.usedUnits);
+    var penalty = base.penaltyAmount;
+    var centerRemaining = base.amount - normalUsed;
+    var centerRefund;
+    if (base.reason === 'business') centerRefund = Math.max(0, centerRemaining) + penalty;
+    else centerRefund = Math.max(0, centerRemaining - penalty);
+
+    var actualUnit = base.amount / totalUnits;
+    var diff = base.refund - centerRefund;
+
+    return {
+      basis: basis,
+      normalUnit: normalUnit,
+      normalTotal: normalTotal,
+      normalUsed: normalUsed,
+      centerRefund: centerRefund,
+      diff: diff,
+      actualUnit: actualUnit,
+      unitMultiple: actualUnit > 0 ? normalUnit / actualUnit : null,
+      exceeds: normalUsed > base.usedAmount,
+      isMultiple: normalUnit > actualUnit
+    };
+  }
+
+  /* ---------- deadline ---------- */
+  function computeDeadline(noticeDate, refund, todayStr) {
+    var due = addBusinessDays(noticeDate, CONST.RETURN_BUSINESS_DAYS);
+    if (!due) return null;
+    var diff = diffDays(due, todayStr);
+    if (diff === null) return null;
+    var overdueDays = diff > 0 ? diff : 0;
+    var daysLeft = diff < 0 ? -diff : 0;
+    var interest = overdueDays > 0 ? Math.round((refund || 0) * CONST.LATE_RATE * overdueDays / 365) : 0;
+    return {
+      noticeDate: noticeDate,
+      due: due,
+      dueKo: formatDateKo(due),
+      overdueDays: overdueDays,
+      daysLeft: daysLeft,
+      onTime: diff <= 0,
+      dueToday: diff === 0,
+      interest: interest
+    };
+  }
+
+  /* ---------- installment defense judgment ---------- */
+  function issue(tone, text) { return { tone: tone, text: text }; }
+
+  function judgeInstallment(input, todayStr) {
+    input = input || {};
+    var method = input.method;
+    var amount = toNumber(input.amount);
+    var months = toNumber(input.months);
+    var out = {
+      verdict: 'need_input',
+      title: '결제 수단과 결제금액을 입력하세요',
+      detail: '신용카드 할부를 골라 결제금액을 넣으면 할부항변권 대상인지 바로 판별합니다.',
+      issues: [],
+      withdrawal: null,
+      remaining: null,
+      eligible: false
+    };
+
+    var hasAmount = isFinite(amount) && amount > 0;
+    var hasMethod = !!METHODS[method];
+    var isInstallment = method === 'card_installment';
+
+    if (hasMethod && parseDate(input.paidDate) && parseDate(todayStr)) {
+      var elapsed = diffDays(input.paidDate, todayStr);
+      var deadline = addDays(input.paidDate, CONST.WITHDRAW_DAYS);
+      var future = elapsed < 0;
+      var within = !future && elapsed <= CONST.WITHDRAW_DAYS;
+      var cardMethod = (method === 'card_installment' || method === 'card_lump');
+      out.withdrawal = {
+        evaluated: true,
+        elapsed: elapsed,
+        deadline: deadline,
+        deadlineKo: formatDateKo(deadline),
+        within: within,
+        future: future,
+        applies: cardMethod && !input.businessPurpose
+      };
+    }
+
+    if (isInstallment && hasAmount && isFinite(months) && months >= 2 && parseDate(input.paidDate) && parseDate(todayStr)) {
+      var em = 0;
+      while (em < 360 && addMonths(input.paidDate, em + 1) !== null && addMonths(input.paidDate, em + 1) <= todayStr) em++;
+      var paidCount = Math.min(months, 1 + em);
+      var left = Math.max(0, months - paidCount);
+      out.remaining = {
+        installments: left,
+        principal: Math.round(amount / months * left),
+        elapsedMonths: em,
+        paidCount: paidCount,
+        months: months
+      };
+    }
+
+    if (!hasMethod || !hasAmount) return out;
+
+    var amountWon = formatWon(Math.round(amount));
+
+    if (input.businessPurpose) {
+      out.verdict = 'excluded';
+      out.title = '할부항변권 대상이 아닙니다 — 사업 목적 거래';
+      out.detail = '사업자·법인 명의 카드나 사업을 위한 결제는 할부거래법이 보호하는 소비자 거래가 아닙니다.';
+      out.issues.push(issue('warn', '할부거래법의 소비자 보호(청약철회·항변권)는 사업 목적 거래에 적용되지 않습니다. 계약상 채무불이행을 이유로 민법에 따라 해제·손해배상을 청구하세요.'));
+      appendWithdrawal(out);
+      return out;
+    }
+
+    if (!isInstallment) {
+      out.verdict = 'not_installment';
+      if (method === 'card_lump') {
+        out.title = '할부항변권 대상이 아닙니다 — 신용카드 일시불';
+        out.detail = '일시불 결제는 할부계약이 아니라서 잔여 할부금 지급 거절(할부항변권)을 쓸 수 없습니다.';
+        out.issues.push(issue('info', '결제일로부터 7일 이내라면 할부거래법 제8조 청약철회를 먼저 검토하세요. 지났다면 센터에 환불을 청구하고, 응하지 않으면 1372 상담·소비자원 피해구제·지급명령 순으로 진행합니다.'));
+      } else if (method === 'debit') {
+        out.title = '할부항변권 대상이 아닙니다 — 체크카드';
+        out.detail = '체크카드는 할부 거래가 아니라서 할부항변권을 쓸 수 없습니다.';
+        out.issues.push(issue('info', '카드사에 이의제기(부당 청구 분쟁 접수)로 서비스 미제공을 다퉈 볼 수 있지만 할부항변권과는 다릅니다. 센터에 환불을 청구하는 것이 우선입니다.'));
+      } else if (method === 'cash') {
+        out.title = '할부항변권 대상이 아닙니다 — 현금·계좌이체';
+        out.detail = '현금·계좌이체는 카드 할부가 아니라서 카드사에 할부금 지급 거절을 통지할 수 없습니다.';
+        out.issues.push(issue('info', '센터에 내용증명으로 환불을 청구하고, 응하지 않으면 1372 상담·소비자원 피해구제·지급명령(소액심판)을 검토하세요. 폐업이면 보증보험 가입 여부와 사업자등록 상태를 확인하세요.'));
+      } else {
+        out.title = '할부항변권 대상이 아닙니다 — 사후 할부 전환';
+        out.detail = '일시불로 결제한 뒤 할부로 돌린 경우는 할부거래법상 할부계약으로 보지 않아 항변권을 쓰기 어렵습니다.';
+        out.issues.push(issue('info', '결제를 취소·철회할 수 있는 기간이면 카드사에 결제 취소를 요청하고, 아니면 센터에 환불을 청구하세요.'));
+      }
+      appendWithdrawal(out);
+      return out;
+    }
+
+    if (input.paidOff) {
+      out.verdict = 'paid_off';
+      out.title = '잔여 할부금 없음 — 이미 완납';
+      out.detail = '할부금을 전부 납부했다면 지급을 거절할 잔여 할부금이 없어 카드사 할부항변권을 쓸 실익이 거의 없습니다.';
+      out.issues.push(issue('warn', '이미 낸 금액은 센터에 취소·환불을 청구할 대상입니다. 응하지 않으면 내용증명 → 지급명령(소액사건심판) 순으로 진행하세요.'));
+      out.issues.push(issue('info', '카드사에 항변 의사를 통지할 수는 있지만, 이미 결제된 금액을 돌려주는 의무는 카드사가 아니라 센터에 있습니다.'));
+      appendWithdrawal(out);
+      return out;
+    }
+
+    if (Math.round(amount) < CONST.INSTALLMENT_MIN_AMOUNT) {
+      out.verdict = 'below_amount';
+      out.title = '할부항변권 대상이 아닙니다 — 20만 원 미만';
+      out.detail = '신용카드 할부 ' + amountWon + '은 20만 원 미만이라 카드사에 잔여 할부금 지급을 거절할 수 없습니다.';
+      out.issues.push(issue('warn', '신용카드 할부항변권은 할부가격이 20만 원 이상일 때 행사할 수 있습니다(할부거래법 시행령 제11조).'));
+      out.issues.push(issue('info', '해지·환불은 소비자분쟁해결기준에 따라 센터에 청구하고, 응하지 않으면 1372 상담·소비자원 피해구제를 이용하세요.'));
+      appendWithdrawal(out);
+      return out;
+    }
+
+    if (!isFinite(months) || months < CONST.INSTALLMENT_MIN_MONTHS) {
+      out.verdict = 'below_term';
+      out.title = '할부항변권 대상이 아닙니다 — 3개월 미만';
+      out.detail = (isFinite(months) ? months + '개월 할부는 ' : '') + '3개월 미만이라 신용카드 할부항변권 대상이 아닙니다.';
+      out.issues.push(issue('warn', '할부거래법상 할부계약은 2개월 이상·3회 이상 분할인데, 신용카드 2개월 할부는 2회 분할이라 이에 해당하지 않습니다. 카드사 기준도 3개월 이상 할부입니다.'));
+      out.issues.push(issue('info', '금액이 20만 원 이상이어도 3개월 미만이면 항변권을 쓰지 못합니다. 센터에 환불을 청구하고 1372 상담으로 진행하세요.'));
+      appendWithdrawal(out);
+      return out;
+    }
+
+    out.verdict = 'eligible';
+    out.eligible = true;
+    out.title = '할부항변권 행사 대상입니다';
+    out.detail = '신용카드 ' + months + '개월 할부 ' + amountWon + '은 금액(20만 원 이상)과 기간(3개월 이상) 요건을 모두 충족합니다. 아직 내지 않은 잔여 할부금의 지급을 거절할 수 있습니다.'
+      + (out.remaining ? ' 남은 할부금은 원금 기준 약 ' + formatWon(out.remaining.principal) + '(' + out.remaining.installments + '회)입니다.' : '');
+    out.issues.push(issue('good', '신용카드 할부 · 3개월 이상 · 20만 원 이상 요건을 모두 충족합니다.'));
+    out.issues.push(issue('info', '카드사에 서면(내용증명·카드사 앱·팩스)으로 항변 의사를 통지하세요. 카드사는 수령일부터 7영업일 안에 거절 뜻과 이유를 서면으로 보내야 하고, 기한 안에 보내지 않으면 항변을 수용한 것으로 봅니다(할부거래법 제16조 제5항·제6항). 가맹점은 5영업일입니다.'));
+    out.issues.push(issue('info', '거절할 수 있는 금액은 아직 내지 않은 잔여 할부금입니다. 이미 낸 할부금은 센터에 따로 환불을 청구하세요.'));
+    out.issues.push(issue('warn', '카드사가 항변을 수용하지 않아도 잔여 할부금 지급은 거절할 수 있습니다. 계약서·해지 통보·폐업 확인 자료를 함께 내세요.'));
+    appendWithdrawal(out);
+    return out;
+  }
+
+  function appendWithdrawal(out) {
+    var wd = out.withdrawal;
+    if (!wd || !wd.evaluated) return;
+    if (wd.future) {
+      out.issues.push(issue('warn', '결제일이 오늘보다 뒤입니다. 날짜를 확인하세요.'));
+      return;
+    }
+    if (wd.within && wd.applies) {
+      var t = '결제일로부터 ' + wd.elapsed + '일째 — 할부거래법 제8조 청약철회 7일(' + wd.deadlineKo + '까지) 이내입니다. 철회 의사를 밝히면 청약을 무를 수 있으니 먼저 검토하세요.';
+      out.issues.push(issue('good', t));
+    } else if (wd.within && !wd.applies) {
+      out.issues.push(issue('info', '결제일로부터 ' + wd.elapsed + '일째 7일 이내지만, 현금·체크카드는 할부거래법 청약철회(제8조) 대상이 아닙니다.'));
+    } else if (!wd.within) {
+      out.issues.push(issue('info', '결제일로부터 ' + wd.elapsed + '일 지나 청약철회 7일 기간은 지났습니다.'));
+    }
+  }
+
+  /* ---------- letters ---------- */
+  function cleanName(v, fallback) {
+    var s = (v === null || v === undefined) ? '' : String(v).trim();
+    return s === '' ? fallback : s;
+  }
+
+  function buildLetters(state) {
+    if (!state) return null;
+    var base = computeRefund(state);
+    if (!base) return null;
+
+    var today = parseDate(state.today) ? state.today : fmtDate(new Date());
+    var center = cleanName(state.centerName, '○○센터');
+    var card = cleanName(state.cardName, '○○카드');
+    var sender = cleanName(state.senderName, '○○○');
+    var contact = cleanName(state.contact, '전화번호');
+    var ind = INDUSTRIES[state.industry] || INDUSTRIES.gym;
+    var mode = MODES[base.mode];
+    var reason = REASONS[base.reason];
+    var amountWon = formatWon(base.amount);
+    var usedWon = formatWon(base.usedAmount);
+    var penWon = formatWon(base.penaltyAmount);
+    var refundWon = formatWon(base.refund);
+
+    var contractLine, usedLine;
+    if (base.mode === 'period') {
+      contractLine = '기간제 ' + base.totalUnits + '일';
+      usedLine = base.usedUnits + '일 경과 (' + base.totalUnits + '일 중)';
+    } else if (base.mode === 'count') {
+      contractLine = '횟수제 ' + base.totalUnits + '회';
+      usedLine = base.totalUnits + '회 중 ' + base.usedUnits + '회 이용';
+    } else {
+      contractLine = '이용 개시 전 해지';
+      usedLine = '이용 개시 전 (사용료 없음)';
+    }
+
+    var deadline = computeDeadline(state.noticeDate, base.refund, today);
+    var duePart = deadline ? '(' + deadline.due + '까지)' : '';
+    var cmp = compareNormalPrice(state, base);
+    var inst = judgeInstallment(state, today);
+
+    var reasonSentence;
+    if (base.reason === 'business') reasonSentence = '사업자 귀책(폐업·서비스 중단 등)';
+    else if (base.reason === 'force') reasonSentence = '천재지변·불가항력 휴관';
+    else reasonSentence = '개인 사정';
+
+    var penLine;
+    if (base.reason === 'business') penLine = '- 배상금(결제액의 10%): ' + penWon + ' (환불액에 가산)';
+    else if (base.reason === 'force') penLine = '- 위약금: 없음 (천재지변·불가항력 휴관)';
+    else penLine = '- 위약금(결제액의 10%): ' + penWon;
+
+    var normalSentence = '';
+    if (cmp && cmp.diff > 0) {
+      normalSentence = '\n할인 전 정상가가 아니라 실제로 낸 ' + amountWon + '을 기준으로 정산해야 합니다. 센터의 정상가 기준 주장액은 ' + formatWon(cmp.centerRefund) + '으로, 법정 기준보다 ' + formatWon(cmp.diff) + ' 적습니다.';
+    }
+
+    var notice = '[해지·환불 통보]\n\n'
+      + '받는 곳: ' + center + '\n'
+      + '보내는 사람: ' + sender + ' (회신: ' + contact + ')\n\n'
+      + '귀 센터와의 이용계약을 ' + today + ' 자로 해지합니다.\n'
+      + '해지 사유: ' + reasonSentence + '\n\n'
+      + '■ 정산 내역 (' + contractLine + ')\n'
+      + '- 결제액(이용료): ' + amountWon + '\n'
+      + '- 사용료: ' + usedWon + ' (' + usedLine + ')\n'
+      + penLine + '\n'
+      + '- 요청 환불액: ' + refundWon + '\n'
+      + normalSentence + '\n'
+      + '체육시설법 시행령 별표 3의2와 소비자분쟁해결기준(2026.12.31 시행)에 따른 금액입니다. 해지 통지일부터 3영업일 이내' + duePart + '에 환불해 주세요. 기한을 넘기면 연 15% 지연이자를 함께 청구합니다.\n\n'
+      + '입금 계좌: (은행) (계좌번호) (예금주)\n'
+      + '회신 번호: ' + contact;
+
+    var monthsTxt = isFinite(toNumber(state.months)) ? Math.round(toNumber(state.months)) + '개월 할부' : '할부';
+    var paidTxt = parseDate(state.paidDate) ? state.paidDate : '(결제일)';
+    var installReasonText;
+    if (state.installReason === 'breach') installReasonText = '가맹점이 시설·서비스를 제공하지 않아 할부계약의 목적을 달성할 수 없습니다(채무불이행).';
+    else if (state.installReason === 'nonrefund') installReasonText = '계약을 해지했으나 가맹점이 환불금을 지급하지 않고 있습니다(채무불이행).';
+    else installReasonText = '가맹점이 폐업하여 서비스를 제공할 수 없게 되었고, 해지 후 환불도 받지 못하고 있습니다.';
+    var remainSentence;
+    if (inst.remaining) {
+      remainSentence = ' 잔여 할부금은 원금 기준 ' + formatWon(inst.remaining.principal) + '(' + inst.remaining.installments + '회 남음)입니다.';
+    } else {
+      remainSentence = ' 남은 할부금 전액에 대한 청구를 중지해 주세요.';
+    }
+    var cardLetter = '[할부항변권 행사 통지서]\n\n'
+      + '수신: ' + card + '\n'
+      + '발신: ' + sender + ' (연락처: ' + contact + ')\n\n'
+      + '1. 가맹점: ' + center + '\n'
+      + '2. 결제: ' + paidTxt + ' · 신용카드 ' + monthsTxt + ' ' + amountWon + '\n'
+      + '3. 사유: ' + installReasonText + '\n'
+      + '4. 근거: 할부거래에 관한 법률 제16조 제1항 (할부계약 해지, 가맹점의 채무불이행)\n'
+      + '5. 요청: 잔여 할부금의 지급을 거절합니다.' + remainSentence + '\n'
+      + '6. 이 서면은 할부거래법 제16조 제5항에 따른 통지입니다. 수령일부터 7영업일 이내에 수용할 수 없다는 뜻과 그 이유를 서면으로 알려 주세요. 기한 안에 통지가 없으면 항변을 수용한 것으로 봅니다(같은 조 제6항).\n\n'
+      + '첨부: 계약서, 결제(할부) 내역, 센터에 보낸 해지 통보, 폐업·운영 중단 확인 자료';
+
+    var method = METHODS[state.method];
+    var payTxt = method ? method.label : '카드 결제';
+    if (state.method === 'card_installment' && isFinite(toNumber(state.months))) payTxt = '신용카드 ' + Math.round(toNumber(state.months)) + '개월 할부';
+    if (parseDate(state.paidDate)) payTxt += ' (결제일 ' + state.paidDate + ')';
+
+    var methodChosen = !!METHODS[state.method];
+    var problem;
+    if (methodChosen && state.installReason === 'closed') {
+      problem = '센터가 폐업(운영 중단)해 선납한 이용료를 돌려받지 못하고 있습니다.';
+    } else if (cmp && cmp.diff > 0) {
+      problem = '센터가 할인 전 정상가를 기준으로 공제한다며 법정 기준보다 ' + formatWon(cmp.diff) + ' 적은 ' + formatWon(cmp.centerRefund) + '만 지급하려 합니다.';
+    } else if (inst.eligible) {
+      problem = '센터가 환불을 거부하거나 지연하고 있어 카드사 할부항변권 행사도 함께 검토하고 있습니다.';
+    } else if (methodChosen && state.installReason === 'breach') {
+      problem = '센터가 시설·서비스를 제공하지 않아 계약 목적을 달성할 수 없습니다.';
+    } else if (methodChosen && state.installReason === 'nonrefund') {
+      problem = '해지했는데도 센터가 환불금을 지급하지 않고 있습니다.';
+    } else {
+      problem = '센터가 환불을 거부하거나 지연하고 있습니다.';
+    }
+    if (inst.eligible && problem.indexOf('할부항변권') === -1) {
+      problem += ' 카드사 할부항변권 행사도 함께 검토하고 있습니다.';
+    }
+
+    var penaltySummary;
+    if (base.reason === 'business') penaltySummary = '배상금 ' + penWon + ' 가산';
+    else if (base.reason === 'force') penaltySummary = '위약금 없음';
+    else penaltySummary = '위약금 ' + penWon + ' 공제';
+
+    var letter1372 = '[상담 신청] ' + ind.label + ' 중도해지 환불 정산·미환급 상담\n\n'
+      + '1. 사업자: ' + center + '\n'
+      + '2. 계약: ' + contractLine + ', 이용료 ' + amountWon + '\n'
+      + '3. 결제: ' + payTxt + '\n'
+      + '4. 경과: ' + usedLine + ', ' + today + ' 해지 통보 (사유: ' + reasonSentence + ')\n'
+      + '5. 정산: 법정 기준 예상 환불액 ' + refundWon + ' (사용료 ' + usedWon + ', ' + penaltySummary + ')\n'
+      + '6. 문제: ' + problem + '\n'
+      + '7. 요청: 소비자분쟁해결기준에 따른 환불금 산정 확인, 사업자 조정 신청'
+      + (inst.eligible ? ', 카드사 할부항변권 행사 절차 안내' : '') + '\n'
+      + '8. 회신: ' + contact;
+
+    return [
+      { id: 'notice', label: '① 해지·환불 통보 문자', text: notice },
+      { id: 'card', label: '② 카드사 할부항변권 사유서', text: cardLetter },
+      { id: '1372', label: '③ 1372 소비자상담센터 접수 문안', text: letter1372 }
+    ];
+  }
+
+  window.GymRefundCore = {
+    CONST: CONST,
+    INDUSTRIES: INDUSTRIES,
+    MODES: MODES,
+    REASONS: REASONS,
+    METHODS: METHODS,
+    INSTALL_REASONS: INSTALL_REASONS,
+    toNumber: toNumber,
+    formatNumber: formatNumber,
+    formatWon: formatWon,
+    signedWon: signedWon,
+    parseDate: parseDate,
+    fmtDate: fmtDate,
+    formatDateKo: formatDateKo,
+    addDays: addDays,
+    addBusinessDays: addBusinessDays,
+    addMonths: addMonths,
+    diffDays: diffDays,
+    validateCalc: validateCalc,
+    validateNormal: validateNormal,
+    validateNotice: validateNotice,
+    validatePaidDate: validatePaidDate,
+    computeRefund: computeRefund,
+    compareNormalPrice: compareNormalPrice,
+    computeDeadline: computeDeadline,
+    judgeInstallment: judgeInstallment,
+    buildLetters: buildLetters
+  };
+})();
+</script>
+
+<script>
+(function () {
+  'use strict';
+  var Core = window.GymRefundCore;
+  var $ = function (id) { return document.getElementById(id); };
+  var todayStr = Core.fmtDate(new Date());
+  var touched = {};
+  var activeTab = 'calc';
+  var activeLetter = 'notice';
+  var currentLetters = null;
+  var copyTimer = null;
+
+  function radioVal(name) {
+    var els = document.querySelectorAll('input[name="' + name + '"]');
+    for (var i = 0; i < els.length; i++) if (els[i].checked) return els[i].value;
+    return '';
+  }
+
+  function moneyVal(id) {
+    return Core.toNumber($(id).value);
+  }
+
+  function intVal(id) {
+    var s = $(id).value.replace(/[^\d]/g, '');
+    return s === '' ? NaN : Number(s);
+  }
+
+  function setText(id, txt) { $(id).textContent = txt; }
+  function toggleClass(el, cls, on) { if (on) el.classList.add(cls); else el.classList.remove(cls); }
+
+  function readState() {
+    return {
+      industry: radioVal('grf-industry') || 'gym',
+      mode: radioVal('grf-mode') || 'period',
+      reason: radioVal('grf-reason') || 'consumer',
+      amount: moneyVal('grf-amount'),
+      totalDays: intVal('grf-days-total'),
+      elapsedDays: intVal('grf-days-used'),
+      totalCount: intVal('grf-count-total'),
+      usedCount: intVal('grf-count-used'),
+      useNormal: $('grf-normal-check').checked,
+      normalBasis: radioVal('grf-normal-basis') || 'unit',
+      normalUnit: moneyVal('grf-normal-unit'),
+      normalTotal: moneyVal('grf-normal-total'),
+      noticeDate: $('grf-notice-date').value,
+      method: radioVal('grf-method'),
+      months: Number($('grf-months').value),
+      paidDate: $('grf-paid-date').value,
+      paidOff: $('grf-paid-off').checked,
+      businessPurpose: $('grf-business-purpose').checked,
+      installReason: radioVal('grf-install-reason') || 'closed',
+      centerName: $('grf-center-name').value,
+      cardName: $('grf-card-name').value,
+      senderName: $('grf-sender-name').value,
+      contact: $('grf-contact').value,
+      today: todayStr
+    };
+  }
+
+  /* ---------- field error helpers ---------- */
+  function showErr(key, errId, inputId, msg) {
+    var el = $(errId);
+    var input = inputId ? $(inputId) : null;
+    var visible = !!msg && !!touched[key];
+    if (visible) {
+      if (el.textContent !== msg) el.textContent = msg;
+      el.classList.add('grf-show');
+    } else {
+      el.classList.remove('grf-show');
+    }
+    if (input) toggleClass(input, 'grf-invalid', visible);
+  }
+
+  function formatMoneyInput(el) {
+    var digits = el.value.replace(/[^\d]/g, '').slice(0, 10);
+    var n = digits === '' ? NaN : parseInt(digits, 10);
+    return { digits: digits, n: n, text: digits === '' ? '' : Core.formatNumber(n) };
+  }
+
+  /* ---------- render: statement (tab 1) ---------- */
+  function renderStatement(state, base, errs) {
+    var mode = Core.MODES[state.mode] || Core.MODES.period;
+    var reason = Core.REASONS[state.reason] || Core.REASONS.consumer;
+    var ind = Core.INDUSTRIES[state.industry] || Core.INDUSTRIES.gym;
+    setText('grf-stmt-sub', ind.label + ' · ' + mode.label + ' · ' + reason.label);
+
+    var outAmount = $('grf-out-amount'), outUsed = $('grf-out-used'), outPen = $('grf-out-pen'), outRefund = $('grf-out-refund');
+    var barUsed = $('grf-bar-used'), barPen = $('grf-bar-pen'), barRefund = $('grf-bar-refund');
+
+    if (!base) {
+      setText('grf-out-amount', isFinite(state.amount) && state.amount > 0 ? Core.formatWon(state.amount) : '—');
+      setText('grf-out-used-label', state.mode === 'count' ? '사용료' : '사용료');
+      setText('grf-out-used', '—');
+      setText('grf-out-pen-label', reason.penaltyLabel === '위약금' ? '위약금 (결제액의 10%)' : (reason.penaltyLabel === '배상금' ? '배상금 (결제액의 10%)' : '위약금'));
+      setText('grf-out-pen', '—');
+      setText('grf-out-refund', '0원');
+      toggleClass(outRefund, 'grf-zero', true);
+      outUsed.className = 'grf-neg'; outPen.className = 'grf-neg';
+      barUsed.style.width = '0%'; barPen.style.width = '0%'; barRefund.style.width = '0%';
+      toggleClass(barPen, 'grf-b-pen', state.reason !== 'business');
+      toggleClass(barPen, 'grf-b-bonus', state.reason === 'business');
+      toggleClass($('grf-dot-pen'), 'grf-dot-pen', state.reason !== 'business');
+      toggleClass($('grf-dot-pen'), 'grf-dot-bonus', state.reason === 'business');
+      var hasAmount = isFinite(state.amount) && state.amount > 0;
+      var anyErr = Object.keys(errs || {}).length > 0;
+      setText('grf-formula', hasAmount && anyErr ? '입력값을 확인하면 정산서가 바로 바뀝니다.' : '결제액과 이용 내역을 입력하면 산식이 표시됩니다.');
+      setText('grf-legend-pen', reason.penaltyLabel === '배상금' ? '배상금 가산' : (reason.penaltyLabel === '위약금 없음' ? '위약금 없음' : '위약금 공제'));
+      return;
+    }
+
+    setText('grf-out-amount', Core.formatWon(base.amount));
+
+    var usedLabel;
+    if (base.mode === 'period') usedLabel = '사용료 (' + base.usedUnits + '일 / ' + base.totalUnits + '일)';
+    else if (base.mode === 'count') usedLabel = '사용료 (' + base.usedUnits + '회 / ' + base.totalUnits + '회)';
+    else usedLabel = '사용료 (이용 개시 전)';
+    setText('grf-out-used-label', usedLabel);
+    setText('grf-out-used', '− ' + Core.formatWon(base.usedAmount));
+    outUsed.className = base.usedAmount > 0 ? 'grf-neg' : 'grf-zero';
+
+    if (base.reason === 'business') {
+      setText('grf-out-pen-label', '배상금 (결제액의 10% 가산)');
+      setText('grf-out-pen', '+ ' + Core.formatWon(base.penaltyAmount));
+      outPen.className = 'grf-pos';
+      setText('grf-legend-pen', '배상금 가산');
+      barPen.className = 'grf-b-bonus';
+      $('grf-dot-pen').className = 'grf-dot grf-dot-bonus';
+    } else if (base.reason === 'force') {
+      setText('grf-out-pen-label', '위약금 (불가항력 휴관)');
+      setText('grf-out-pen', '0원');
+      outPen.className = 'grf-zero';
+      setText('grf-legend-pen', '위약금 없음');
+      barPen.className = 'grf-b-pen';
+      $('grf-dot-pen').className = 'grf-dot grf-dot-pen';
+    } else {
+      setText('grf-out-pen-label', '위약금 (결제액의 10%)');
+      setText('grf-out-pen', '− ' + Core.formatWon(base.penaltyAmount));
+      outPen.className = 'grf-neg';
+      setText('grf-legend-pen', '위약금 공제');
+      barPen.className = 'grf-b-pen';
+      $('grf-dot-pen').className = 'grf-dot grf-dot-pen';
+    }
+
+    setText('grf-out-refund', Core.formatWon(base.refund));
+    toggleClass(outRefund, 'grf-zero', base.refund === 0);
+
+    var total = base.bar.total || 1;
+    barUsed.style.width = (base.bar.used / total * 100).toFixed(2) + '%';
+    barPen.style.width = (base.bar.penalty / total * 100).toFixed(2) + '%';
+    barRefund.style.width = (base.bar.refund / total * 100).toFixed(2) + '%';
+
+    setText('grf-formula', base.formula);
+  }
+
+  /* ---------- render: normal price compare ---------- */
+  function renderCompare(state, base, cmp, normalErrs) {
+    var empty = $('grf-compare-empty'), body = $('grf-compare-body');
+    if (!state.useNormal) {
+      empty.hidden = false; body.hidden = true; return;
+    }
+    if (base && base.mode === 'pre') {
+      empty.textContent = '이용 개시 전 해지는 정상가 공제와 관계없이 결제액에서 위약금만 정산합니다.';
+      empty.hidden = false; body.hidden = true; return;
+    }
+    if (!base || !cmp) {
+      empty.textContent = Object.keys(normalErrs || {}).length && touched['normal'] ? '정상가를 입력하면 차액을 비교합니다.' : '04번에서 정상가를 입력하면 법정 기준과의 차액을 표시합니다.';
+      empty.hidden = false; body.hidden = true; return;
+    }
+    empty.hidden = true; body.hidden = false;
+
+    setText('grf-cmp-legal', Core.formatWon(base.refund));
+    setText('grf-cmp-claim', Core.formatWon(cmp.centerRefund));
+
+    var diff = cmp.diff;
+    var diffEl = $('grf-cmp-diff');
+    if (diff > 0) { diffEl.textContent = '+ ' + Core.formatWon(diff); diffEl.className = 'grf-diff-pos'; }
+    else if (diff < 0) { diffEl.textContent = '− ' + Core.formatWon(Math.abs(diff)); diffEl.className = 'grf-diff-neg'; }
+    else { diffEl.textContent = '0원'; diffEl.className = 'grf-diff-zero'; }
+
+    var claimCell = $('grf-cmp-claim-cell');
+    toggleClass(claimCell, 'grf-vs-loss', diff > 0);
+
+    var unitLabel = base.mode === 'count' ? '1회' : '1일';
+    if (cmp.unitMultiple !== null && isFinite(cmp.unitMultiple)) {
+      setText('grf-cmp-note', '정상가 ' + unitLabel + ' ' + Core.formatWon(Math.round(cmp.normalUnit)) + ' = 실결제 단가의 ' + cmp.unitMultiple.toFixed(1) + '배');
+    } else {
+      setText('grf-cmp-note', '');
+    }
+
+    var usedUnit = base.mode === 'count' ? base.usedUnits + '회' : base.usedUnits + '일';
+    var detail;
+    if (diff > 0) {
+      detail = '정상가 ' + Core.formatWon(cmp.normalTotal) + '을 기준으로 ' + usedUnit + '을 공제하면 사용료가 ' + Core.formatWon(cmp.normalUsed) + '이 되어, 센터 주장 환불액은 ' + Core.formatWon(cmp.centerRefund) + '입니다. 실결제 기준 법정 환불액보다 ' + Core.formatWon(diff) + ' 적습니다.';
+    } else if (diff < 0) {
+      detail = '정상가 기준 사용료가 ' + Core.formatWon(cmp.normalUsed) + '으로 실결제 기준(' + Core.formatWon(base.usedAmount) + ')보다 적습니다. 센터 주장 금액이 법정 기준보다 ' + Core.formatWon(Math.abs(diff)) + ' 많으니 조건을 확인한 뒤 받으세요.';
+    } else {
+      detail = '정상가 기준으로 계산해도 법정 기준과 같은 금액입니다.';
+    }
+    setText('grf-cmp-detail', detail);
+
+    var warn = $('grf-cmp-warn');
+    if (diff > 0) {
+      warn.hidden = false;
+      var extra = state.reason === 'business' ? '' : ' 계약서에 별도 특약이 없다면 실제 결제금액 기준이 원칙입니다(요가·필라테스 표준약관 제9조, 소비자분쟁해결기준).';
+      setText('grf-cmp-warn', '센터 주장대로면 ' + Core.formatWon(diff) + '을 덜 받습니다. 정상가 공제 특약이 있어도 지나치게 과다하면 약관규제법 제9조·방문판매법 제32조로 다퉈 볼 수 있으니 1372 상담으로 확인하세요.' + extra);
+    } else if (cmp.exceeds) {
+      warn.hidden = false;
+      setText('grf-cmp-warn', '정상가 1' + (base.mode === 'count' ? '회' : '일') + ' 요금이 실결제 단가보다 높습니다. 할인 전 정상가를 이유로 환불액을 줄이는 것은 주요 분쟁 유형입니다.');
+    } else {
+      warn.hidden = true;
+    }
+  }
+
+  /* ---------- render: deadline ---------- */
+  function renderDeadline(state, base, deadline, noticeErr) {
+    var empty = $('grf-dl-empty'), body = $('grf-dl-body'), note = $('grf-dl-note');
+    if (!state.noticeDate || !deadline) {
+      empty.hidden = false; body.hidden = true; note.hidden = true;
+      if (noticeErr && touched['noticeDate']) { empty.textContent = noticeErr; }
+      else empty.textContent = '05번에서 해지 통지일을 넣으면 3영업일 반환 기한과 지연이자를 계산합니다.';
+      return;
+    }
+    empty.hidden = true; body.hidden = false; note.hidden = false;
+    setText('grf-dl-notice', Core.formatDateKo(state.noticeDate));
+    setText('grf-dl-due', deadline.dueKo);
+    var status = $('grf-dl-status');
+    if (deadline.onTime) {
+      if (deadline.dueToday) status.textContent = '오늘까지가 환불 기한';
+      else status.textContent = '기한까지 ' + deadline.daysLeft + '일 남음';
+      status.className = 'grf-ontime grf-num';
+    } else {
+      status.textContent = '기한 경과 ' + deadline.overdueDays + '일 · 지연이자 ' + Core.formatWon(deadline.interest);
+      status.className = 'grf-overdue grf-num';
+    }
+    note.textContent = deadline.onTime
+      ? '주말만 제외한 영업일 3일 기준이며 공휴일은 반영하지 않습니다. 지연이자는 환불액의 연 15%로 계산합니다.'
+      : '주말만 제외한 영업일 기준(공휴일 미반영). 지연이자 ' + Core.formatWon(deadline.interest) + ' = 환불액 × 연 15% × ' + deadline.overdueDays + '일 ÷ 365.';
+  }
+
+  /* ---------- render: installment verdict ---------- */
+  function renderInstallment(state, res, verdictElClass) {
+    var verdict = $('grf-inst-verdict');
+    verdict.className = 'grf-verdict ' + verdictElClass;
+    setText('grf-inst-title', res.title);
+    setText('grf-inst-detail', res.detail);
+
+    var remMain = $('grf-tile-remaining-main'), remSub = $('grf-tile-remaining-sub');
+    if (res.remaining) {
+      setText('grf-tile-remaining-main', Core.formatWon(res.remaining.principal));
+      toggleClass(remMain, 'grf-zero', res.remaining.principal === 0);
+      setText('grf-tile-remaining-sub', res.remaining.installments === 0 ? '남은 회차 없음' : res.remaining.months + '개월 중 ' + res.remaining.installments + '회 남음 · 원금 기준');
+    } else {
+      setText('grf-tile-remaining-main', '—');
+      toggleClass(remMain, 'grf-zero', true);
+      setText('grf-tile-remaining-sub', state.method === 'card_installment' ? '결제일을 입력하면 회차 계산' : '신용카드 할부가 아닙니다');
+    }
+
+    var elMain = $('grf-tile-elapsed-main'), elSub = $('grf-tile-elapsed-sub');
+    if (res.withdrawal && res.withdrawal.evaluated && !res.withdrawal.future) {
+      setText('grf-tile-elapsed-main', res.withdrawal.elapsed + '일');
+      toggleClass(elMain, 'grf-zero', false);
+      if (res.withdrawal.within) {
+        setText('grf-tile-elapsed-sub', '청약철회 7일 이내 · ' + res.withdrawal.deadlineKo + '까지');
+      } else {
+        setText('grf-tile-elapsed-sub', '청약철회 7일 지남');
+      }
+    } else if (res.withdrawal && res.withdrawal.future) {
+      setText('grf-tile-elapsed-main', '—');
+      toggleClass(elMain, 'grf-zero', true);
+      setText('grf-tile-elapsed-sub', '결제일이 오늘보다 뒤입니다');
+    } else {
+      setText('grf-tile-elapsed-main', '—');
+      toggleClass(elMain, 'grf-zero', true);
+      setText('grf-tile-elapsed-sub', '결제일 입력 시 계산');
+    }
+
+    var ul = $('grf-inst-issues');
+    ul.innerHTML = '';
+    (res.issues || []).forEach(function (it) {
+      var li = document.createElement('li');
+      li.className = 'grf-issue grf-issue-' + it.tone;
+      li.textContent = it.text;
+      ul.appendChild(li);
+    });
+  }
+
+  /* ---------- render: letters ---------- */
+  function renderLetters(state) {
+    var letters = Core.buildLetters(state);
+    currentLetters = letters;
+    var area = $('grf-letter-area');
+    var btn = $('grf-copy');
+    if (!letters) {
+      area.value = '결제금액과 이용 내역(1번 탭)을 입력하면 문안이 자동으로 채워집니다.';
+      btn.disabled = true;
+      return letters;
+    }
+    btn.disabled = false;
+    var found = null;
+    for (var i = 0; i < letters.length; i++) if (letters[i].id === activeLetter) found = letters[i];
+    if (!found) found = letters[0];
+    area.value = found.text;
+    return letters;
+  }
+
+  function setCopyStatus(msg, bad) {
+    var el = $('grf-copy-status');
+    el.textContent = msg;
+    toggleClass(el, 'grf-copy-bad', !!bad);
+    if (copyTimer) clearTimeout(copyTimer);
+    if (msg) copyTimer = setTimeout(function () { el.textContent = ''; }, 3000);
+  }
+
+  function legacyCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '-1000px';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function copyActive() {
+    var area = $('grf-letter-area');
+    if ($('grf-copy').disabled) return;
+    var text = area.value;
+    var done = function (ok) {
+      if (ok) setCopyStatus('문안을 복사했습니다. 붙여 넣어 바로 보내세요.', false);
+      else setCopyStatus('복사에 실패했습니다. 문안을 길게 눌러 직접 복사해 주세요.', true);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(legacyCopy(text)); });
+    } else {
+      done(legacyCopy(text));
+    }
+  }
+
+  /* ---------- tabs ---------- */
+  var TAB_IDS = ['grf-tab-calc', 'grf-tab-install'];
+  var PANEL_IDS = ['grf-panel-calc', 'grf-panel-install'];
+  var TAB_KEYS = ['calc', 'install'];
+
+  function selectTab(key, focus) {
+    activeTab = key;
+    for (var i = 0; i < TAB_KEYS.length; i++) {
+      var tab = $(TAB_IDS[i]), panel = $(PANEL_IDS[i]);
+      var on = TAB_KEYS[i] === key;
+      tab.setAttribute('aria-selected', on ? 'true' : 'false');
+      tab.setAttribute('tabindex', on ? '0' : '-1');
+      tab.classList.toggle('grf-active', on);
+      panel.hidden = !on;
+      if (on && focus) tab.focus();
+    }
+    if (typeof render === 'function' && $('grf-mbar')) render();
+  }
+
+  /* ---------- main render ---------- */
+  function render() {
+    var state = readState();
+
+    /* conditional groups */
+    $('grf-group-period').hidden = state.mode !== 'period';
+    $('grf-help-used').hidden = state.mode !== 'period';
+    $('grf-group-count').hidden = state.mode !== 'count';
+    $('grf-help-count').hidden = state.mode !== 'count';
+    $('grf-help-pre').hidden = state.mode !== 'pre';
+
+    $('grf-group-normal').hidden = !state.useNormal;
+    $('grf-wrap-normal-unit').hidden = state.normalBasis !== 'unit';
+    $('grf-wrap-normal-total').hidden = state.normalBasis !== 'total';
+
+    $('grf-group-months').hidden = state.method !== 'card_installment';
+
+    /* option notes */
+    setText('grf-industry-note', (Core.INDUSTRIES[state.industry] || Core.INDUSTRIES.gym).note);
+    setText('grf-mode-note', (Core.MODES[state.mode] || Core.MODES.period).note);
+    setText('grf-reason-note', (Core.REASONS[state.reason] || Core.REASONS.consumer).note);
+
+    /* errors */
+    var errs = Core.validateCalc(state);
+    var normalErrs = Core.validateNormal(state);
+    var noticeErrs = Core.validateNotice(state.noticeDate, todayStr);
+    var paidErrs = Core.validatePaidDate(state.paidDate, todayStr);
+
+    showErr('amount', 'grf-err-amount', 'grf-amount', errs.amount || '');
+    showErr('amount', 'grf-err-amount2', 'grf-amount2', errs.amount || '');
+    showErr('totalDays', 'grf-err-totalDays', 'grf-days-total', state.mode === 'period' ? (errs.totalDays || '') : '');
+    showErr('elapsedDays', 'grf-err-elapsedDays', 'grf-days-used', state.mode === 'period' ? (errs.elapsedDays || '') : '');
+    showErr('totalCount', 'grf-err-totalCount', 'grf-count-total', state.mode === 'count' ? (errs.totalCount || '') : '');
+    showErr('usedCount', 'grf-err-usedCount', 'grf-count-used', state.mode === 'count' ? (errs.usedCount || '') : '');
+    showErr('normal', 'grf-err-normalUnit', 'grf-normal-unit', state.normalBasis === 'unit' ? (normalErrs.normalUnit || '') : '');
+    showErr('normal', 'grf-err-normalTotal', 'grf-normal-total', state.normalBasis === 'total' ? (normalErrs.normalTotal || '') : '');
+    showErr('noticeDate', 'grf-err-noticeDate', 'grf-notice-date', noticeErrs.noticeDate || '');
+    showErr('paidDate', 'grf-err-paidDate', 'grf-paid-date', paidErrs.paidDate || '');
+
+    /* refund statement */
+    var base = Core.computeRefund(state);
+    renderStatement(state, base, errs);
+
+    /* normal price compare */
+    var cmp = null;
+    if (base && state.useNormal && state.mode !== 'pre' && Object.keys(normalErrs).length === 0) {
+      cmp = Core.compareNormalPrice(state, base);
+    }
+    renderCompare(state, base, cmp, normalErrs);
+
+    /* deadline */
+    var deadline = null;
+    if (state.noticeDate && Object.keys(noticeErrs).length === 0) {
+      deadline = Core.computeDeadline(state.noticeDate, base ? base.refund : 0, todayStr);
+    }
+    renderDeadline(state, base, deadline, noticeErrs.noticeDate);
+
+    /* installment verdict */
+    var inst = Core.judgeInstallment(state, todayStr);
+    var vClass = 'grf-v-wait';
+    if (inst.verdict === 'eligible') vClass = 'grf-v-eligible';
+    else if (inst.verdict === 'excluded') vClass = 'grf-v-ban';
+    else if (inst.verdict !== 'need_input') vClass = 'grf-v-no';
+    renderInstallment(state, inst, vClass);
+
+    /* letters */
+    renderLetters(state);
+
+    /* mobile bar */
+    renderMobileBar(state, base, inst);
+  }
+
+  /* ---------- mobile summary bar ---------- */
+  var INST_SHORT = {
+    need_input: '결제 조건 입력 전',
+    eligible: '할부항변권 행사 대상',
+    excluded: '사업 목적 거래 제외',
+    not_installment: '할부 결제가 아님',
+    below_amount: '20만 원 미만',
+    below_term: '3개월 미만',
+    paid_off: '이미 완납'
+  };
+
+  function renderMobileBar(state, base, inst) {
+    var label = $('grf-mbar-label'), value = $('grf-mbar-value'), btn = $('grf-mbar-btn');
+    if (activeTab === 'calc') {
+      label.textContent = '예상 환불액';
+      value.className = 'grf-mbar-value' + (base && base.refund > 0 ? '' : ' grf-mbar-zero');
+      value.textContent = base ? Core.formatWon(base.refund) : '—';
+      btn.textContent = '정산서 보기';
+    } else {
+      label.textContent = '할부항변권 판별';
+      value.className = 'grf-mbar-value grf-mbar-text';
+      value.textContent = INST_SHORT[inst.verdict] || '판별 결과';
+      btn.textContent = '결과 보기';
+    }
+  }
+
+  /* ---------- events ---------- */
+  var moneyInputs = document.querySelectorAll('#grf-app input[data-money]');
+  for (var i = 0; i < moneyInputs.length; i++) {
+    moneyInputs[i].addEventListener('input', function (ev) {
+      var el = ev.target;
+      var res = formatMoneyInput(el);
+      el.value = res.text;
+      touched[el.getAttribute('data-money')] = true;
+      if (el.getAttribute('data-money') === 'amount') {
+        touched['amount'] = true;
+        var other = el.id === 'grf-amount' ? $('grf-amount2') : $('grf-amount');
+        if (other.value !== res.text) other.value = res.text;
+      }
+      if (el.getAttribute('data-money') === 'normalUnit' || el.getAttribute('data-money') === 'normalTotal') touched['normal'] = true;
+      render();
+    });
+    moneyInputs[i].addEventListener('blur', function (ev) {
+      var el = ev.target;
+      touched[el.getAttribute('data-money')] = true;
+      if (el.getAttribute('data-money') === 'normalUnit' || el.getAttribute('data-money') === 'normalTotal') touched['normal'] = true;
+      render();
+    });
+  }
+
+  var intInputs = document.querySelectorAll('#grf-app input[data-int]');
+  for (var j = 0; j < intInputs.length; j++) {
+    intInputs[j].addEventListener('input', function (ev) {
+      var el = ev.target;
+      var digits = el.value.replace(/[^\d]/g, '').slice(0, 5).replace(/^0+(?=\d)/, '');
+      el.value = digits;
+      touched[el.getAttribute('data-int')] = true;
+      render();
+    });
+    intInputs[j].addEventListener('blur', function (ev) {
+      touched[ev.target.getAttribute('data-int')] = true;
+      render();
+    });
+  }
+
+  $('grf-notice-date').addEventListener('input', function () { touched['noticeDate'] = true; render(); });
+  $('grf-notice-date').addEventListener('change', function () { touched['noticeDate'] = true; render(); });
+  $('grf-paid-date').addEventListener('input', function () { touched['paidDate'] = true; render(); });
+  $('grf-paid-date').addEventListener('change', function () { touched['paidDate'] = true; render(); });
+  $('grf-months').addEventListener('change', render);
+
+  var radios = document.querySelectorAll('#grf-app input[type="radio"], #grf-app input[type="checkbox"]');
+  for (var k = 0; k < radios.length; k++) {
+    radios[k].addEventListener('change', function () { render(); });
+  }
+
+  ['grf-center-name', 'grf-card-name', 'grf-sender-name', 'grf-contact'].forEach(function (id) {
+    $(id).addEventListener('input', render);
+  });
+
+  /* tabs */
+  for (var t = 0; t < TAB_IDS.length; t++) {
+    (function (idx) {
+      var tab = $(TAB_IDS[idx]);
+      tab.addEventListener('click', function () { selectTab(TAB_KEYS[idx], false); });
+      tab.addEventListener('keydown', function (ev) {
+        if (ev.key === 'ArrowRight' || ev.key === 'ArrowLeft') {
+          ev.preventDefault();
+          var next = (idx + (ev.key === 'ArrowRight' ? 1 : TAB_IDS.length - 1)) % TAB_IDS.length;
+          selectTab(TAB_KEYS[next], true);
+        }
+      });
+    })(t);
+  }
+
+  /* letter tabs */
+  var ltabEls = document.querySelectorAll('.grf-ltab');
+  function selectLetter(id, focus) {
+    activeLetter = id;
+    for (var i = 0; i < ltabEls.length; i++) {
+      var on = ltabEls[i].getAttribute('data-letter') === id;
+      ltabEls[i].setAttribute('aria-selected', on ? 'true' : 'false');
+      ltabEls[i].setAttribute('tabindex', on ? '0' : '-1');
+      if (on && focus) ltabEls[i].focus();
+    }
+    setCopyStatus('', false);
+    renderLetters(readState());
+  }
+  for (var l = 0; l < ltabEls.length; l++) {
+    (function (idx) {
+      ltabEls[idx].addEventListener('click', function () { selectLetter(ltabEls[idx].getAttribute('data-letter'), false); });
+      ltabEls[idx].addEventListener('keydown', function (ev) {
+        if (ev.key === 'ArrowRight' || ev.key === 'ArrowLeft') {
+          ev.preventDefault();
+          var next = (idx + (ev.key === 'ArrowRight' ? 1 : ltabEls.length - 1)) % ltabEls.length;
+          selectLetter(ltabEls[next].getAttribute('data-letter'), true);
+        }
+      });
+    })(l);
+  }
+
+  $('grf-copy').addEventListener('click', copyActive);
+
+  $('grf-mbar-btn').addEventListener('click', function () {
+    var target = activeTab === 'calc' ? $('grf-stmt-card') : $('grf-inst-verdict');
+    if (target && target.scrollIntoView) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  /* init */
+  $('grf-today').textContent = todayStr;
+  selectTab('calc', false);
+  render();
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "9b26cd991e1f47d6bee45c0866488150"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
