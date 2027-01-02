@@ -7,244 +7,333 @@
 <meta name="description" content="설치 없이 브라우저에서 바로 쓰는 무료 한국어 웹도구 모음. 해외직구 반품 관부가세 환급 자가진단기와 대규모 행사 숙박 일방 취소 200% 배상 진단기, 헬스장·필라테스 중도해지 환불 정산기와 할부항변권 판별기 등을 무료로 제공합니다.">
 <style>
   :root {
-    --bg: #eef2f8;
-    --card: #ffffff;
-    --ink: #13233f;
-    --ink-2: #42536e;
-    --ink-3: #6a7a93;
-    --line: #d9e2ee;
-    --primary: #1d4ed8;
-    --primary-deep: #163c8c;
-    --navy: #16294a;
+    --canvas: #F6F7F8;
+    --paper: #FFFFFF;
+    --ink: #111827;
+    --ink2: #4B5563;
+    --ink3: #6B7280;
+    --line: #E5E7EB;
+    --line2: #D1D5DB;
+    --fill: #F3F4F6;
+    --accent: #0F5C4D;
+    --accent-deep: #0B463A;
+    --accent-soft: #EAF2EF;
+    --accent-line: #BFD8D1;
   }
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
   body {
     margin: 0;
-    background: var(--bg);
+    background: var(--canvas);
     color: var(--ink);
-    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
-    line-height: 1.6;
-    letter-spacing: -0.01em;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+    font-size: 15px;
+    line-height: 1.55;
+    letter-spacing: -0.005em;
+    -webkit-tap-highlight-color: rgba(15, 92, 77, .10);
+  }
+  .wrap {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 28px 56px;
   }
   a { color: inherit; }
-  .wrap {
-    max-width: 860px;
-    margin: 0 auto;
-    padding: 20px 16px 40px;
+
+  /* Masthead */
+  .masthead { padding: 52px 0 30px; border-bottom: 1px solid var(--line2); }
+  .kicker {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    color: var(--accent);
   }
-  .hero {
-    background: linear-gradient(135deg, #16294a 0%, #23477f 100%);
-    color: #ffffff;
-    border-radius: 20px;
-    padding: 28px 22px 24px;
-    margin-bottom: 18px;
+  .kicker::before { content: ""; display: inline-block; width: 22px; height: 2px; background: var(--accent); }
+  .masthead h1 {
+    margin: 0 0 14px;
+    font-size: 38px;
+    line-height: 1.22;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    color: var(--ink);
+    word-break: keep-all;
   }
-  .hero .badges {
+  .lede {
+    margin: 0;
+    max-width: 720px;
+    font-size: 15.5px;
+    line-height: 1.65;
+    color: var(--ink2);
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  .meta-line {
     display: flex;
     flex-wrap: wrap;
-    gap: 6px;
-    margin-bottom: 14px;
+    gap: 4px 22px;
+    margin-top: 18px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+    font-size: 12.5px;
+    color: var(--ink3);
+    line-height: 1.55;
   }
-  .hero .badge {
-    font-size: 12px;
+  .meta-line b { font-weight: 600; color: var(--ink2); font-variant-numeric: tabular-nums; }
+
+  /* Section head */
+  .section-head {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin: 34px 0 18px;
+  }
+  .section-kicker {
+    font-size: 11.5px;
     font-weight: 700;
-    padding: 4px 10px;
-    border-radius: 999px;
-    background: rgba(255, 255, 255, .14);
-    color: #e7eefc;
-    border: 1px solid rgba(255, 255, 255, .22);
+    letter-spacing: .08em;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
   }
-  .hero h1 {
-    margin: 0 0 8px;
-    font-size: 26px;
-    line-height: 1.3;
-    font-weight: 800;
-    letter-spacing: -0.02em;
-  }
-  .hero p {
+  .section-head h2 {
     margin: 0;
-    font-size: 15px;
-    color: #d5e0f5;
-  }
-  .section-title {
-    margin: 22px 4px 10px;
-    font-size: 15px;
+    font-size: 16px;
     font-weight: 800;
-    color: var(--ink-2);
-    letter-spacing: 0.01em;
-  }
-  .tool-card {
-    display: block;
-    text-decoration: none;
-    background: var(--card);
-    border: 1px solid var(--line);
-    border-radius: 18px;
-    padding: 20px 18px;
-    box-shadow: 0 6px 18px rgba(22, 41, 74, .06);
-    transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
-  }
-  .tool-card:hover,
-  .tool-card:focus-visible {
-    transform: translateY(-2px);
-    border-color: #b9c9e6;
-    box-shadow: 0 10px 24px rgba(22, 41, 74, .12);
-    outline: none;
-  }
-  .tool-card .tag {
-    display: inline-block;
-    font-size: 12px;
-    font-weight: 700;
-    color: var(--primary-deep);
-    background: #e9f0ff;
-    border-radius: 999px;
-    padding: 3px 10px;
-    margin-bottom: 10px;
-  }
-  .tool-card h2 {
-    margin: 0 0 8px;
-    font-size: 19px;
-    line-height: 1.35;
-    font-weight: 800;
+    letter-spacing: -0.015em;
     color: var(--ink);
   }
+
+  /* Tool index grid */
+  .grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  .tool-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 22px 22px 20px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: var(--paper);
+    text-decoration: none;
+    transition: border-color .12s, background .12s;
+  }
+  .tool-card:hover { border-color: var(--accent); background: #FCFDFD; }
+  .tool-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .card-top {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .card-no {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+  }
+  .tag {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--ink3);
+  }
+  .tool-card h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    line-height: 1.38;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
   .tool-card p {
-    margin: 0 0 14px;
-    font-size: 14.5px;
-    color: var(--ink-2);
+    margin: 0 0 12px;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: var(--ink2);
+    word-break: keep-all;
+    overflow-wrap: anywhere;
   }
   .tool-card ul {
-    margin: 0 0 16px;
-    padding: 0 0 0 18px;
-    font-size: 13.5px;
-    color: var(--ink-3);
+    list-style: none;
+    margin: 0 0 18px;
+    padding: 0;
   }
-  .tool-card li { margin: 2px 0; }
-  .tool-card .go {
-    display: inline-block;
-    background: var(--primary);
-    color: #ffffff;
-    font-size: 14.5px;
-    font-weight: 700;
-    padding: 10px 16px;
-    border-radius: 12px;
-  }
-  .tool-card:hover .go { background: var(--primary-deep); }
-  .note {
-    margin: 18px 4px 0;
-    font-size: 12.5px;
-    color: var(--ink-3);
-  }
-  footer {
-    margin-top: 28px;
-    padding-top: 18px;
+  .tool-card li {
+    position: relative;
+    padding: 6px 0 6px 14px;
     border-top: 1px solid var(--line);
-    text-align: center;
+    font-size: 12.5px;
+    line-height: 1.55;
+    color: var(--ink2);
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  .tool-card li:first-child { border-top: 0; }
+  .tool-card li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 13px;
+    width: 4px;
+    height: 4px;
+    background: var(--ink3);
+  }
+  .tool-card li:first-child::before { top: 13px; }
+  .go {
+    margin-top: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
     font-size: 13.5px;
-    color: var(--ink-3);
+    font-weight: 700;
+    color: var(--accent-deep);
+    line-height: 1.4;
+  }
+  .go .arrow { transition: transform .12s; }
+  .tool-card:hover .go .arrow { transform: translateX(3px); }
+
+  .note {
+    margin: 22px 0 0;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    font-size: 12.5px;
+    line-height: 1.65;
+    color: var(--ink3);
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+
+  footer {
+    margin-top: 30px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line2);
+    font-size: 12.5px;
+    color: var(--ink3);
+    line-height: 1.6;
   }
   footer a {
-    color: var(--primary-deep);
-    font-weight: 700;
-    text-decoration: none;
-    border-bottom: 1px solid rgba(22, 60, 140, .3);
+    color: var(--accent-deep);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
   }
-  footer a:hover { border-bottom-color: var(--primary-deep); }
-  @media (max-width: 480px) {
-    .wrap { padding: 14px 12px 32px; }
-    .hero { padding: 22px 16px 20px; border-radius: 18px; }
-    .hero h1 { font-size: 22px; }
-    .tool-card { padding: 18px 15px; }
-    .tool-card h2 { font-size: 17.5px; }
+
+  @media (min-width: 760px) {
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  }
+  @media (max-width: 600px) {
+    .wrap { padding: 0 16px 44px; }
+    .masthead { padding: 32px 0 22px; }
+    .masthead h1 { font-size: 30px; }
+    .lede { font-size: 14.5px; }
+    .tool-card { padding: 18px 16px 16px; }
+    .tool-card h3 { font-size: 16.5px; }
+  }
+  @media (max-width: 360px) {
+    .masthead h1 { font-size: 26px; }
+    .tool-card h3 { font-size: 15.5px; }
   }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header class="hero">
-    <div class="badges">
-      <span class="badge">무료</span>
-      <span class="badge">회원가입 없음</span>
-      <span class="badge">서버 전송 없음</span>
-    </div>
+  <header class="masthead">
+    <div class="kicker">무료 웹도구 · 회원가입 없음 · 서버 전송 없음</div>
     <h1>무료 웹도구 모음</h1>
-    <p>설치도 로그인도 필요 없습니다. 스마트폰이나 PC 브라우저에서 바로 계산하고 확인하세요. 입력한 내용은 기기 밖으로 전송되지 않습니다.</p>
+    <p class="lede">설치도 로그인도 필요 없습니다. 스마트폰이나 PC 브라우저에서 바로 계산하고 확인하세요. 입력한 내용은 기기 밖으로 전송되지 않습니다.</p>
+    <div class="meta-line">
+      <span>도구 <b>6개</b></span>
+      <span>이용 <b>무료</b></span>
+      <span>입력값 <b>서버 전송 없음</b></span>
+    </div>
   </header>
 
   <main>
-    <div class="section-title">지금 쓸 수 있는 도구</div>
+    <div class="section-head">
+      <span class="section-kicker">INDEX</span>
+      <h2>지금 쓸 수 있는 도구</h2>
+    </div>
 
-    <a class="tool-card" href="./customs-refund/">
-      <span class="tag">해외직구 · 세금</span>
-      <h2>해외직구 반품 관부가세 환급 자가진단기 &amp; 순회수액 계산기</h2>
-      <p>반품한 해외직구 물품의 관세·수입부가세를 돌려받을 수 있는지, 언제까지 보내야 하는지 한 번에 확인하세요.</p>
-      <ul>
-        <li>수입신고 수리일 기준 6개월 반송 기한 계산</li>
-        <li>5년 청구 시효와 200만 원 기준 수출신고 경로 안내</li>
-        <li>예상 순회수액과 맞춤 서류 체크리스트 제공</li>
-      </ul>
-      <span class="go">무료로 자가진단하기 →</span>
-    </a>
+    <div class="grid">
+      <a class="tool-card" href="./customs-refund/">
+        <div class="card-top"><span class="card-no">01</span><span class="tag">해외직구 · 세금</span></div>
+        <h3>해외직구 반품 관부가세 환급 자가진단기 &amp; 순회수액 계산기</h3>
+        <p>반품한 해외직구 물품의 관세·수입부가세를 돌려받을 수 있는지, 언제까지 보내야 하는지 한 번에 확인하세요.</p>
+        <ul>
+          <li>수입신고 수리일 기준 6개월 반송 기한 계산</li>
+          <li>5년 청구 시효와 200만 원 기준 수출신고 경로 안내</li>
+          <li>예상 순회수액과 맞춤 서류 체크리스트 제공</li>
+        </ul>
+        <span class="go">무료로 자가진단하기 <span class="arrow" aria-hidden="true">→</span></span>
+      </a>
 
-    <a class="tool-card" href="./lodging-refund/" style="margin-top: 14px;">
-      <span class="tag">숙박 · 소비자분쟁</span>
-      <h2>대규모 행사 숙박 일방 취소 200% 배상 진단기</h2>
-      <p>대규모 행사 지역 숙박 예약을 업소가 일방 취소했을 때 200% 배상 대상인지, 청구액은 얼마인지 한 번에 확인하세요.</p>
-      <ul>
-        <li>2026년 12월 31일 시행 소비자분쟁해결기준 요건·예외 사유 판별</li>
-        <li>계약금 환급·총요금 200% 배상금 계산과 초과예약 24시간 통보 계산</li>
-        <li>증빙 체크리스트와 1372 상담 문안 복사</li>
-      </ul>
-      <span class="go">무료로 자가진단하기 →</span>
-    </a>
+      <a class="tool-card" href="./lodging-refund/">
+        <div class="card-top"><span class="card-no">02</span><span class="tag">숙박 · 소비자분쟁</span></div>
+        <h3>대규모 행사 숙박 일방 취소 200% 배상 진단기</h3>
+        <p>대규모 행사 지역 숙박 예약을 업소가 일방 취소했을 때 200% 배상 대상인지, 청구액은 얼마인지 한 번에 확인하세요.</p>
+        <ul>
+          <li>2026년 12월 31일 시행 소비자분쟁해결기준 요건·예외 사유 판별</li>
+          <li>계약금 환급·총요금 200% 배상금 계산과 초과예약 24시간 통보 계산</li>
+          <li>증빙 체크리스트와 1372 상담 문안 복사</li>
+        </ul>
+        <span class="go">무료로 자가진단하기 <span class="arrow" aria-hidden="true">→</span></span>
+      </a>
 
-    <a class="tool-card" href="./rental-refund/" style="margin-top: 14px;">
-      <span class="tag">가전렌탈 · 소비자분쟁</span>
-      <h2>가전 구독·렌탈 부품 단종 위약금 0원·환급금 계산기</h2>
-      <p>가전 구독·렌탈 부품이 계약기간 중 단종됐을 때 계속 이용과 위약금 0원 해지 중 무엇을 고를 수 있는지, 환급금은 얼마인지 한 번에 확인하세요.</p>
-      <ul>
-        <li>2026년 12월 31일 시행 소비자분쟁해결기준 계속 이용·해지 선택권 해당 여부 판별</li>
-        <li>등록비 상당 손해배상금·소유권 이전 환급금(감가상각)과 해지월 일할 정산 계산</li>
-        <li>장애 기간 사용료 면제·증빙 체크리스트와 1372 상담 문안 복사</li>
-      </ul>
-      <span class="go">무료로 자가진단하기 →</span>
-    </a>
+      <a class="tool-card" href="./rental-refund/">
+        <div class="card-top"><span class="card-no">03</span><span class="tag">가전렌탈 · 소비자분쟁</span></div>
+        <h3>가전 구독·렌탈 부품 단종 위약금 0원·환급금 계산기</h3>
+        <p>가전 구독·렌탈 부품이 계약기간 중 단종됐을 때 계속 이용과 위약금 0원 해지 중 무엇을 고를 수 있는지, 환급금은 얼마인지 한 번에 확인하세요.</p>
+        <ul>
+          <li>2026년 12월 31일 시행 소비자분쟁해결기준 계속 이용·해지 선택권 해당 여부 판별</li>
+          <li>등록비 상당 손해배상금·소유권 이전 환급금(감가상각)과 해지월 일할 정산 계산</li>
+          <li>장애 기간 사용료 면제·증빙 체크리스트와 1372 상담 문안 복사</li>
+        </ul>
+        <span class="go">무료로 자가진단하기 <span class="arrow" aria-hidden="true">→</span></span>
+      </a>
 
-    <a class="tool-card" href="./app-refund/" style="margin-top: 14px;">
-      <span class="tag">앱구독 · 인앱결제</span>
-      <h2>앱 구독·인앱결제 환불 판별기 &amp; 중도해지 정산기</h2>
-      <p>구글플레이·앱스토어·웹 결제로 산 앱 구독을 환불받을 수 있는지, 중도해지하면 얼마를 돌려받는지 한 번에 확인하세요.</p>
-      <ul>
-        <li>Google Play 48시간·Apple 7일·전자상거래법 7일 청약철회 마감일과 3영업일 환급 기한 계산</li>
-        <li>정기구독 이용일수 공제·잔여기간 10% 위약금과 사업자 귀책 10% 가산 환급액 계산</li>
-        <li>증빙 체크리스트와 개발사 환불 요청 문안(한/영)·1372 상담 문안 복사</li>
-      </ul>
-      <span class="go">무료로 자가진단하기 →</span>
-    </a>
+      <a class="tool-card" href="./app-refund/">
+        <div class="card-top"><span class="card-no">04</span><span class="tag">앱구독 · 인앱결제</span></div>
+        <h3>앱 구독·인앱결제 환불 판별기 &amp; 중도해지 정산기</h3>
+        <p>구글플레이·앱스토어·웹 결제로 산 앱 구독을 환불받을 수 있는지, 중도해지하면 얼마를 돌려받는지 한 번에 확인하세요.</p>
+        <ul>
+          <li>Google Play 48시간·Apple 7일·전자상거래법 7일 청약철회 마감일과 3영업일 환급 기한 계산</li>
+          <li>정기구독 이용일수 공제·잔여기간 10% 위약금과 사업자 귀책 10% 가산 환급액 계산</li>
+          <li>증빙 체크리스트와 개발사 환불 요청 문안(한/영)·1372 상담 문안 복사</li>
+        </ul>
+        <span class="go">무료로 자가진단하기 <span class="arrow" aria-hidden="true">→</span></span>
+      </a>
 
-    <a class="tool-card" href="./financial-block/" style="margin-top: 14px;">
-      <span class="tag">금융 · 보이스피싱 예방</span>
-      <h2>금융거래 안심차단 3종 · 노출자 등록 판별기</h2>
-      <p>여신·비대면 계좌·오픈뱅킹 안심차단 3종과 노출자 등록의 생활거래 영향·영업점 해제 경로 판별</p>
-      <ul>
-        <li>여신거래·비대면 계좌개설·오픈뱅킹 안심차단 3종과 개인정보노출자 등록·엠세이퍼 가입제한 조합별 영향 판별</li>
-        <li>신규 대출·카드발급, 기존 카드·계좌, 오픈뱅킹 간편결제·지역사랑상품권, 휴대폰 신규 개통 차단 여부 즉시 확인</li>
-        <li>서비스별 신청·조회·해제 경로와 대리인 위임서류 체크리스트, 사기 문자 자가 점검·긴급 번호(1394·112·1332)</li>
-      </ul>
-      <span class="go">무료로 자가진단하기 →</span>
-    </a>
+      <a class="tool-card" href="./financial-block/">
+        <div class="card-top"><span class="card-no">05</span><span class="tag">금융 · 보이스피싱 예방</span></div>
+        <h3>금융거래 안심차단 3종 · 노출자 등록 판별기</h3>
+        <p>여신·비대면 계좌·오픈뱅킹 안심차단 3종과 노출자 등록의 생활거래 영향·영업점 해제 경로 판별</p>
+        <ul>
+          <li>여신거래·비대면 계좌개설·오픈뱅킹 안심차단 3종과 개인정보노출자 등록·엠세이퍼 가입제한 조합별 영향 판별</li>
+          <li>신규 대출·카드발급, 기존 카드·계좌, 오픈뱅킹 간편결제·지역사랑상품권, 휴대폰 신규 개통 차단 여부 즉시 확인</li>
+          <li>서비스별 신청·조회·해제 경로와 대리인 위임서류 체크리스트, 사기 문자 자가 점검·긴급 번호(1394·112·1332)</li>
+        </ul>
+        <span class="go">무료로 자가진단하기 <span class="arrow" aria-hidden="true">→</span></span>
+      </a>
 
-    <a class="tool-card" href="./gym-refund/" style="margin-top: 14px;">
-      <span class="tag">헬스장·필라테스 · 환불</span>
-      <h2>헬스장·필라테스·PT 중도해지 환불 정산기 &amp; 할부항변권 판별기</h2>
-      <p>중도해지하면 얼마를 돌려받는지, 센터가 정상가를 주장하면 차액이 얼마인지 한 번에 확인하세요.</p>
-      <ul>
-        <li>2026년 12월 31일 시행 소비자분쟁해결기준 편입·체육시설법 시행령 별표 3의2 기준 환불액·위약금 10% 정산서</li>
-        <li>정상가 공제 vs 실결제 기준 차액 비교, 3영업일 반환 기한·연 15% 지연이자 계산</li>
-        <li>폐업·먹튀 시 신용카드 할부항변권(20만 원·3개월) 판별과 카드사·1372 문안 복사</li>
-      </ul>
-      <span class="go">무료로 계산하기 →</span>
-    </a>
+      <a class="tool-card" href="./gym-refund/">
+        <div class="card-top"><span class="card-no">06</span><span class="tag">헬스장·필라테스 · 환불</span></div>
+        <h3>헬스장·필라테스·PT 중도해지 환불 정산기 &amp; 할부항변권 판별기</h3>
+        <p>중도해지하면 얼마를 돌려받는지, 센터가 정상가를 주장하면 차액이 얼마인지 한 번에 확인하세요.</p>
+        <ul>
+          <li>2026년 12월 31일 시행 소비자분쟁해결기준 편입·체육시설법 시행령 별표 3의2 기준 환불액·위약금 10% 정산서</li>
+          <li>정상가 공제 vs 실결제 기준 차액 비교, 3영업일 반환 기한·연 15% 지연이자 계산</li>
+          <li>폐업·먹튀 시 신용카드 할부항변권(20만 원·3개월) 판별과 카드사·1372 문안 복사</li>
+        </ul>
+        <span class="go">무료로 계산하기 <span class="arrow" aria-hidden="true">→</span></span>
+      </a>
+    </div>
 
     <p class="note">계산 결과는 참고용 추정치입니다. 관부가세 환급 여부는 관세청 유니패스와 담당 세관 기준을, 숙박 취소 배상 여부는 업소·플랫폼 협의와 1372 상담·한국소비자원 피해구제 기준을, 가전렌탈 부품 단종 보상 여부는 사업자 약관과 1372 상담·소비자분쟁해결기준을, 앱 구독 환불 여부는 구글·애플 정책과 전자상거래법·소비자분쟁해결기준을, 금융거래 안심차단·개인정보노출자 등록 영향은 금융위원회·금융감독원 안내와 개별 금융회사 기준을, 헬스장·필라테스 환불·할부항변권은 개별 계약서 특약과 1372 소비자상담센터·카드사 심사를 따릅니다.</p>
   </main>

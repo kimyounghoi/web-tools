@@ -8,189 +8,270 @@
 </head>
 <body class="crt-standalone">
 <style id="crt-style">
-/* ===== Scoped styles: all selectors live under #crt-app so the block can be pasted into a Tistory HTML post ===== */
-body.crt-standalone { margin: 0; padding: 12px 0; background: #e8edf5; }
+/* ===== Editorial fintech design system — every rule scoped under #crt-app ===== */
+body.crt-standalone { margin: 0; padding: 0; background: #F6F7F8; }
 #crt-app.crt-app {
-  --crt-bg: #f2f5fa;
-  --crt-card: #ffffff;
-  --crt-ink: #13233f;
-  --crt-ink-2: #42536e;
-  --crt-ink-3: #64748d;
-  --crt-line: #d9e2ee;
-  --crt-line-soft: #e9eef5;
-  --crt-primary: #1d4ed8;
-  --crt-primary-deep: #163c8c;
-  --crt-navy: #16294a;
-  --crt-good: #0f6e44;
-  --crt-good-bg: #e7f5ed;
-  --crt-warn: #8f4a00;
-  --crt-warn-bg: #fff2dc;
-  --crt-bad: #a81b12;
-  --crt-bad-bg: #fdebe9;
-  --crt-info: #1d4ed8;
-  --crt-info-bg: #e9f0ff;
-  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
-  color: var(--crt-ink);
-  background: var(--crt-bg);
-  border-radius: 20px;
-  padding: 14px;
-  max-width: 860px;
-  margin: 0 auto;
+  --crt-canvas: #F6F7F8;
+  --crt-paper: #FFFFFF;
+  --crt-ink: #111827;
+  --crt-ink2: #4B5563;
+  --crt-ink3: #6B7280;
+  --crt-line: #E5E7EB;
+  --crt-line2: #D1D5DB;
+  --crt-fill: #F3F4F6;
+  --crt-accent: #0F5C4D;
+  --crt-accent-deep: #0B463A;
+  --crt-accent-soft: #EAF2EF;
+  --crt-accent-line: #BFD8D1;
+  --crt-red: #B42318;
+  --crt-red-soft: #FDF2F1;
+  --crt-red-line: #F2C6C1;
+  --crt-pad: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
   line-height: 1.55;
-  font-size: 16px;
-  text-align: left;
-  letter-spacing: 0;
+  letter-spacing: -0.005em;
+  color: var(--crt-ink);
+  background: var(--crt-canvas);
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 var(--crt-pad) 56px;
   box-sizing: border-box;
+  text-align: left;
   -webkit-text-size-adjust: 100%;
-  -webkit-tap-highlight-color: rgba(29, 78, 216, .12);
+  -webkit-tap-highlight-color: rgba(15, 92, 77, .10);
 }
 #crt-app *, #crt-app *::before, #crt-app *::after { box-sizing: border-box; }
-#crt-app h1, #crt-app h2, #crt-app p, #crt-app ul, #crt-app li, #crt-app fieldset, #crt-app legend, #crt-app label { margin: 0; }
+#crt-app h1, #crt-app h2, #crt-app h3, #crt-app h4, #crt-app p, #crt-app ul, #crt-app ol, #crt-app li, #crt-app dl, #crt-app dt, #crt-app dd, #crt-app fieldset, #crt-app legend { margin: 0; }
 #crt-app button { font-family: inherit; }
+#crt-app [hidden] { display: none !important; }
+#crt-app a { color: inherit; overflow-wrap: anywhere; }
 
-/* Hero */
-#crt-app .crt-hero { background: linear-gradient(135deg, #16294a 0%, #23477f 100%); color: #ffffff; border-radius: 18px; padding: 22px 18px 18px; margin-bottom: 14px; }
-#crt-app .crt-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
-#crt-app .crt-badge { font-size: 12px; font-weight: 700; padding: 4px 9px; border-radius: 999px; background: rgba(255, 255, 255, .14); color: #e7eefc; border: 1px solid rgba(255, 255, 255, .22); }
-#crt-app .crt-hero h1 { margin: 0 0 8px; font-size: 23px; line-height: 1.3; letter-spacing: -0.02em; color: #ffffff; font-weight: 800; }
-#crt-app .crt-lead { margin: 0; font-size: 14.5px; color: #d5e0f5; line-height: 1.55; }
-#crt-app .crt-lead strong { color: #ffffff; font-weight: 700; }
-#crt-app .crt-todaybar { margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, .16); font-size: 12.5px; color: #b9c9e6; }
+/* ---------- Masthead ---------- */
+#crt-app .crt-hero { padding: 44px 0 26px; border: 0; border-bottom: 1px solid var(--crt-line2); border-radius: 0; background: none; color: var(--crt-ink); box-shadow: none; margin: 0; }
+#crt-app .crt-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 0 0 14px; padding: 0; font-size: 12px; font-weight: 700; letter-spacing: .08em; color: var(--crt-accent); line-height: 1.4; }
+#crt-app .crt-badges::before { content: ""; display: inline-block; flex: none; width: 22px; height: 2px; background: var(--crt-accent); }
+#crt-app .crt-badge { display: inline; padding: 0; border: 0; border-radius: 0; background: none; color: inherit; font-size: inherit; font-weight: inherit; }
+#crt-app .crt-badge + .crt-badge::before { content: "·"; margin-right: 6px; color: var(--crt-ink3); font-weight: 500; }
+#crt-app .crt-hero h1 { font-size: 38px; line-height: 1.22; font-weight: 800; letter-spacing: -0.035em; color: var(--crt-ink); word-break: keep-all; overflow-wrap: anywhere; margin: 0 0 14px; max-width: 800px; }
+#crt-app .crt-lead { margin: 0; font-size: 15.5px; line-height: 1.65; color: var(--crt-ink2); max-width: 740px; word-break: keep-all; overflow-wrap: anywhere; }
+#crt-app .crt-lead strong { color: var(--crt-ink); font-weight: 700; }
+#crt-app .crt-todaybar { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--crt-line); font-size: 12.5px; color: var(--crt-ink3); line-height: 1.55; overflow-wrap: anywhere; }
+#crt-app .crt-todaybar span, #crt-app .crt-todaybar b { color: var(--crt-ink2); font-weight: 600; font-variant-numeric: tabular-nums; }
 
-/* Cards */
-#crt-app .crt-card { background: var(--crt-card); border: 1px solid var(--crt-line); border-radius: 16px; padding: 18px 15px; margin-bottom: 14px; box-shadow: 0 1px 2px rgba(16, 38, 74, .05); }
-#crt-app .crt-card h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; font-size: 18px; font-weight: 800; color: var(--crt-navy); letter-spacing: -0.01em; line-height: 1.35; }
-#crt-app .crt-step { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 9px; background: var(--crt-primary); color: #ffffff; font-size: 14px; font-weight: 800; flex: none; }
-#crt-app .crt-desc { margin: -4px 0 14px; font-size: 13.5px; color: var(--crt-ink-2); line-height: 1.55; }
+/* ---------- Layout ---------- */
+#crt-app .crt-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 30px; padding-top: 30px; }
+#crt-app .crt-col-main { min-width: 0; }
+#crt-app .crt-aside { min-width: 0; }
 
-/* Fields */
-#crt-app .crt-field { margin-bottom: 16px; }
-#crt-app .crt-field > label, #crt-app .crt-fieldset > legend { display: block; font-size: 14.5px; font-weight: 700; color: var(--crt-ink); margin-bottom: 7px; padding: 0; width: 100%; }
-#crt-app .crt-req { font-size: 11px; font-weight: 700; color: var(--crt-bad); background: var(--crt-bad-bg); padding: 2px 6px; border-radius: 5px; margin-left: 4px; vertical-align: 1px; }
-#crt-app .crt-opt { font-size: 11px; font-weight: 700; color: var(--crt-ink-2); background: #eef2f7; padding: 2px 6px; border-radius: 5px; margin-left: 4px; vertical-align: 1px; }
+/* ---------- Blocks ---------- */
+#crt-app .crt-card { display: block; padding: 24px 0 26px; margin: 0; border: 0; border-top: 1px solid var(--crt-line); border-radius: 0; background: none; box-shadow: none; }
+#crt-app .crt-col-main > .crt-card:first-child { border-top: 0; padding-top: 0; }
+#crt-app .crt-aside > .crt-card:first-child { border-top: 0; padding-top: 0; }
+#crt-app .crt-post { padding: 26px 0 28px; border-top: 1px solid var(--crt-line2); }
+#crt-app .crt-kicker { display: flex; align-items: center; gap: 8px; margin: 0 0 7px; font-size: 11.5px; font-weight: 700; letter-spacing: .08em; color: var(--crt-accent); line-height: 1.4; }
+#crt-app .crt-card > h2, #crt-app .crt-post > h2 { display: flex; align-items: baseline; gap: 10px; margin: 0 0 16px; font-size: 16px; font-weight: 800; letter-spacing: -0.015em; color: var(--crt-ink); line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
+#crt-app .crt-step { flex: none; font-size: 11.5px; font-weight: 700; letter-spacing: .08em; color: var(--crt-accent); font-variant-numeric: tabular-nums; }
+#crt-app .crt-desc { margin: -8px 0 16px; font-size: 13px; color: var(--crt-ink2); line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
+#crt-app .crt-desc strong { color: var(--crt-ink); font-weight: 700; }
+#crt-app .crt-h3 { margin: 16px 0 8px; font-size: 13.5px; font-weight: 800; letter-spacing: -0.005em; color: var(--crt-ink); line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
+
+/* ---------- Fields ---------- */
+#crt-app .crt-field { margin-bottom: 18px; }
+#crt-app .crt-field:last-child { margin-bottom: 0; }
+#crt-app label[for] { display: block; margin-bottom: 7px; font-size: 13px; font-weight: 600; color: var(--crt-ink2); line-height: 1.4; }
+#crt-app .crt-sub-label { display: block; margin-bottom: 6px; font-size: 12.5px; font-weight: 600; color: var(--crt-ink2); line-height: 1.4; }
+#crt-app .crt-tag, #crt-app .crt-opt, #crt-app .crt-req { margin-left: 5px; font-size: 11.5px; font-weight: 500; color: var(--crt-ink3); }
+#crt-app .crt-fieldset { min-width: 0; margin: 0 0 20px; padding: 0; border: 0; }
+#crt-app .crt-fieldset:last-child { margin-bottom: 0; }
+#crt-app .crt-fieldset > legend { display: block; width: 100%; margin: 0 0 10px; padding: 0; font-size: 13px; font-weight: 600; color: var(--crt-ink2); line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
+#crt-app .crt-input { display: block; width: 100%; max-width: 100%; height: 48px; padding: 0 13px; border: 1px solid var(--crt-line2); border-radius: 6px; background: #FFFFFF; font-family: inherit; font-size: 16px; line-height: 1.4; color: var(--crt-ink); font-variant-numeric: tabular-nums; -webkit-appearance: none; appearance: none; transition: border-color .12s, box-shadow .12s; }
+#crt-app select.crt-input { -webkit-appearance: menulist; appearance: menulist; padding-right: 8px; }
+#crt-app input[type="date"].crt-input, #crt-app input[type="month"].crt-input, #crt-app input[type="datetime-local"].crt-input { -webkit-appearance: auto; appearance: auto; }
+#crt-app .crt-input::placeholder { color: #9CA3AF; }
+#crt-app .crt-input:hover { border-color: #9CA3AF; }
+#crt-app .crt-input:focus { outline: none; border-color: var(--crt-accent); box-shadow: 0 0 0 3px rgba(15, 92, 77, .18); }
+#crt-app .crt-input.crt-invalid { border-color: var(--crt-red); box-shadow: 0 0 0 3px rgba(180, 35, 24, .10); }
+#crt-app .crt-input:disabled { background: var(--crt-fill); color: var(--crt-ink3); }
+#crt-app .crt-counsel:disabled { background: var(--crt-fill); color: var(--crt-ink3); }
 #crt-app .crt-input-wrap { position: relative; }
-#crt-app .crt-input { display: block; width: 100%; min-height: 50px; padding: 12px 14px; border: 1.5px solid var(--crt-line); border-radius: 12px; font-size: 16px; line-height: 1.4; color: var(--crt-ink); background: #ffffff; font-family: inherit; appearance: none; -webkit-appearance: none; margin: 0; }
-#crt-app .crt-input::placeholder { color: #9aa8bd; }
-#crt-app .crt-input:focus { outline: none; border-color: var(--crt-primary); box-shadow: 0 0 0 3px rgba(29, 78, 216, .15); }
-#crt-app .crt-input:disabled { background: #f1f4f9; color: #8d9cb3; }
 #crt-app .crt-input.crt-has-unit { padding-right: 36px; }
-#crt-app .crt-unit { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); font-size: 14px; color: var(--crt-ink-3); pointer-events: none; }
-#crt-app .crt-input.crt-invalid { border-color: var(--crt-bad); box-shadow: 0 0 0 3px rgba(168, 27, 18, .1); }
-#crt-app .crt-help { margin: 6px 0 0; font-size: 12.5px; color: var(--crt-ink-3); line-height: 1.5; }
-#crt-app .crt-fielderr { margin: 6px 0 0; font-size: 12.5px; font-weight: 700; color: var(--crt-bad); display: none; line-height: 1.45; }
+#crt-app .crt-unit { position: absolute; right: 13px; top: 50%; transform: translateY(-50%); font-size: 13.5px; color: var(--crt-ink3); pointer-events: none; }
+#crt-app .crt-help { margin: 6px 0 0; font-size: 12.5px; color: var(--crt-ink3); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+#crt-app .crt-fielderr { display: none; margin: 6px 0 0; font-size: 12.5px; font-weight: 600; color: var(--crt-red); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; }
 #crt-app .crt-fielderr.crt-show { display: block; }
+#crt-app .crt-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px; }
 
-/* Checkbox & radio rows (48px+ touch targets) */
-#crt-app .crt-fieldset { border: 0; margin: 0 0 16px; padding: 0; min-width: 0; }
-#crt-app .crt-check, #crt-app .crt-radio { position: relative; display: flex; align-items: flex-start; gap: 11px; min-height: 52px; padding: 12px 13px; border: 1.5px solid var(--crt-line); border-radius: 12px; margin-bottom: 8px; background: #ffffff; cursor: pointer; font-size: 14.5px; line-height: 1.45; color: var(--crt-ink); }
-#crt-app .crt-check input, #crt-app .crt-radio input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
-#crt-app .crt-checkbox-ui { flex: none; width: 24px; height: 24px; margin-top: 0; border: 2px solid #b3c1d6; border-radius: 7px; background: #ffffff; position: relative; transition: background .12s, border-color .12s; }
-#crt-app .crt-radio-ui { flex: none; width: 24px; height: 24px; border: 2px solid #b3c1d6; border-radius: 50%; background: #ffffff; position: relative; transition: background .12s, border-color .12s; }
-#crt-app .crt-check input:checked + .crt-checkbox-ui { background: var(--crt-primary); border-color: var(--crt-primary); }
-#crt-app .crt-check input:checked + .crt-checkbox-ui::after { content: ""; position: absolute; left: 7px; top: 2.5px; width: 6px; height: 12px; border: solid #ffffff; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
-#crt-app .crt-radio input:checked + .crt-radio-ui { border-color: var(--crt-primary); }
-#crt-app .crt-radio input:checked + .crt-radio-ui::after { content: ""; position: absolute; left: 4px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: var(--crt-primary); }
-#crt-app .crt-check input:focus-visible + .crt-checkbox-ui, #crt-app .crt-radio input:focus-visible + .crt-radio-ui { outline: 3px solid rgba(29, 78, 216, .35); outline-offset: 2px; }
-#crt-app .crt-check:has(input:checked), #crt-app .crt-radio:has(input:checked) { border-color: var(--crt-primary); background: #f5f8ff; }
-#crt-app .crt-check-text, #crt-app .crt-radio-text { flex: 1; min-width: 0; }
+/* ---------- Choice rows (radio / checkbox) ---------- */
+#crt-app .crt-check, #crt-app .crt-radio { position: relative; display: flex; align-items: flex-start; gap: 11px; width: 100%; min-height: 52px; margin: 0 0 8px; padding: 12px 13px; border: 1px solid var(--crt-line2); border-radius: 6px; background: #FFFFFF; color: var(--crt-ink); font-size: 14.5px; line-height: 1.45; cursor: pointer; transition: border-color .12s, background .12s; }
+#crt-app .crt-check:hover, #crt-app .crt-radio:hover { border-color: #9CA3AF; }
+#crt-app .crt-fieldset > .crt-check:last-child, #crt-app .crt-fieldset > .crt-radio:last-child { margin-bottom: 0; }
+#crt-app .crt-check input, #crt-app .crt-radio input { position: absolute; left: 12px; top: 11px; z-index: 1; width: 22px; height: 22px; margin: 0; opacity: 0; cursor: pointer; }
+#crt-app .crt-checkbox-ui { flex: none; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid #9CA3AF; border-radius: 4px; background: #FFFFFF; position: relative; transition: background .12s, border-color .12s; }
+#crt-app .crt-radio-ui { flex: none; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid #9CA3AF; border-radius: 50%; background: #FFFFFF; position: relative; transition: border-color .12s; }
+#crt-app .crt-check input:checked + .crt-checkbox-ui { background: var(--crt-accent); border-color: var(--crt-accent); }
+#crt-app .crt-check input:checked + .crt-checkbox-ui::after { content: ""; position: absolute; left: 6px; top: 2px; width: 4px; height: 9px; border: solid #FFFFFF; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+#crt-app .crt-radio input:checked + .crt-radio-ui { border-color: var(--crt-accent); }
+#crt-app .crt-radio input:checked + .crt-radio-ui::after { content: ""; position: absolute; left: 4px; top: 4px; width: 9px; height: 9px; border-radius: 50%; background: var(--crt-accent); }
+#crt-app .crt-check input:focus-visible + .crt-checkbox-ui, #crt-app .crt-radio input:focus-visible + .crt-radio-ui { outline: 2px solid var(--crt-accent); outline-offset: 2px; }
+#crt-app .crt-check:has(input:checked), #crt-app .crt-radio:has(input:checked) { border-color: var(--crt-accent); background: #F7FAF9; }
+#crt-app .crt-check:has(input:focus-visible), #crt-app .crt-radio:has(input:focus-visible) { outline: 2px solid var(--crt-accent); outline-offset: 2px; }
+#crt-app .crt-check-text, #crt-app .crt-radio-text { flex: 1; min-width: 0; font-size: 14.5px; line-height: 1.45; color: var(--crt-ink); }
 #crt-app .crt-check-text b, #crt-app .crt-radio-text b { font-weight: 700; }
-#crt-app .crt-check-text small { display: block; margin-top: 3px; font-size: 12.5px; color: var(--crt-ink-3); font-weight: 400; line-height: 1.45; }
+#crt-app .crt-check-text small, #crt-app .crt-radio-text small { display: block; margin-top: 3px; font-size: 12.5px; font-weight: 400; color: var(--crt-ink3); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; }
+#crt-app .crt-group-req, #crt-app .crt-group-warn, #crt-app .crt-group-warning { border-left: 2px solid var(--crt-red); }
 
-/* Verdict */
-#crt-app .crt-verdict { border-radius: 14px; padding: 14px 15px; border: 1.5px solid var(--crt-line); margin-bottom: 12px; background: #f7f9fc; color: var(--crt-ink-2); }
-#crt-app .crt-verdict-label { font-size: 16.5px; font-weight: 800; display: flex; align-items: flex-start; gap: 8px; line-height: 1.35; color: inherit; }
-#crt-app .crt-verdict-detail { margin: 5px 0 0; font-size: 13px; line-height: 1.5; color: inherit; opacity: .95; }
-#crt-app .crt-vdot { flex: none; width: 10px; height: 10px; border-radius: 50%; margin-top: 7px; background: currentColor; }
-#crt-app .crt-verdict-eligible { color: var(--crt-good); background: var(--crt-good-bg); border-color: #b7e2c9; }
-#crt-app .crt-verdict-check { color: var(--crt-warn); background: var(--crt-warn-bg); border-color: #f0cf97; }
-#crt-app .crt-verdict-blocked { color: var(--crt-bad); background: var(--crt-bad-bg); border-color: #f0b8b4; }
-#crt-app .crt-verdict-need-input { color: var(--crt-info); background: var(--crt-info-bg); border-color: #c3d5fb; }
-
-/* Tiles */
-#crt-app .crt-tiles { display: grid; grid-template-columns: 1fr; gap: 8px; margin-bottom: 12px; }
-#crt-app .crt-tile { border: 1.5px solid var(--crt-line); border-radius: 12px; padding: 12px 13px; background: #fbfcfe; }
-#crt-app .crt-tile-label { font-size: 12px; font-weight: 700; color: var(--crt-ink-3); letter-spacing: .01em; }
-#crt-app .crt-tile-main { font-size: 19px; font-weight: 800; color: var(--crt-navy); margin: 3px 0 3px; letter-spacing: -0.01em; line-height: 1.25; word-break: keep-all; }
-#crt-app .crt-tile-sub { font-size: 12.5px; font-weight: 600; color: var(--crt-ink-2); line-height: 1.4; word-break: keep-all; }
-#crt-app .crt-tile.crt-t-good { border-color: #b7e2c9; background: #f4fbf7; }
-#crt-app .crt-tile.crt-t-good .crt-tile-sub { color: var(--crt-good); }
-#crt-app .crt-tile.crt-t-warn { border-color: #f0cf97; background: #fffaf1; }
-#crt-app .crt-tile.crt-t-warn .crt-tile-sub { color: var(--crt-warn); }
-#crt-app .crt-tile.crt-t-bad { border-color: #f0b8b4; background: #fff6f5; }
-#crt-app .crt-tile.crt-t-bad .crt-tile-sub { color: var(--crt-bad); }
-#crt-app .crt-tile.crt-t-none .crt-tile-sub { color: var(--crt-ink-3); }
-
-/* Issues */
-#crt-app .crt-issues { list-style: none; margin: 0; padding: 0; }
-#crt-app .crt-issue { display: flex; gap: 9px; align-items: flex-start; padding: 9px 0; border-top: 1px solid var(--crt-line-soft); font-size: 13.5px; line-height: 1.5; color: var(--crt-ink-2); }
-#crt-app .crt-issue:first-child { border-top: 0; }
-#crt-app .crt-ico { flex: none; width: 20px; height: 20px; border-radius: 50%; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; margin-top: 1px; line-height: 1; }
-#crt-app .crt-issue-good .crt-ico { background: var(--crt-good-bg); color: var(--crt-good); }
-#crt-app .crt-issue-warn .crt-ico { background: var(--crt-warn-bg); color: var(--crt-warn); }
-#crt-app .crt-issue-bad .crt-ico { background: var(--crt-bad-bg); color: var(--crt-bad); }
-#crt-app .crt-issue-info .crt-ico { background: var(--crt-info-bg); color: var(--crt-info); }
-
-/* Calculator */
-#crt-app .crt-grid2 { display: grid; grid-template-columns: 1fr; gap: 0 14px; }
-#crt-app .crt-net { border: 1.5px solid var(--crt-line); border-radius: 14px; background: #fbfcfe; padding: 2px 14px 0; margin-top: 4px; overflow: hidden; }
-#crt-app .crt-net-row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--crt-line-soft); font-size: 14px; color: var(--crt-ink-2); }
-#crt-app .crt-net-row span:last-child { font-weight: 700; color: var(--crt-ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
-#crt-app .crt-net-total { margin: 2px -14px 0; padding: 13px 14px; background: var(--crt-navy); color: #ffffff; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-#crt-app .crt-net-total-label { font-size: 14px; font-weight: 700; color: #d5e0f5; }
-#crt-app .crt-net-total-value { font-size: 21px; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap; font-variant-numeric: tabular-nums; }
-#crt-app .crt-net-total.crt-net-neg { background: #8f1d14; }
-#crt-app .crt-net-total.crt-net-zero { background: #33476a; }
-#crt-app .crt-net-note { margin: 10px 0 0; font-size: 13px; line-height: 1.5; color: var(--crt-ink-2); }
-#crt-app .crt-net-note.crt-note-warn { color: var(--crt-warn); font-weight: 700; }
-#crt-app .crt-net-note.crt-note-bad { color: var(--crt-bad); font-weight: 700; }
-#crt-app .crt-net-note.crt-note-good { color: var(--crt-good); font-weight: 700; }
-
-/* Checklist */
-#crt-app .crt-pathnote { font-size: 13px; line-height: 1.5; padding: 10px 12px; border-radius: 10px; background: #eef4ff; color: #1c3d7a; border: 1px solid #cfdefb; margin-bottom: 12px; font-weight: 600; }
-#crt-app .crt-progress-wrap { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
-#crt-app .crt-progress-bar { flex: 1; height: 8px; background: #e6ecf5; border-radius: 99px; overflow: hidden; }
-#crt-app .crt-progress-fill { display: block; height: 100%; width: 0%; background: linear-gradient(90deg, #2563eb, #0f6e44); border-radius: 99px; transition: width .2s; }
-#crt-app .crt-progress-text { font-size: 12.5px; font-weight: 700; color: var(--crt-ink-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
-#crt-app .crt-checklist { list-style: none; margin: 0 0 6px; padding: 0; }
+/* ---------- Checklist & progress ---------- */
+#crt-app .crt-checklist { list-style: none; margin: 0; padding: 0; }
 #crt-app .crt-checklist li { margin: 0; }
-#crt-app .crt-item { min-height: 52px; padding: 11px 12px; margin-bottom: 8px; }
-#crt-app .crt-item.crt-group-req { border-left: 4px solid #d98a00; }
-#crt-app .crt-item.crt-group-warning { border-color: #f0b8b4; background: #fffaf9; }
-#crt-app .crt-item.crt-group-under { border-left: 4px solid #7ea6e8; }
-#crt-app .crt-item.crt-group-over { border-left: 4px solid #7ea6e8; }
+#crt-app .crt-item { margin-bottom: 8px; }
+#crt-app .crt-progress-wrap { display: flex; align-items: center; gap: 12px; margin: 0 0 14px; }
+#crt-app .crt-progress-bar { flex: 1 1 auto; height: 8px; background: var(--crt-fill); overflow: hidden; border-radius: 2px; }
+#crt-app .crt-progress-fill { display: block; height: 100%; width: 0%; background: var(--crt-accent); transition: width .22s ease; }
+#crt-app .crt-progress-text { flex: none; font-size: 12px; font-weight: 600; color: var(--crt-ink3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+#crt-app .crt-pathnote { margin: 0 0 14px; padding: 10px 12px; border-left: 2px solid var(--crt-accent-line); background: var(--crt-accent-soft); font-size: 12.5px; font-weight: 500; color: var(--crt-ink2); line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
 
-/* Buttons & toast */
-#crt-app .crt-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
-#crt-app .crt-btn { min-height: 50px; padding: 12px 18px; border-radius: 12px; font-size: 15px; font-weight: 700; cursor: pointer; border: 1.5px solid transparent; flex: 1 1 auto; text-align: center; line-height: 1.3; }
-#crt-app .crt-btn-primary { background: var(--crt-primary); color: #ffffff; box-shadow: 0 2px 6px rgba(29, 78, 216, .25); }
-#crt-app .crt-btn-primary:active { background: var(--crt-primary-deep); }
-#crt-app .crt-btn-ghost { background: #ffffff; color: var(--crt-ink-2); border-color: var(--crt-line); flex: 0 1 auto; }
-#crt-app .crt-btn:focus-visible { outline: 3px solid rgba(29, 78, 216, .4); outline-offset: 2px; }
-#crt-app .crt-toast { margin: 10px 0 0; font-size: 13px; font-weight: 700; color: var(--crt-good); min-height: 1.4em; }
-#crt-app .crt-toast.crt-toast-bad { color: var(--crt-bad); }
+/* ---------- Verdict ---------- */
+#crt-app .crt-verdict { padding: 15px 16px 14px; border: 1px solid var(--crt-line2); border-left-width: 3px; border-radius: 6px; background: #FAFAFA; }
+#crt-app .crt-verdict-label { display: flex; align-items: flex-start; gap: 9px; font-size: 16.5px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.4; color: var(--crt-ink); word-break: keep-all; overflow-wrap: anywhere; }
+#crt-app .crt-vdot { flex: none; width: 8px; height: 8px; margin-top: 8px; border-radius: 50%; background: currentColor; opacity: .85; }
+#crt-app .crt-verdict-detail { margin: 6px 0 0; font-size: 13px; line-height: 1.6; color: var(--crt-ink2); word-break: keep-all; overflow-wrap: anywhere; }
 
-/* Disclaimer */
-#crt-app .crt-disclaimer { background: #ffffff; border: 1px dashed #b3c1d6; border-radius: 16px; padding: 16px 15px; margin-bottom: 4px; }
-#crt-app .crt-disclaimer h2 { display: block; font-size: 15px; font-weight: 800; margin: 0 0 8px; color: var(--crt-navy); }
-#crt-app .crt-disclaimer ul { list-style: disc; margin: 0 0 10px; padding-left: 18px; font-size: 12.5px; line-height: 1.65; color: var(--crt-ink-2); }
-#crt-app .crt-disclaimer li { margin-bottom: 4px; }
-#crt-app .crt-meta { font-size: 11.5px; color: var(--crt-ink-3); line-height: 1.55; }
+/* ---------- Tiles ---------- */
+#crt-app .crt-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 12px; border: 1px solid var(--crt-line); border-radius: 6px; overflow: hidden; background: #FFFFFF; }
+#crt-app .crt-tile { min-width: 0; padding: 11px 12px 12px; border-top: 1px solid var(--crt-line); }
+#crt-app .crt-tile:nth-child(-n+2) { border-top: 0; }
+#crt-app .crt-tile:nth-child(2n) { border-left: 1px solid var(--crt-line); }
+#crt-app .crt-tile:last-child:nth-child(odd) { grid-column: 1 / -1; border-left: 0; }
+#crt-app .crt-tile-label { font-size: 11.5px; font-weight: 600; color: var(--crt-ink3); line-height: 1.35; overflow-wrap: anywhere; }
+#crt-app .crt-tile-main { margin-top: 3px; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; color: var(--crt-ink); font-variant-numeric: tabular-nums; line-height: 1.25; overflow-wrap: anywhere; }
+#crt-app .crt-tile-sub { margin-top: 3px; font-size: 11.5px; color: var(--crt-ink3); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+#crt-app .crt-t-good .crt-tile-main { color: var(--crt-accent); }
+#crt-app .crt-t-warn .crt-tile-main, #crt-app .crt-t-bad .crt-tile-main { color: var(--crt-red); }
+#crt-app .crt-t-none .crt-tile-main { color: var(--crt-ink3); }
 
-@media (min-width: 560px) {
-  #crt-app { padding: 18px; }
-  #crt-app .crt-grid2 { grid-template-columns: 1fr 1fr; }
-  #crt-app .crt-hero { padding: 26px 24px 22px; }
-  #crt-app .crt-hero h1 { font-size: 27px; }
-  #crt-app .crt-card { padding: 22px 20px; }
+/* ---------- Issues ---------- */
+#crt-app .crt-issues { list-style: none; margin: 12px 0 0; padding: 0; }
+#crt-app .crt-issue { position: relative; padding: 9px 0 9px 14px; border-top: 1px solid var(--crt-line); font-size: 12.5px; line-height: 1.6; color: var(--crt-ink2); word-break: keep-all; overflow-wrap: anywhere; }
+#crt-app .crt-issue:first-child { border-top: 0; }
+#crt-app .crt-issue::before { content: ""; position: absolute; left: 0; top: 15px; width: 6px; height: 6px; border-radius: 50%; background: var(--crt-ink3); }
+#crt-app .crt-issue-good::before { background: var(--crt-accent); }
+#crt-app .crt-issue-warn::before, #crt-app .crt-issue-bad::before { background: var(--crt-red); }
+#crt-app .crt-issue-info::before { background: var(--crt-ink3); }
+#crt-app .crt-issue b { color: var(--crt-ink); font-weight: 700; }
+#crt-app .crt-ico { display: none; }
+
+/* ---------- Statement (정산 명세서) ---------- */
+#crt-app .crt-net { background: var(--crt-paper); border: 1px solid var(--crt-line2); border-top: 3px solid var(--crt-accent); border-radius: 8px; overflow: hidden; }
+#crt-app .crt-net-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 11px 18px; border-bottom: 1px solid var(--crt-line); font-size: 13.5px; color: var(--crt-ink2); line-height: 1.45; }
+#crt-app .crt-net-row > span:first-child { min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
+#crt-app .crt-net-row > span:last-child { flex: none; text-align: right; font-weight: 600; color: var(--crt-ink); font-variant-numeric: tabular-nums; }
+#crt-app .crt-net-row:has(+ .crt-net-total) { border-bottom: 0; }
+#crt-app .crt-sub-row > span:first-child { padding-left: 10px; color: var(--crt-ink3); }
+#crt-app .crt-sub-row > span:last-child { font-weight: 500; color: var(--crt-ink2); }
+#crt-app .crt-net-total { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 15px 18px 14px; border-top: 1px solid var(--crt-ink); background: #FAFAFA; }
+#crt-app .crt-net-total-label { min-width: 0; font-size: 14px; font-weight: 700; color: var(--crt-ink); }
+#crt-app .crt-net-total-value { flex: none; font-size: 29px; font-weight: 800; letter-spacing: -0.025em; color: var(--crt-accent); font-variant-numeric: tabular-nums; white-space: nowrap; line-height: 1.15; }
+#crt-app .crt-net-zero .crt-net-total-value { color: var(--crt-ink3); }
+#crt-app .crt-net-neg .crt-net-total-value { color: var(--crt-red); }
+#crt-app .crt-net-note { margin: 10px 0 0; font-size: 12.5px; color: var(--crt-ink2); line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
+#crt-app .crt-net-note.crt-note-good { color: var(--crt-accent-deep); }
+#crt-app .crt-net-note.crt-note-warn { color: var(--crt-red); }
+#crt-app .crt-net-note.crt-note-bad { color: var(--crt-red); font-weight: 600; }
+
+/* ---------- Buttons, toast, letters ---------- */
+#crt-app .crt-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; }
+#crt-app .crt-btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 48px; padding: 0 20px; border: 1px solid var(--crt-accent); border-radius: 6px; background: var(--crt-accent); color: #FFFFFF; font-size: 14px; font-weight: 700; line-height: 1.3; text-decoration: none; cursor: pointer; transition: background .12s, border-color .12s; }
+#crt-app .crt-btn:hover { background: var(--crt-accent-deep); border-color: var(--crt-accent-deep); }
+#crt-app .crt-btn:active { background: #093A30; }
+#crt-app .crt-btn:focus-visible { outline: 2px solid var(--crt-accent); outline-offset: 3px; }
+#crt-app .crt-btn:disabled { background: var(--crt-line); border-color: var(--crt-line); color: var(--crt-ink3); cursor: default; }
+#crt-app .crt-btn-ghost { background: #FFFFFF; color: var(--crt-ink2); border-color: var(--crt-line2); }
+#crt-app .crt-btn-ghost:hover { background: var(--crt-fill); border-color: #9CA3AF; color: var(--crt-ink); }
+#crt-app .crt-toast { margin: 10px 0 0; min-height: 1.4em; font-size: 12.5px; font-weight: 700; color: var(--crt-accent); line-height: 1.45; }
+#crt-app .crt-toast.crt-toast-bad { color: var(--crt-red); }
+#crt-app .crt-counsel, #crt-app .crt-letter { display: block; width: 100%; min-height: 360px; margin-top: 4px; padding: 16px; border: 1px solid var(--crt-line2); border-radius: 6px; background: #FFFFFF; font-family: inherit; font-size: 13.5px; line-height: 1.7; color: var(--crt-ink); resize: vertical; white-space: pre-wrap; word-break: keep-all; overflow-wrap: anywhere; }
+#crt-app .crt-counsel:focus, #crt-app .crt-letter:focus { outline: none; border-color: var(--crt-accent); box-shadow: 0 0 0 3px rgba(15, 92, 77, .18); }
+
+/* ---------- Footer / disclaimer ---------- */
+#crt-app .crt-disclaimer { margin-top: 36px; padding: 22px 0 0; border: 0; border-top: 1px solid var(--crt-line2); border-radius: 0; background: none; }
+#crt-app .crt-disclaimer h2 { margin: 0 0 8px; font-size: 13px; font-weight: 800; letter-spacing: -0.005em; color: var(--crt-ink); }
+#crt-app .crt-disclaimer ul { list-style: none; margin: 0 0 16px; padding: 0; }
+#crt-app .crt-disclaimer li { position: relative; padding: 7px 0 7px 14px; border-top: 1px solid var(--crt-line); font-size: 12.5px; color: var(--crt-ink2); line-height: 1.65; word-break: keep-all; overflow-wrap: anywhere; }
+#crt-app .crt-disclaimer li:first-child { border-top: 0; }
+#crt-app .crt-disclaimer li::before { content: ""; position: absolute; left: 0; top: 15px; width: 4px; height: 4px; background: var(--crt-ink3); }
+#crt-app .crt-disclaimer li strong { color: var(--crt-ink); font-weight: 700; }
+#crt-app .crt-src { list-style: none; margin: 0 0 14px; padding: 0; }
+#crt-app .crt-src li { padding: 7px 0; border-top: 1px solid var(--crt-line); font-size: 12.5px; color: var(--crt-ink2); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+#crt-app .crt-src li:first-child { border-top: 0; }
+#crt-app .crt-src a { color: var(--crt-accent-deep); text-decoration: underline; text-underline-offset: 2px; word-break: break-all; }
+#crt-app .crt-meta { margin-top: 14px; font-size: 11.5px; color: var(--crt-ink3); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+
+/* ---------- Mobile live summary bar ---------- */
+#crt-app .crt-mbar { display: none; }
+#crt-app .crt-verdict, #crt-app .crt-net { scroll-margin-top: 20px; }
+@media (max-width: 959px) {
+  #crt-app { padding-bottom: 92px; }
+  #crt-app .crt-mbar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; background: #FFFFFF; border-top: 1px solid var(--crt-line2); }
+  #crt-app .crt-mbar-info { flex: 1 1 auto; min-width: 0; }
+  #crt-app .crt-mbar-label { display: block; font-size: 11px; font-weight: 700; letter-spacing: .06em; color: var(--crt-ink3); line-height: 1.3; }
+  #crt-app .crt-mbar-value { display: block; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: var(--crt-accent); font-variant-numeric: tabular-nums; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #crt-app .crt-mbar-value.crt-mbar-zero { color: var(--crt-ink3); }
+  #crt-app .crt-mbar-value.crt-mbar-text { font-size: 15px; letter-spacing: -0.01em; color: var(--crt-ink); }
+  #crt-app .crt-mbar-btn { flex: none; min-height: 44px; padding: 0 15px; border: 1px solid var(--crt-accent); border-radius: 6px; background: var(--crt-accent); color: #FFFFFF; font-family: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; }
+  #crt-app .crt-mbar-btn:active { background: var(--crt-accent-deep); }
+  #crt-app .crt-mbar-btn:focus-visible { outline: 2px solid var(--crt-accent); outline-offset: 2px; }
 }
-@media (min-width: 700px) {
-  #crt-app .crt-tiles { grid-template-columns: repeat(3, 1fr); }
+@media (min-width: 760px) {
+  #crt-app .crt-checklist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; align-items: stretch; }
+  #crt-app .crt-checklist li { display: flex; }
+  #crt-app .crt-checklist .crt-item { flex: 1; margin-bottom: 0; }
 }
+@media (max-width: 480px) {
+  #crt-app { --crt-pad: 14px; padding-bottom: 92px; }
+  #crt-app .crt-hero { padding: 28px 0 20px; }
+  #crt-app .crt-hero h1 { font-size: 27px; letter-spacing: -0.03em; }
+  #crt-app .crt-lead { font-size: 14.5px; }
+  #crt-app .crt-card > h2, #crt-app .crt-post > h2 { font-size: 15px; }
+  #crt-app .crt-net-total-value { font-size: 25px; }
+  #crt-app .crt-tile-main { font-size: 16px; }
+  #crt-app .crt-net-row { padding: 10px 14px; }
+  #crt-app .crt-net-total { padding: 13px 14px 12px; }
+  #crt-app .crt-counsel, #crt-app .crt-letter { min-height: 420px; padding: 13px; font-size: 13px; }
+  #crt-app .crt-actions .crt-btn { flex: 1 1 100%; }
+}
+@media (max-width: 360px) {
+  #crt-app .crt-hero h1 { font-size: 24px; }
+  #crt-app .crt-net-total-value { font-size: 23px; }
+  #crt-app .crt-tile { padding: 10px 9px 11px; }
+  #crt-app .crt-tile-main { font-size: 15px; }
+  #crt-app .crt-check, #crt-app .crt-radio { gap: 9px; padding: 11px 10px; }
+  #crt-app .crt-check-text, #crt-app .crt-radio-text { font-size: 13.5px; }
+  #crt-app .crt-net-row { padding: 10px 12px; font-size: 13px; }
+  #crt-app .crt-net-total { padding: 12px 12px 11px; }
+}
+@media (min-width: 960px) {
+  #crt-app { --crt-pad: 28px; }
+  #crt-app .crt-hero { padding: 52px 0 30px; }
+  #crt-app .crt-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 44px; align-items: start; }
+  #crt-app .crt-aside { position: sticky; top: 24px; }
+}
+@media (min-width: 1100px) {
+  #crt-app .crt-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 470px); }
+}
+#crt-app .crt-verdict-eligible { background: var(--crt-accent-soft); border-color: var(--crt-accent-line); border-left-color: var(--crt-accent); }
+#crt-app .crt-verdict-eligible .crt-verdict-label { color: var(--crt-accent-deep); }
+#crt-app .crt-verdict-check { background: #FAFAFA; border-color: var(--crt-line2); border-left-color: var(--crt-line2); }
+#crt-app .crt-verdict-check .crt-verdict-label { color: var(--crt-ink); }
+#crt-app .crt-verdict-blocked { background: var(--crt-red-soft); border-color: var(--crt-red-line); border-left-color: var(--crt-red); }
+#crt-app .crt-verdict-blocked .crt-verdict-label { color: #8F1D14; }
+#crt-app .crt-verdict-need-input { background: #FAFAFA; border-color: var(--crt-line2); border-left-color: var(--crt-line2); }
+#crt-app .crt-verdict-need-input .crt-verdict-label { color: var(--crt-ink); }
 </style>
 
 <div id="crt-app" class="crt-app">
 
-  <header class="crt-hero">
+<header class="crt-hero">
     <div class="crt-badges">
       <span class="crt-badge">무료 도구</span>
       <span class="crt-badge">서버 전송 없음</span>
@@ -201,215 +282,240 @@ body.crt-standalone { margin: 0; padding: 12px 0; background: #e8edf5; }
     <div class="crt-todaybar">기준 법령: 관세법 제106조의2(자가사용물품 반품) · 기준일 <span id="crt-today">오늘</span> · 참고용 추정치</div>
   </header>
 
-  <!-- ===== 1. 기본 정보 입력 ===== -->
-  <section class="crt-card" aria-labelledby="crt-h-basic">
-    <h2 id="crt-h-basic"><span class="crt-step">1</span>기본 정보 입력</h2>
+  <div class="crt-layout">
+    <div class="crt-col-main">
 
-    <div class="crt-field">
-      <label for="crt-import-date">수입신고 수리일 <span class="crt-req">필수</span></label>
-      <input type="date" id="crt-import-date" class="crt-input" autocomplete="off">
-      <p class="crt-help">수입신고필증에 적힌 수리일. 수입신고수리 전 반출승인을 받았다면 그 승인일이 기준입니다.</p>
-    </div>
+      <!-- ===== 1. 기본 정보 입력 ===== -->
+      <section class="crt-card" aria-labelledby="crt-h-basic">
+        <h2 id="crt-h-basic"><span class="crt-step">01</span>기본 정보 입력</h2>
 
-    <div class="crt-field">
-      <label for="crt-export-date">실제 수출·적재일 <span class="crt-opt">선택</span></label>
-      <input type="date" id="crt-export-date" class="crt-input" autocomplete="off">
-      <label class="crt-check">
-        <input type="checkbox" id="crt-export-pending">
-        <span class="crt-checkbox-ui"></span>
-        <span class="crt-check-text">아직 반송 전이거나 실제 수출·적재일이 미확정</span>
-      </label>
-      <p class="crt-help">수출신고 수리일, 또는 수출신고를 생략했다면 운송수단에 실제 적재된 날입니다. 국내 택배 접수일과 다릅니다.</p>
-    </div>
-
-    <div class="crt-field">
-      <label for="crt-price">반송 건 전체 수출신고가격 (원) <span class="crt-opt">경로 판정</span></label>
-      <div class="crt-input-wrap">
-        <input type="text" id="crt-price" class="crt-input crt-has-unit" inputmode="numeric" autocomplete="off" placeholder="예: 1,250,000">
-        <span class="crt-unit">원</span>
-      </div>
-      <p class="crt-help">반송하는 물품 전체의 수출신고가격(원화)입니다. 2,000,000원 이하(정확히 2,000,000원 포함)는 수출신고 생략 경로를 검토할 수 있고, 2,000,001원 이상은 수출신고필증이 필수입니다. 200만 원은 환급액 한도가 아니라 경로 기준입니다.</p>
-    </div>
-
-    <fieldset class="crt-fieldset">
-      <legend>환급 요건 셀프 체크 (모두 해당해야 함)</legend>
-
-      <label class="crt-check">
-        <input type="checkbox" id="crt-chk-selfUse">
-        <span class="crt-checkbox-ui"></span>
-        <span class="crt-check-text"><b>개인 자가사용</b>으로 수입한 물품이다</span>
-      </label>
-
-      <label class="crt-check">
-        <input type="checkbox" id="crt-chk-originalState">
-        <span class="crt-checkbox-ui"></span>
-        <span class="crt-check-text"><b>원상태</b> — 수입 당시의 성질·형태가 그대로다</span>
-      </label>
-
-      <label class="crt-check">
-        <input type="checkbox" id="crt-chk-unusedDomestic">
-        <span class="crt-checkbox-ui"></span>
-        <span class="crt-check-text">국내에서 <b>사용하지 않았다</b></span>
-      </label>
-
-      <label class="crt-check">
-        <input type="checkbox" id="crt-chk-returnToSeller">
-        <span class="crt-checkbox-ui"></span>
-        <span class="crt-check-text"><b>원판매자</b>에게 반품하는 중이다</span>
-      </label>
-    </fieldset>
-
-    <fieldset class="crt-fieldset">
-      <legend>플랫폼 환급권 양도·중복 수령 여부</legend>
-
-      <label class="crt-radio">
-        <input type="radio" name="crt-rights" value="own" checked>
-        <span class="crt-radio-ui"></span>
-        <span class="crt-radio-text"><b>직접 청구</b> — 환급권을 양도하지 않았다</span>
-      </label>
-
-      <label class="crt-radio">
-        <input type="radio" name="crt-rights" value="transferred">
-        <span class="crt-radio-ui"></span>
-        <span class="crt-radio-text"><b>양도·수령</b> — 플랫폼에 양도했거나 관부가세까지 함께 환불받았다</span>
-      </label>
-
-      <label class="crt-radio">
-        <input type="radio" name="crt-rights" value="unknown">
-        <span class="crt-radio-ui"></span>
-        <span class="crt-radio-text"><b>잘 모름</b> — 플랫폼 환급금·양도 여부를 확인해야 한다</span>
-      </label>
-      <p class="crt-help">2026년 4월 1일부터 반품 플랫폼이 환급권을 전자서명으로 양도받아 세관에 대신 청구할 수 있습니다. 플랫폼에서 관부가세까지 받았다면 직접 청구하면 중복 청구가 됩니다.</p>
-    </fieldset>
-  </section>
-
-  <!-- ===== 2. 진단 결과 ===== -->
-  <section class="crt-card" aria-labelledby="crt-h-judge">
-    <h2 id="crt-h-judge"><span class="crt-step">2</span>환급 가능 여부 &amp; 기한 진단</h2>
-
-    <div id="crt-verdict" class="crt-verdict crt-verdict-need-input" role="status" aria-live="polite">
-      <div class="crt-verdict-label"><span class="crt-vdot"></span><span id="crt-verdict-label">수입신고 수리일을 입력하세요</span></div>
-      <p class="crt-verdict-detail" id="crt-verdict-detail">수리일을 넣으면 6개월 반송 기한과 진단 결과가 바로 표시됩니다.</p>
-    </div>
-
-    <div class="crt-tiles">
-      <div class="crt-tile crt-t-none" id="crt-tile-6m">
-        <div class="crt-tile-label">6개월 반송 기한</div>
-        <div class="crt-tile-main" id="crt-tile-6m-main">—</div>
-        <div class="crt-tile-sub" id="crt-tile-6m-sub">수입신고 수리일 + 6개월</div>
-      </div>
-      <div class="crt-tile crt-t-none" id="crt-tile-5y">
-        <div class="crt-tile-label">5년 청구 시효</div>
-        <div class="crt-tile-main" id="crt-tile-5y-main">—</div>
-        <div class="crt-tile-sub" id="crt-tile-5y-sub">수출신고 수리일·적재일 + 5년</div>
-      </div>
-      <div class="crt-tile crt-t-none" id="crt-tile-path">
-        <div class="crt-tile-label">수출신고 경로 (200만 원 기준)</div>
-        <div class="crt-tile-main" id="crt-tile-path-main">입력 전</div>
-        <div class="crt-tile-sub" id="crt-tile-path-sub">물품가격 입력 필요</div>
-      </div>
-    </div>
-
-    <ul class="crt-issues" id="crt-issues"></ul>
-  </section>
-
-  <!-- ===== 3. 예상 순회수액 계산기 ===== -->
-  <section class="crt-card" aria-labelledby="crt-h-net">
-    <h2 id="crt-h-net"><span class="crt-step">3</span>예상 순회수액 계산기</h2>
-    <p class="crt-desc">이미 낸 관세·수입부가세에서 이미 환급받은 금액과 본인 부담 반송운임·대행비를 빼서, 세금만으로 얼마가 돌아오는지 계산합니다. 부분반품은 반품한 품목의 확인된 납부세액만 입력하세요(가격 비례 배분 금지).</p>
-
-    <div class="crt-grid2">
-      <div class="crt-field">
-        <label for="crt-paidTariff">납부 관세 (원)</label>
-        <div class="crt-input-wrap">
-          <input type="text" id="crt-paidTariff" class="crt-input crt-has-unit crt-amount" data-tax="paidTariff" inputmode="numeric" autocomplete="off" placeholder="0">
-          <span class="crt-unit">원</span>
+        <div class="crt-field">
+          <label for="crt-import-date">수입신고 수리일 <span class="crt-req">필수</span></label>
+          <input type="date" id="crt-import-date" class="crt-input" autocomplete="off">
+          <p class="crt-help">수입신고필증에 적힌 수리일. 수입신고수리 전 반출승인을 받았다면 그 승인일이 기준입니다.</p>
         </div>
-      </div>
-      <div class="crt-field">
-        <label for="crt-paidVat">납부 수입부가세 (원)</label>
-        <div class="crt-input-wrap">
-          <input type="text" id="crt-paidVat" class="crt-input crt-has-unit crt-amount" data-tax="paidVat" inputmode="numeric" autocomplete="off" placeholder="0">
-          <span class="crt-unit">원</span>
+
+        <div class="crt-field">
+          <label for="crt-export-date">실제 수출·적재일 <span class="crt-opt">선택</span></label>
+          <input type="date" id="crt-export-date" class="crt-input" autocomplete="off">
+          <label class="crt-check">
+            <input type="checkbox" id="crt-export-pending">
+            <span class="crt-checkbox-ui"></span>
+            <span class="crt-check-text">아직 반송 전이거나 실제 수출·적재일이 미확정</span>
+          </label>
+          <p class="crt-help">수출신고 수리일, 또는 수출신고를 생략했다면 운송수단에 실제 적재된 날입니다. 국내 택배 접수일과 다릅니다.</p>
         </div>
-      </div>
-      <div class="crt-field">
-        <label for="crt-prevTariff">기환급 관세 (원)</label>
-        <div class="crt-input-wrap">
-          <input type="text" id="crt-prevTariff" class="crt-input crt-has-unit crt-amount" data-tax="prevTariff" inputmode="numeric" autocomplete="off" placeholder="0">
-          <span class="crt-unit">원</span>
+
+        <div class="crt-field">
+          <label for="crt-price">반송 건 전체 수출신고가격 (원) <span class="crt-opt">경로 판정</span></label>
+          <div class="crt-input-wrap">
+            <input type="text" id="crt-price" class="crt-input crt-has-unit" inputmode="numeric" autocomplete="off" placeholder="예: 1,250,000">
+            <span class="crt-unit">원</span>
+          </div>
+          <p class="crt-help">반송하는 물품 전체의 수출신고가격(원화)입니다. 2,000,000원 이하(정확히 2,000,000원 포함)는 수출신고 생략 경로를 검토할 수 있고, 2,000,001원 이상은 수출신고필증이 필수입니다. 200만 원은 환급액 한도가 아니라 경로 기준입니다.</p>
         </div>
-        <p class="crt-fielderr" id="crt-err-prevTariff">기환급 관세가 납부 관세보다 큽니다. 입력을 확인하세요.</p>
-      </div>
-      <div class="crt-field">
-        <label for="crt-prevVat">기환급 부가세 (원)</label>
-        <div class="crt-input-wrap">
-          <input type="text" id="crt-prevVat" class="crt-input crt-has-unit crt-amount" data-tax="prevVat" inputmode="numeric" autocomplete="off" placeholder="0">
-          <span class="crt-unit">원</span>
+
+        <fieldset class="crt-fieldset">
+          <legend>환급 요건 셀프 체크 (모두 해당해야 함)</legend>
+
+          <label class="crt-check">
+            <input type="checkbox" id="crt-chk-selfUse">
+            <span class="crt-checkbox-ui"></span>
+            <span class="crt-check-text"><b>개인 자가사용</b>으로 수입한 물품이다</span>
+          </label>
+
+          <label class="crt-check">
+            <input type="checkbox" id="crt-chk-originalState">
+            <span class="crt-checkbox-ui"></span>
+            <span class="crt-check-text"><b>원상태</b> — 수입 당시의 성질·형태가 그대로다</span>
+          </label>
+
+          <label class="crt-check">
+            <input type="checkbox" id="crt-chk-unusedDomestic">
+            <span class="crt-checkbox-ui"></span>
+            <span class="crt-check-text">국내에서 <b>사용하지 않았다</b></span>
+          </label>
+
+          <label class="crt-check">
+            <input type="checkbox" id="crt-chk-returnToSeller">
+            <span class="crt-checkbox-ui"></span>
+            <span class="crt-check-text"><b>원판매자</b>에게 반품하는 중이다</span>
+          </label>
+        </fieldset>
+
+        <fieldset class="crt-fieldset">
+          <legend>플랫폼 환급권 양도·중복 수령 여부</legend>
+
+          <label class="crt-radio">
+            <input type="radio" name="crt-rights" value="own" checked>
+            <span class="crt-radio-ui"></span>
+            <span class="crt-radio-text"><b>직접 청구</b> — 환급권을 양도하지 않았다</span>
+          </label>
+
+          <label class="crt-radio">
+            <input type="radio" name="crt-rights" value="transferred">
+            <span class="crt-radio-ui"></span>
+            <span class="crt-radio-text"><b>양도·수령</b> — 플랫폼에 양도했거나 관부가세까지 함께 환불받았다</span>
+          </label>
+
+          <label class="crt-radio">
+            <input type="radio" name="crt-rights" value="unknown">
+            <span class="crt-radio-ui"></span>
+            <span class="crt-radio-text"><b>잘 모름</b> — 플랫폼 환급금·양도 여부를 확인해야 한다</span>
+          </label>
+          <p class="crt-help">2026년 4월 1일부터 반품 플랫폼이 환급권을 전자서명으로 양도받아 세관에 대신 청구할 수 있습니다. 플랫폼에서 관부가세까지 받았다면 직접 청구하면 중복 청구가 됩니다.</p>
+        </fieldset>
+      </section>
+
+      <!-- ===== 3. 예상 순회수액 계산기 ===== -->
+      <section class="crt-card" aria-labelledby="crt-h-net">
+        <h2 id="crt-h-net"><span class="crt-step">02</span>예상 순회수액 계산기</h2>
+        <p class="crt-desc">이미 낸 관세·수입부가세에서 이미 환급받은 금액과 본인 부담 반송운임·대행비를 빼서, 세금만으로 얼마가 돌아오는지 계산합니다. 부분반품은 반품한 품목의 확인된 납부세액만 입력하세요(가격 비례 배분 금지).</p>
+
+        <div class="crt-grid2">
+          <div class="crt-field">
+            <label for="crt-paidTariff">납부 관세 (원)</label>
+            <div class="crt-input-wrap">
+              <input type="text" id="crt-paidTariff" class="crt-input crt-has-unit crt-amount" data-tax="paidTariff" inputmode="numeric" autocomplete="off" placeholder="0">
+              <span class="crt-unit">원</span>
+            </div>
+          </div>
+          <div class="crt-field">
+            <label for="crt-paidVat">납부 수입부가세 (원)</label>
+            <div class="crt-input-wrap">
+              <input type="text" id="crt-paidVat" class="crt-input crt-has-unit crt-amount" data-tax="paidVat" inputmode="numeric" autocomplete="off" placeholder="0">
+              <span class="crt-unit">원</span>
+            </div>
+          </div>
+          <div class="crt-field">
+            <label for="crt-prevTariff">기환급 관세 (원)</label>
+            <div class="crt-input-wrap">
+              <input type="text" id="crt-prevTariff" class="crt-input crt-has-unit crt-amount" data-tax="prevTariff" inputmode="numeric" autocomplete="off" placeholder="0">
+              <span class="crt-unit">원</span>
+            </div>
+            <p class="crt-fielderr" id="crt-err-prevTariff">기환급 관세가 납부 관세보다 큽니다. 입력을 확인하세요.</p>
+          </div>
+          <div class="crt-field">
+            <label for="crt-prevVat">기환급 부가세 (원)</label>
+            <div class="crt-input-wrap">
+              <input type="text" id="crt-prevVat" class="crt-input crt-has-unit crt-amount" data-tax="prevVat" inputmode="numeric" autocomplete="off" placeholder="0">
+              <span class="crt-unit">원</span>
+            </div>
+            <p class="crt-fielderr" id="crt-err-prevVat">기환급 부가세가 납부 수입부가세보다 큽니다. 입력을 확인하세요.</p>
+          </div>
+          <div class="crt-field">
+            <label for="crt-shipping">본인 부담 반송운임 (원)</label>
+            <div class="crt-input-wrap">
+              <input type="text" id="crt-shipping" class="crt-input crt-has-unit crt-amount" data-tax="shipping" inputmode="numeric" autocomplete="off" placeholder="0">
+              <span class="crt-unit">원</span>
+            </div>
+          </div>
+          <div class="crt-field">
+            <label for="crt-fee">대행비·수수료 (원)</label>
+            <div class="crt-input-wrap">
+              <input type="text" id="crt-fee" class="crt-input crt-has-unit crt-amount" data-tax="fee" inputmode="numeric" autocomplete="off" placeholder="0">
+              <span class="crt-unit">원</span>
+            </div>
+          </div>
         </div>
-        <p class="crt-fielderr" id="crt-err-prevVat">기환급 부가세가 납부 수입부가세보다 큽니다. 입력을 확인하세요.</p>
-      </div>
-      <div class="crt-field">
-        <label for="crt-shipping">본인 부담 반송운임 (원)</label>
-        <div class="crt-input-wrap">
-          <input type="text" id="crt-shipping" class="crt-input crt-has-unit crt-amount" data-tax="shipping" inputmode="numeric" autocomplete="off" placeholder="0">
-          <span class="crt-unit">원</span>
-        </div>
-      </div>
-      <div class="crt-field">
-        <label for="crt-fee">대행비·수수료 (원)</label>
-        <div class="crt-input-wrap">
-          <input type="text" id="crt-fee" class="crt-input crt-has-unit crt-amount" data-tax="fee" inputmode="numeric" autocomplete="off" placeholder="0">
-          <span class="crt-unit">원</span>
-        </div>
-      </div>
+
+    
+      </section>
+
     </div>
 
-    <div class="crt-net" aria-live="polite">
-      <div class="crt-net-row"><span>잔여 관세 (납부 − 기환급)</span><span id="crt-net-remTariff">0원</span></div>
-      <div class="crt-net-row"><span>잔여 수입부가세 (납부 − 기환급)</span><span id="crt-net-remVat">0원</span></div>
-      <div class="crt-net-row"><span>예상 환급 청구액 합계</span><span id="crt-net-claimable">0원</span></div>
-      <div class="crt-net-row"><span>반송비용 합계 (운임 + 대행비)</span><span id="crt-net-cost">0원</span></div>
-      <div class="crt-net-total" id="crt-net-total">
-        <span class="crt-net-total-label">세금 순회수 예산</span>
-        <span class="crt-net-total-value" id="crt-net-value">0원</span>
+    <aside class="crt-aside" id="crt-aside" aria-label="진단 결과와 예상 순회수액">
+
+      <!-- ===== 2. 진단 결과 ===== -->
+      <section class="crt-card" aria-labelledby="crt-h-judge">
+        <div class="crt-kicker">실시간 진단</div>
+        <h2 id="crt-h-judge">환급 가능 여부 &amp; 기한 진단</h2>
+
+        <div id="crt-verdict" class="crt-verdict crt-verdict-need-input" role="status" aria-live="polite">
+          <div class="crt-verdict-label"><span class="crt-vdot"></span><span id="crt-verdict-label">수입신고 수리일을 입력하세요</span></div>
+          <p class="crt-verdict-detail" id="crt-verdict-detail">수리일을 넣으면 6개월 반송 기한과 진단 결과가 바로 표시됩니다.</p>
+        </div>
+
+        <div class="crt-tiles">
+          <div class="crt-tile crt-t-none" id="crt-tile-6m">
+            <div class="crt-tile-label">6개월 반송 기한</div>
+            <div class="crt-tile-main" id="crt-tile-6m-main">—</div>
+            <div class="crt-tile-sub" id="crt-tile-6m-sub">수입신고 수리일 + 6개월</div>
+          </div>
+          <div class="crt-tile crt-t-none" id="crt-tile-5y">
+            <div class="crt-tile-label">5년 청구 시효</div>
+            <div class="crt-tile-main" id="crt-tile-5y-main">—</div>
+            <div class="crt-tile-sub" id="crt-tile-5y-sub">수출신고 수리일·적재일 + 5년</div>
+          </div>
+          <div class="crt-tile crt-t-none" id="crt-tile-path">
+            <div class="crt-tile-label">수출신고 경로 (200만 원 기준)</div>
+            <div class="crt-tile-main" id="crt-tile-path-main">입력 전</div>
+            <div class="crt-tile-sub" id="crt-tile-path-sub">물품가격 입력 필요</div>
+          </div>
+        </div>
+
+        <ul class="crt-issues" id="crt-issues"></ul>
+      </section>
+
+      <section class="crt-card" aria-label="예상 순회수액 정산">
+        <div class="crt-kicker">정산 명세서</div>
+        <h2>예상 순회수액 정산</h2>
+      <div class="crt-net" aria-live="polite">
+            <div class="crt-net-row"><span>잔여 관세 (납부 − 기환급)</span><span id="crt-net-remTariff">0원</span></div>
+            <div class="crt-net-row"><span>잔여 수입부가세 (납부 − 기환급)</span><span id="crt-net-remVat">0원</span></div>
+            <div class="crt-net-row"><span>예상 환급 청구액 합계</span><span id="crt-net-claimable">0원</span></div>
+            <div class="crt-net-row"><span>반송비용 합계 (운임 + 대행비)</span><span id="crt-net-cost">0원</span></div>
+            <div class="crt-net-total" id="crt-net-total">
+              <span class="crt-net-total-label">세금 순회수 예산</span>
+              <span class="crt-net-total-value" id="crt-net-value">0원</span>
+            </div>
+          </div>
+          <p class="crt-net-note" id="crt-net-note">납부 세액과 반송비를 입력하면 세금 순회수 예산이 표시됩니다. 상품대금 환불은 포함되지 않습니다.</p>
+      </section>
+
+    </aside>
+  </div>
+
+    <!-- ===== 4. 서류 체크리스트 ===== -->
+    <section class="crt-card crt-post" aria-labelledby="crt-h-check">
+      <h2 id="crt-h-check"><span class="crt-step">03</span>조건별 맞춤 준비 서류 체크리스트</h2>
+      <p class="crt-pathnote" id="crt-path-note">반송 건 전체 수출신고가격을 입력하면 200만 원 이하/초과에 맞춰 준비 서류가 바뀝니다.</p>
+
+      <div class="crt-progress-wrap">
+        <div class="crt-progress-bar" role="progressbar" aria-label="체크리스트 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="crt-progress-bar"><span class="crt-progress-fill" id="crt-progress-fill"></span></div>
+        <span class="crt-progress-text" id="crt-progress-text">0 / 0 완료</span>
       </div>
+
+      <ul class="crt-checklist" id="crt-checklist"></ul>
+
+      <div class="crt-actions">
+        <button type="button" class="crt-btn crt-btn-primary" id="crt-copy">요약 결과 복사</button>
+        <button type="button" class="crt-btn crt-btn-ghost" id="crt-reset">체크 초기화</button>
+      </div>
+      <p class="crt-toast" id="crt-toast" role="status" aria-live="polite"></p>
+    </section>
+
+    <!-- ===== 5. 면책 ===== -->
+    <section class="crt-disclaimer" aria-labelledby="crt-h-disc">
+      <h2 id="crt-h-disc">면책 및 참고 안내</h2>
+      <ul>
+        <li>이 도구의 계산·판정 결과는 입력값을 바탕으로 한 <strong>참고용 추정치</strong>이며 법적 효력이 없습니다.</li>
+        <li>6개월·5년 기한은 달력 기준 기본일로 계산하며, 토요일·일요일·공휴일·노동절, 전산장애, 시효중단, 세관이 별도로 확인한 기한은 반영하지 않습니다.</li>
+        <li>실제 세액 심사, 원상태·국내 미사용 여부 판단, 수출신고 생략 경로의 세관 확인, 환급권 양도·중복 지급 여부, 최종 환급 승인 여부는 <strong>관세청 유니패스와 담당 세관</strong>의 기준에 따릅니다.</li>
+        <li>200만 원은 환급액 한도가 아니라 수출신고 생략 경로를 검토할 수 있는 물품 가격 기준(관세법 시행규칙 제58조의2)입니다.</li>
+        <li>지급 환급금의 체납세액 충당, 환급가산금, 환율 차이, 상품대금 환불은 계산에 포함하지 않습니다.</li>
+        <li>입력값은 어느 서버로도 전송·저장되지 않으며 브라우저 안에서만 계산됩니다. 체크리스트 진행 상태만 이 기기의 브라우저 저장소에 저장됩니다.</li>
+      </ul>
+      <p class="crt-meta">근거 법령: 관세법 제106조의2, 제22조 / 같은 법 시행령 제124조의2, 제7조 / 같은 법 시행규칙 제58조의2(수출신고가격 200만 원 이하) / 관세청 보도자료(2026-03-31, 환급권 전자서명 양도 2026-04-01 시행) · 2026-12 기준</p>
+    </section>
+
+  <div class="crt-mbar" id="crt-mbar" role="region" aria-label="실시간 요약">
+    <div class="crt-mbar-info">
+      <span class="crt-mbar-label" id="crt-mbar-label">세금 순회수 예산</span>
+      <span class="crt-mbar-value" id="crt-mbar-value">0원</span>
     </div>
-    <p class="crt-net-note" id="crt-net-note">납부 세액과 반송비를 입력하면 세금 순회수 예산이 표시됩니다. 상품대금 환불은 포함되지 않습니다.</p>
-  </section>
-
-  <!-- ===== 4. 서류 체크리스트 ===== -->
-  <section class="crt-card" aria-labelledby="crt-h-check">
-    <h2 id="crt-h-check"><span class="crt-step">4</span>조건별 맞춤 준비 서류 체크리스트</h2>
-    <p class="crt-pathnote" id="crt-path-note">반송 건 전체 수출신고가격을 입력하면 200만 원 이하/초과에 맞춰 준비 서류가 바뀝니다.</p>
-
-    <div class="crt-progress-wrap">
-      <div class="crt-progress-bar" role="progressbar" aria-label="체크리스트 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="crt-progress-bar"><span class="crt-progress-fill" id="crt-progress-fill"></span></div>
-      <span class="crt-progress-text" id="crt-progress-text">0 / 0 완료</span>
-    </div>
-
-    <ul class="crt-checklist" id="crt-checklist"></ul>
-
-    <div class="crt-actions">
-      <button type="button" class="crt-btn crt-btn-primary" id="crt-copy">요약 결과 복사</button>
-      <button type="button" class="crt-btn crt-btn-ghost" id="crt-reset">체크 초기화</button>
-    </div>
-    <p class="crt-toast" id="crt-toast" role="status" aria-live="polite"></p>
-  </section>
-
-  <!-- ===== 5. 면책 ===== -->
-  <section class="crt-disclaimer" aria-labelledby="crt-h-disc">
-    <h2 id="crt-h-disc">면책 및 참고 안내</h2>
-    <ul>
-      <li>이 도구의 계산·판정 결과는 입력값을 바탕으로 한 <strong>참고용 추정치</strong>이며 법적 효력이 없습니다.</li>
-      <li>6개월·5년 기한은 달력 기준 기본일로 계산하며, 토요일·일요일·공휴일·노동절, 전산장애, 시효중단, 세관이 별도로 확인한 기한은 반영하지 않습니다.</li>
-      <li>실제 세액 심사, 원상태·국내 미사용 여부 판단, 수출신고 생략 경로의 세관 확인, 환급권 양도·중복 지급 여부, 최종 환급 승인 여부는 <strong>관세청 유니패스와 담당 세관</strong>의 기준에 따릅니다.</li>
-      <li>200만 원은 환급액 한도가 아니라 수출신고 생략 경로를 검토할 수 있는 물품 가격 기준(관세법 시행규칙 제58조의2)입니다.</li>
-      <li>지급 환급금의 체납세액 충당, 환급가산금, 환율 차이, 상품대금 환불은 계산에 포함하지 않습니다.</li>
-      <li>입력값은 어느 서버로도 전송·저장되지 않으며 브라우저 안에서만 계산됩니다. 체크리스트 진행 상태만 이 기기의 브라우저 저장소에 저장됩니다.</li>
-    </ul>
-    <p class="crt-meta">근거 법령: 관세법 제106조의2, 제22조 / 같은 법 시행령 제124조의2, 제7조 / 같은 법 시행규칙 제58조의2(수출신고가격 200만 원 이하) / 관세청 보도자료(2026-03-31, 환급권 전자서명 양도 2026-04-01 시행) · 2026-12 기준</p>
-  </section>
+    <button type="button" class="crt-mbar-btn" id="crt-mbar-btn">정산서 보기</button>
+  </div>
 
 </div>
 
@@ -1106,6 +1212,18 @@ window.CustomsRefundCore = (function () {
     if (bar) bar.setAttribute('aria-valuenow', String(pct));
   }
 
+  function updateBar() {
+    var label = $('crt-mbar-label'), value = $('crt-mbar-value');
+    if (!label || !value) return;
+    var src = $('crt-net-value');
+    var totalBox = $('crt-net-total');
+    var txt = src ? src.textContent : '—';
+    label.textContent = '세금 순회수 예산';
+    value.textContent = txt;
+    var zero = !src || txt === '0원' || txt === '확인 필요' || (totalBox && totalBox.className.indexOf('crt-net-zero') !== -1);
+    value.className = 'crt-mbar-value' + (zero ? ' crt-mbar-zero' : '');
+  }
+
   function render() {
     var input = buildInput();
     var res = Core.evaluateCase(input);
@@ -1115,6 +1233,7 @@ window.CustomsRefundCore = (function () {
     renderTax(res);
     renderIssues(res.issues);
     renderChecklist(res);
+    updateBar();
   }
 
   function onAmountInput(e) {
@@ -1223,6 +1342,14 @@ window.CustomsRefundCore = (function () {
   var todayEl = $('crt-today');
   if (todayEl) todayEl.textContent = state.today;
   elExport.disabled = false;
+
+  var mbarBtn = $('crt-mbar-btn');
+  if (mbarBtn) {
+    mbarBtn.addEventListener('click', function () {
+      var target = $('crt-aside') || $('crt-verdict');
+      if (target && target.scrollIntoView) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
 
   render();
 })();

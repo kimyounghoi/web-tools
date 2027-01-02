@@ -8,196 +8,274 @@
 </head>
 <body class="rdr-standalone">
 <style id="rdr-style">
-/* ===== Scoped styles: all selectors live under #rdr-app so the block can be pasted into a Tistory HTML post ===== */
-body.rdr-standalone { margin: 0; padding: 12px 0; background: #e8edf5; }
+/* ===== Editorial fintech design system — every rule scoped under #rdr-app ===== */
+body.rdr-standalone { margin: 0; padding: 0; background: #F6F7F8; }
 #rdr-app.rdr-app {
-  --rdr-bg: #f2f5fa;
-  --rdr-card: #ffffff;
-  --rdr-ink: #13233f;
-  --rdr-ink-2: #42536e;
-  --rdr-ink-3: #64748d;
-  --rdr-line: #d9e2ee;
-  --rdr-line-soft: #e9eef5;
-  --rdr-primary: #1d4ed8;
-  --rdr-primary-deep: #163c8c;
-  --rdr-navy: #16294a;
-  --rdr-good: #0f6e44;
-  --rdr-good-bg: #e7f5ed;
-  --rdr-warn: #8f4a00;
-  --rdr-warn-bg: #fff2dc;
-  --rdr-bad: #a81b12;
-  --rdr-bad-bg: #fdebe9;
-  --rdr-info: #1d4ed8;
-  --rdr-info-bg: #e9f0ff;
-  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
-  color: var(--rdr-ink);
-  background: var(--rdr-bg);
-  border-radius: 20px;
-  padding: 14px;
-  max-width: 860px;
-  margin: 0 auto;
+  --rdr-canvas: #F6F7F8;
+  --rdr-paper: #FFFFFF;
+  --rdr-ink: #111827;
+  --rdr-ink2: #4B5563;
+  --rdr-ink3: #6B7280;
+  --rdr-line: #E5E7EB;
+  --rdr-line2: #D1D5DB;
+  --rdr-fill: #F3F4F6;
+  --rdr-accent: #0F5C4D;
+  --rdr-accent-deep: #0B463A;
+  --rdr-accent-soft: #EAF2EF;
+  --rdr-accent-line: #BFD8D1;
+  --rdr-red: #B42318;
+  --rdr-red-soft: #FDF2F1;
+  --rdr-red-line: #F2C6C1;
+  --rdr-pad: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
   line-height: 1.55;
-  font-size: 16px;
-  text-align: left;
-  letter-spacing: 0;
+  letter-spacing: -0.005em;
+  color: var(--rdr-ink);
+  background: var(--rdr-canvas);
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 var(--rdr-pad) 56px;
   box-sizing: border-box;
+  text-align: left;
   -webkit-text-size-adjust: 100%;
-  -webkit-tap-highlight-color: rgba(29, 78, 216, .12);
+  -webkit-tap-highlight-color: rgba(15, 92, 77, .10);
 }
 #rdr-app *, #rdr-app *::before, #rdr-app *::after { box-sizing: border-box; }
-#rdr-app h1, #rdr-app h2, #rdr-app p, #rdr-app ul, #rdr-app li, #rdr-app fieldset, #rdr-app legend, #rdr-app label { margin: 0; }
+#rdr-app h1, #rdr-app h2, #rdr-app h3, #rdr-app h4, #rdr-app p, #rdr-app ul, #rdr-app ol, #rdr-app li, #rdr-app dl, #rdr-app dt, #rdr-app dd, #rdr-app fieldset, #rdr-app legend { margin: 0; }
 #rdr-app button { font-family: inherit; }
+#rdr-app [hidden] { display: none !important; }
+#rdr-app a { color: inherit; overflow-wrap: anywhere; }
 
-/* Hero */
-#rdr-app .rdr-hero { background: linear-gradient(135deg, #16294a 0%, #23477f 100%); color: #ffffff; border-radius: 18px; padding: 22px 18px 18px; margin-bottom: 14px; }
-#rdr-app .rdr-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
-#rdr-app .rdr-badge { font-size: 12px; font-weight: 700; padding: 4px 9px; border-radius: 999px; background: rgba(255, 255, 255, .14); color: #e7eefc; border: 1px solid rgba(255, 255, 255, .22); }
-#rdr-app .rdr-hero h1 { margin: 0 0 8px; font-size: 23px; line-height: 1.3; letter-spacing: -0.02em; color: #ffffff; font-weight: 800; }
-#rdr-app .rdr-lead { margin: 0; font-size: 14.5px; color: #d5e0f5; line-height: 1.55; }
-#rdr-app .rdr-lead strong { color: #ffffff; font-weight: 700; }
-#rdr-app .rdr-todaybar { margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, .16); font-size: 12.5px; color: #b9c9e6; line-height: 1.5; }
+/* ---------- Masthead ---------- */
+#rdr-app .rdr-hero { padding: 44px 0 26px; border: 0; border-bottom: 1px solid var(--rdr-line2); border-radius: 0; background: none; color: var(--rdr-ink); box-shadow: none; margin: 0; }
+#rdr-app .rdr-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 0 0 14px; padding: 0; font-size: 12px; font-weight: 700; letter-spacing: .08em; color: var(--rdr-accent); line-height: 1.4; }
+#rdr-app .rdr-badges::before { content: ""; display: inline-block; flex: none; width: 22px; height: 2px; background: var(--rdr-accent); }
+#rdr-app .rdr-badge { display: inline; padding: 0; border: 0; border-radius: 0; background: none; color: inherit; font-size: inherit; font-weight: inherit; }
+#rdr-app .rdr-badge + .rdr-badge::before { content: "·"; margin-right: 6px; color: var(--rdr-ink3); font-weight: 500; }
+#rdr-app .rdr-hero h1 { font-size: 38px; line-height: 1.22; font-weight: 800; letter-spacing: -0.035em; color: var(--rdr-ink); word-break: keep-all; overflow-wrap: anywhere; margin: 0 0 14px; max-width: 800px; }
+#rdr-app .rdr-lead { margin: 0; font-size: 15.5px; line-height: 1.65; color: var(--rdr-ink2); max-width: 740px; word-break: keep-all; overflow-wrap: anywhere; }
+#rdr-app .rdr-lead strong { color: var(--rdr-ink); font-weight: 700; }
+#rdr-app .rdr-todaybar { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--rdr-line); font-size: 12.5px; color: var(--rdr-ink3); line-height: 1.55; overflow-wrap: anywhere; }
+#rdr-app .rdr-todaybar span, #rdr-app .rdr-todaybar b { color: var(--rdr-ink2); font-weight: 600; font-variant-numeric: tabular-nums; }
 
-/* Cards */
-#rdr-app .rdr-card { background: var(--rdr-card); border: 1px solid var(--rdr-line); border-radius: 16px; padding: 18px 15px; margin-bottom: 14px; box-shadow: 0 1px 2px rgba(16, 38, 74, .05); }
-#rdr-app .rdr-card h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; font-size: 18px; font-weight: 800; color: var(--rdr-navy); letter-spacing: -0.01em; line-height: 1.35; }
-#rdr-app .rdr-step { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 9px; background: var(--rdr-primary); color: #ffffff; font-size: 14px; font-weight: 800; flex: none; }
-#rdr-app .rdr-desc { margin: -4px 0 14px; font-size: 13.5px; color: var(--rdr-ink-2); line-height: 1.55; }
-#rdr-app .rdr-desc strong { color: var(--rdr-ink); }
+/* ---------- Layout ---------- */
+#rdr-app .rdr-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 30px; padding-top: 30px; }
+#rdr-app .rdr-col-main { min-width: 0; }
+#rdr-app .rdr-aside { min-width: 0; }
 
-/* Fields */
-#rdr-app .rdr-field { margin-bottom: 16px; }
-#rdr-app .rdr-field > label, #rdr-app .rdr-fieldset > legend { display: block; font-size: 14.5px; font-weight: 700; color: var(--rdr-ink); margin-bottom: 7px; padding: 0; width: 100%; }
-#rdr-app .rdr-fieldset > legend { line-height: 1.4; }
-#rdr-app .rdr-req { font-size: 11px; font-weight: 700; color: var(--rdr-bad); background: var(--rdr-bad-bg); padding: 2px 6px; border-radius: 5px; margin-left: 4px; vertical-align: 1px; }
-#rdr-app .rdr-opt { font-size: 11px; font-weight: 700; color: var(--rdr-ink-2); background: #eef2f7; padding: 2px 6px; border-radius: 5px; margin-left: 4px; vertical-align: 1px; }
+/* ---------- Blocks ---------- */
+#rdr-app .rdr-card { display: block; padding: 24px 0 26px; margin: 0; border: 0; border-top: 1px solid var(--rdr-line); border-radius: 0; background: none; box-shadow: none; }
+#rdr-app .rdr-col-main > .rdr-card:first-child { border-top: 0; padding-top: 0; }
+#rdr-app .rdr-aside > .rdr-card:first-child { border-top: 0; padding-top: 0; }
+#rdr-app .rdr-post { padding: 26px 0 28px; border-top: 1px solid var(--rdr-line2); }
+#rdr-app .rdr-kicker { display: flex; align-items: center; gap: 8px; margin: 0 0 7px; font-size: 11.5px; font-weight: 700; letter-spacing: .08em; color: var(--rdr-accent); line-height: 1.4; }
+#rdr-app .rdr-card > h2, #rdr-app .rdr-post > h2 { display: flex; align-items: baseline; gap: 10px; margin: 0 0 16px; font-size: 16px; font-weight: 800; letter-spacing: -0.015em; color: var(--rdr-ink); line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
+#rdr-app .rdr-step { flex: none; font-size: 11.5px; font-weight: 700; letter-spacing: .08em; color: var(--rdr-accent); font-variant-numeric: tabular-nums; }
+#rdr-app .rdr-desc { margin: -8px 0 16px; font-size: 13px; color: var(--rdr-ink2); line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
+#rdr-app .rdr-desc strong { color: var(--rdr-ink); font-weight: 700; }
+#rdr-app .rdr-h3 { margin: 16px 0 8px; font-size: 13.5px; font-weight: 800; letter-spacing: -0.005em; color: var(--rdr-ink); line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
+
+/* ---------- Fields ---------- */
+#rdr-app .rdr-field { margin-bottom: 18px; }
+#rdr-app .rdr-field:last-child { margin-bottom: 0; }
+#rdr-app label[for] { display: block; margin-bottom: 7px; font-size: 13px; font-weight: 600; color: var(--rdr-ink2); line-height: 1.4; }
+#rdr-app .rdr-sub-label { display: block; margin-bottom: 6px; font-size: 12.5px; font-weight: 600; color: var(--rdr-ink2); line-height: 1.4; }
+#rdr-app .rdr-tag, #rdr-app .rdr-opt, #rdr-app .rdr-req { margin-left: 5px; font-size: 11.5px; font-weight: 500; color: var(--rdr-ink3); }
+#rdr-app .rdr-fieldset { min-width: 0; margin: 0 0 20px; padding: 0; border: 0; }
+#rdr-app .rdr-fieldset:last-child { margin-bottom: 0; }
+#rdr-app .rdr-fieldset > legend { display: block; width: 100%; margin: 0 0 10px; padding: 0; font-size: 13px; font-weight: 600; color: var(--rdr-ink2); line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
+#rdr-app .rdr-input { display: block; width: 100%; max-width: 100%; height: 48px; padding: 0 13px; border: 1px solid var(--rdr-line2); border-radius: 6px; background: #FFFFFF; font-family: inherit; font-size: 16px; line-height: 1.4; color: var(--rdr-ink); font-variant-numeric: tabular-nums; -webkit-appearance: none; appearance: none; transition: border-color .12s, box-shadow .12s; }
+#rdr-app select.rdr-input { -webkit-appearance: menulist; appearance: menulist; padding-right: 8px; }
+#rdr-app input[type="date"].rdr-input, #rdr-app input[type="month"].rdr-input, #rdr-app input[type="datetime-local"].rdr-input { -webkit-appearance: auto; appearance: auto; }
+#rdr-app .rdr-input::placeholder { color: #9CA3AF; }
+#rdr-app .rdr-input:hover { border-color: #9CA3AF; }
+#rdr-app .rdr-input:focus { outline: none; border-color: var(--rdr-accent); box-shadow: 0 0 0 3px rgba(15, 92, 77, .18); }
+#rdr-app .rdr-input.rdr-invalid { border-color: var(--rdr-red); box-shadow: 0 0 0 3px rgba(180, 35, 24, .10); }
+#rdr-app .rdr-input:disabled { background: var(--rdr-fill); color: var(--rdr-ink3); }
+#rdr-app .rdr-counsel:disabled { background: var(--rdr-fill); color: var(--rdr-ink3); }
 #rdr-app .rdr-input-wrap { position: relative; }
-#rdr-app .rdr-input { display: block; width: 100%; min-height: 50px; padding: 12px 14px; border: 1.5px solid var(--rdr-line); border-radius: 12px; font-size: 16px; line-height: 1.4; color: var(--rdr-ink); background: #ffffff; font-family: inherit; appearance: none; -webkit-appearance: none; margin: 0; }
-#rdr-app .rdr-input::placeholder { color: #9aa8bd; }
-#rdr-app .rdr-input:focus { outline: none; border-color: var(--rdr-primary); box-shadow: 0 0 0 3px rgba(29, 78, 216, .15); }
-#rdr-app .rdr-input:disabled { background: #f1f4f9; color: #8d9cb3; }
-#rdr-app .rdr-input.rdr-has-unit { padding-right: 40px; }
-#rdr-app .rdr-unit { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); font-size: 14px; color: var(--rdr-ink-3); pointer-events: none; }
-#rdr-app .rdr-input.rdr-invalid { border-color: var(--rdr-bad); box-shadow: 0 0 0 3px rgba(168, 27, 18, .1); }
-#rdr-app .rdr-help { margin: 6px 0 0; font-size: 12.5px; color: var(--rdr-ink-3); line-height: 1.5; }
-#rdr-app .rdr-fielderr { margin: 6px 0 0; font-size: 12.5px; font-weight: 700; color: var(--rdr-bad); display: none; line-height: 1.45; }
+#rdr-app .rdr-input.rdr-has-unit { padding-right: 36px; }
+#rdr-app .rdr-unit { position: absolute; right: 13px; top: 50%; transform: translateY(-50%); font-size: 13.5px; color: var(--rdr-ink3); pointer-events: none; }
+#rdr-app .rdr-help { margin: 6px 0 0; font-size: 12.5px; color: var(--rdr-ink3); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+#rdr-app .rdr-fielderr { display: none; margin: 6px 0 0; font-size: 12.5px; font-weight: 600; color: var(--rdr-red); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; }
 #rdr-app .rdr-fielderr.rdr-show { display: block; }
+#rdr-app .rdr-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px; }
 
-/* Checkbox & radio rows (48px+ touch targets) */
-#rdr-app .rdr-fieldset { border: 0; margin: 0 0 16px; padding: 0; min-width: 0; }
-#rdr-app .rdr-check, #rdr-app .rdr-radio { position: relative; display: flex; align-items: flex-start; gap: 11px; min-height: 52px; padding: 12px 13px; border: 1.5px solid var(--rdr-line); border-radius: 12px; margin-bottom: 8px; background: #ffffff; cursor: pointer; font-size: 14.5px; line-height: 1.45; color: var(--rdr-ink); }
-#rdr-app .rdr-check input, #rdr-app .rdr-radio input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
-#rdr-app .rdr-checkbox-ui { flex: none; width: 24px; height: 24px; margin-top: 0; border: 2px solid #b3c1d6; border-radius: 7px; background: #ffffff; position: relative; transition: background .12s, border-color .12s; }
-#rdr-app .rdr-radio-ui { flex: none; width: 24px; height: 24px; border: 2px solid #b3c1d6; border-radius: 50%; background: #ffffff; position: relative; transition: background .12s, border-color .12s; }
-#rdr-app .rdr-check input:checked + .rdr-checkbox-ui { background: var(--rdr-primary); border-color: var(--rdr-primary); }
-#rdr-app .rdr-check input:checked + .rdr-checkbox-ui::after { content: ""; position: absolute; left: 7px; top: 2.5px; width: 6px; height: 12px; border: solid #ffffff; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
-#rdr-app .rdr-radio input:checked + .rdr-radio-ui { border-color: var(--rdr-primary); }
-#rdr-app .rdr-radio input:checked + .rdr-radio-ui::after { content: ""; position: absolute; left: 4px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: var(--rdr-primary); }
-#rdr-app .rdr-check input:focus-visible + .rdr-checkbox-ui, #rdr-app .rdr-radio input:focus-visible + .rdr-radio-ui { outline: 3px solid rgba(29, 78, 216, .35); outline-offset: 2px; }
-#rdr-app .rdr-check:has(input:checked), #rdr-app .rdr-radio:has(input:checked) { border-color: var(--rdr-primary); background: #f5f8ff; }
-#rdr-app .rdr-check-text, #rdr-app .rdr-radio-text { flex: 1; min-width: 0; }
+/* ---------- Choice rows (radio / checkbox) ---------- */
+#rdr-app .rdr-check, #rdr-app .rdr-radio { position: relative; display: flex; align-items: flex-start; gap: 11px; width: 100%; min-height: 52px; margin: 0 0 8px; padding: 12px 13px; border: 1px solid var(--rdr-line2); border-radius: 6px; background: #FFFFFF; color: var(--rdr-ink); font-size: 14.5px; line-height: 1.45; cursor: pointer; transition: border-color .12s, background .12s; }
+#rdr-app .rdr-check:hover, #rdr-app .rdr-radio:hover { border-color: #9CA3AF; }
+#rdr-app .rdr-fieldset > .rdr-check:last-child, #rdr-app .rdr-fieldset > .rdr-radio:last-child { margin-bottom: 0; }
+#rdr-app .rdr-check input, #rdr-app .rdr-radio input { position: absolute; left: 12px; top: 11px; z-index: 1; width: 22px; height: 22px; margin: 0; opacity: 0; cursor: pointer; }
+#rdr-app .rdr-checkbox-ui { flex: none; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid #9CA3AF; border-radius: 4px; background: #FFFFFF; position: relative; transition: background .12s, border-color .12s; }
+#rdr-app .rdr-radio-ui { flex: none; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid #9CA3AF; border-radius: 50%; background: #FFFFFF; position: relative; transition: border-color .12s; }
+#rdr-app .rdr-check input:checked + .rdr-checkbox-ui { background: var(--rdr-accent); border-color: var(--rdr-accent); }
+#rdr-app .rdr-check input:checked + .rdr-checkbox-ui::after { content: ""; position: absolute; left: 6px; top: 2px; width: 4px; height: 9px; border: solid #FFFFFF; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+#rdr-app .rdr-radio input:checked + .rdr-radio-ui { border-color: var(--rdr-accent); }
+#rdr-app .rdr-radio input:checked + .rdr-radio-ui::after { content: ""; position: absolute; left: 4px; top: 4px; width: 9px; height: 9px; border-radius: 50%; background: var(--rdr-accent); }
+#rdr-app .rdr-check input:focus-visible + .rdr-checkbox-ui, #rdr-app .rdr-radio input:focus-visible + .rdr-radio-ui { outline: 2px solid var(--rdr-accent); outline-offset: 2px; }
+#rdr-app .rdr-check:has(input:checked), #rdr-app .rdr-radio:has(input:checked) { border-color: var(--rdr-accent); background: #F7FAF9; }
+#rdr-app .rdr-check:has(input:focus-visible), #rdr-app .rdr-radio:has(input:focus-visible) { outline: 2px solid var(--rdr-accent); outline-offset: 2px; }
+#rdr-app .rdr-check-text, #rdr-app .rdr-radio-text { flex: 1; min-width: 0; font-size: 14.5px; line-height: 1.45; color: var(--rdr-ink); }
 #rdr-app .rdr-check-text b, #rdr-app .rdr-radio-text b { font-weight: 700; }
-#rdr-app .rdr-check-text small { display: block; margin-top: 3px; font-size: 12.5px; color: var(--rdr-ink-3); font-weight: 400; line-height: 1.45; }
+#rdr-app .rdr-check-text small, #rdr-app .rdr-radio-text small { display: block; margin-top: 3px; font-size: 12.5px; font-weight: 400; color: var(--rdr-ink3); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; }
+#rdr-app .rdr-group-req, #rdr-app .rdr-group-warn, #rdr-app .rdr-group-warning { border-left: 2px solid var(--rdr-red); }
 
-/* Verdict */
-#rdr-app .rdr-verdict { border-radius: 14px; padding: 14px 15px; border: 1.5px solid var(--rdr-line); margin-bottom: 12px; background: #f7f9fc; color: var(--rdr-ink-2); }
-#rdr-app .rdr-verdict-label { font-size: 16.5px; font-weight: 800; display: flex; align-items: flex-start; gap: 8px; line-height: 1.35; color: inherit; }
-#rdr-app .rdr-verdict-detail { margin: 5px 0 0; font-size: 13px; line-height: 1.5; color: inherit; opacity: .95; }
-#rdr-app .rdr-vdot { flex: none; width: 10px; height: 10px; border-radius: 50%; margin-top: 7px; background: currentColor; }
-#rdr-app .rdr-verdict-eligible, #rdr-app .rdr-verdict-exempt { color: var(--rdr-good); background: var(--rdr-good-bg); border-color: #b7e2c9; }
-#rdr-app .rdr-verdict-exception, #rdr-app .rdr-verdict-eligible-pre { color: var(--rdr-warn); background: var(--rdr-warn-bg); border-color: #f0cf97; }
-#rdr-app .rdr-verdict-general { color: var(--rdr-ink-2); background: #eef2f7; border-color: #cfd8e5; }
-#rdr-app .rdr-verdict-need-input { color: var(--rdr-info); background: var(--rdr-info-bg); border-color: #c3d5fb; }
-
-/* Tiles */
-#rdr-app .rdr-tiles { display: grid; grid-template-columns: 1fr; gap: 8px; margin-bottom: 12px; }
-#rdr-app .rdr-tile { border: 1.5px solid var(--rdr-line); border-radius: 12px; padding: 12px 13px; background: #fbfcfe; }
-#rdr-app .rdr-tile-label { font-size: 12px; font-weight: 700; color: var(--rdr-ink-3); letter-spacing: .01em; }
-#rdr-app .rdr-tile-main { font-size: 19px; font-weight: 800; color: var(--rdr-navy); margin: 3px 0 3px; letter-spacing: -0.01em; line-height: 1.25; word-break: keep-all; }
-#rdr-app .rdr-tile-sub { font-size: 12.5px; font-weight: 600; color: var(--rdr-ink-2); line-height: 1.4; word-break: keep-all; }
-#rdr-app .rdr-tile.rdr-t-good { border-color: #b7e2c9; background: #f4fbf7; }
-#rdr-app .rdr-tile.rdr-t-good .rdr-tile-sub { color: var(--rdr-good); }
-#rdr-app .rdr-tile.rdr-t-warn { border-color: #f0cf97; background: #fffaf1; }
-#rdr-app .rdr-tile.rdr-t-warn .rdr-tile-sub { color: var(--rdr-warn); }
-#rdr-app .rdr-tile.rdr-t-bad { border-color: #f0b8b4; background: #fff6f5; }
-#rdr-app .rdr-tile.rdr-t-bad .rdr-tile-sub { color: var(--rdr-bad); }
-#rdr-app .rdr-tile.rdr-t-none .rdr-tile-sub { color: var(--rdr-ink-3); }
-
-/* Issues */
-#rdr-app .rdr-issues { list-style: none; margin: 0; padding: 0; }
-#rdr-app .rdr-issue { display: flex; gap: 9px; align-items: flex-start; padding: 9px 0; border-top: 1px solid var(--rdr-line-soft); font-size: 13.5px; line-height: 1.5; color: var(--rdr-ink-2); }
-#rdr-app .rdr-issue:first-child { border-top: 0; }
-#rdr-app .rdr-ico { flex: none; width: 20px; height: 20px; border-radius: 50%; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; margin-top: 1px; line-height: 1; }
-#rdr-app .rdr-issue-good .rdr-ico { background: var(--rdr-good-bg); color: var(--rdr-good); }
-#rdr-app .rdr-issue-warn .rdr-ico { background: var(--rdr-warn-bg); color: var(--rdr-warn); }
-#rdr-app .rdr-issue-bad .rdr-ico { background: var(--rdr-bad-bg); color: var(--rdr-bad); }
-#rdr-app .rdr-issue-info .rdr-ico { background: var(--rdr-info-bg); color: var(--rdr-info); }
-
-/* Calculator */
-#rdr-app .rdr-grid2 { display: grid; grid-template-columns: 1fr; gap: 0 14px; }
-#rdr-app .rdr-net { border: 1.5px solid var(--rdr-line); border-radius: 14px; background: #fbfcfe; padding: 2px 14px 0; margin-top: 4px; overflow: hidden; }
-#rdr-app .rdr-net-row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--rdr-line-soft); font-size: 14px; color: var(--rdr-ink-2); }
-#rdr-app .rdr-net-row span:last-child { font-weight: 700; color: var(--rdr-ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
-#rdr-app .rdr-net-row.rdr-sub-row { font-size: 13px; padding: 7px 0 7px 10px; color: var(--rdr-ink-3); }
-#rdr-app .rdr-net-row.rdr-sub-row span:last-child { font-weight: 600; color: var(--rdr-ink-2); }
-#rdr-app .rdr-net-total { margin: 2px -14px 0; padding: 13px 14px; background: var(--rdr-navy); color: #ffffff; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-#rdr-app .rdr-net-total-label { font-size: 14px; font-weight: 700; color: #d5e0f5; }
-#rdr-app .rdr-net-total-value { font-size: 21px; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap; font-variant-numeric: tabular-nums; }
-#rdr-app .rdr-net-total.rdr-net-zero { background: #33476a; }
-#rdr-app .rdr-net-note { margin: 10px 0 0; font-size: 13px; line-height: 1.55; color: var(--rdr-ink-2); }
-#rdr-app .rdr-net-note.rdr-note-warn { color: var(--rdr-warn); font-weight: 700; }
-#rdr-app .rdr-net-note.rdr-note-bad { color: var(--rdr-bad); font-weight: 700; }
-#rdr-app .rdr-net-note.rdr-note-good { color: var(--rdr-good); font-weight: 700; }
-
-/* Checklist */
-#rdr-app .rdr-pathnote { font-size: 13px; line-height: 1.5; padding: 10px 12px; border-radius: 10px; background: #eef4ff; color: #1c3d7a; border: 1px solid #cfdefb; margin-bottom: 12px; font-weight: 600; }
-#rdr-app .rdr-progress-wrap { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
-#rdr-app .rdr-progress-bar { flex: 1; height: 8px; background: #e6ecf5; border-radius: 99px; overflow: hidden; }
-#rdr-app .rdr-progress-fill { display: block; height: 100%; width: 0%; background: linear-gradient(90deg, #2563eb, #0f6e44); border-radius: 99px; transition: width .2s; }
-#rdr-app .rdr-progress-text { font-size: 12.5px; font-weight: 700; color: var(--rdr-ink-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
-#rdr-app .rdr-checklist { list-style: none; margin: 0 0 6px; padding: 0; }
+/* ---------- Checklist & progress ---------- */
+#rdr-app .rdr-checklist { list-style: none; margin: 0; padding: 0; }
 #rdr-app .rdr-checklist li { margin: 0; }
-#rdr-app .rdr-item { min-height: 52px; padding: 11px 12px; margin-bottom: 8px; }
-#rdr-app .rdr-item.rdr-group-req { border-left: 4px solid #d98a00; }
-#rdr-app .rdr-item.rdr-group-warn { border-color: #f0b8b4; background: #fffaf9; }
+#rdr-app .rdr-item { margin-bottom: 8px; }
+#rdr-app .rdr-progress-wrap { display: flex; align-items: center; gap: 12px; margin: 0 0 14px; }
+#rdr-app .rdr-progress-bar { flex: 1 1 auto; height: 8px; background: var(--rdr-fill); overflow: hidden; border-radius: 2px; }
+#rdr-app .rdr-progress-fill { display: block; height: 100%; width: 0%; background: var(--rdr-accent); transition: width .22s ease; }
+#rdr-app .rdr-progress-text { flex: none; font-size: 12px; font-weight: 600; color: var(--rdr-ink3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+#rdr-app .rdr-pathnote { margin: 0 0 14px; padding: 10px 12px; border-left: 2px solid var(--rdr-accent-line); background: var(--rdr-accent-soft); font-size: 12.5px; font-weight: 500; color: var(--rdr-ink2); line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
 
-/* Counsel textarea */
-#rdr-app .rdr-counsel { display: block; width: 100%; min-height: 340px; padding: 12px 13px; border: 1.5px solid var(--rdr-line); border-radius: 12px; font-family: inherit; font-size: 13.5px; line-height: 1.65; color: var(--rdr-ink); background: #fbfcfe; resize: vertical; white-space: pre-wrap; }
-#rdr-app .rdr-counsel:focus { outline: none; border-color: var(--rdr-primary); box-shadow: 0 0 0 3px rgba(29, 78, 216, .15); }
+/* ---------- Verdict ---------- */
+#rdr-app .rdr-verdict { padding: 15px 16px 14px; border: 1px solid var(--rdr-line2); border-left-width: 3px; border-radius: 6px; background: #FAFAFA; }
+#rdr-app .rdr-verdict-label { display: flex; align-items: flex-start; gap: 9px; font-size: 16.5px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.4; color: var(--rdr-ink); word-break: keep-all; overflow-wrap: anywhere; }
+#rdr-app .rdr-vdot { flex: none; width: 8px; height: 8px; margin-top: 8px; border-radius: 50%; background: currentColor; opacity: .85; }
+#rdr-app .rdr-verdict-detail { margin: 6px 0 0; font-size: 13px; line-height: 1.6; color: var(--rdr-ink2); word-break: keep-all; overflow-wrap: anywhere; }
 
-/* Buttons & toast */
-#rdr-app .rdr-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
-#rdr-app .rdr-btn { min-height: 50px; padding: 12px 18px; border-radius: 12px; font-size: 15px; font-weight: 700; cursor: pointer; border: 1.5px solid transparent; flex: 1 1 auto; text-align: center; line-height: 1.3; }
-#rdr-app .rdr-btn-primary { background: var(--rdr-primary); color: #ffffff; box-shadow: 0 2px 6px rgba(29, 78, 216, .25); }
-#rdr-app .rdr-btn-primary:active { background: var(--rdr-primary-deep); }
-#rdr-app .rdr-btn-ghost { background: #ffffff; color: var(--rdr-ink-2); border-color: var(--rdr-line); flex: 0 1 auto; }
-#rdr-app .rdr-btn:focus-visible { outline: 3px solid rgba(29, 78, 216, .4); outline-offset: 2px; }
-#rdr-app .rdr-toast { margin: 10px 0 0; font-size: 13px; font-weight: 700; color: var(--rdr-good); min-height: 1.4em; }
-#rdr-app .rdr-toast.rdr-toast-bad { color: var(--rdr-bad); }
+/* ---------- Tiles ---------- */
+#rdr-app .rdr-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 12px; border: 1px solid var(--rdr-line); border-radius: 6px; overflow: hidden; background: #FFFFFF; }
+#rdr-app .rdr-tile { min-width: 0; padding: 11px 12px 12px; border-top: 1px solid var(--rdr-line); }
+#rdr-app .rdr-tile:nth-child(-n+2) { border-top: 0; }
+#rdr-app .rdr-tile:nth-child(2n) { border-left: 1px solid var(--rdr-line); }
+#rdr-app .rdr-tile:last-child:nth-child(odd) { grid-column: 1 / -1; border-left: 0; }
+#rdr-app .rdr-tile-label { font-size: 11.5px; font-weight: 600; color: var(--rdr-ink3); line-height: 1.35; overflow-wrap: anywhere; }
+#rdr-app .rdr-tile-main { margin-top: 3px; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; color: var(--rdr-ink); font-variant-numeric: tabular-nums; line-height: 1.25; overflow-wrap: anywhere; }
+#rdr-app .rdr-tile-sub { margin-top: 3px; font-size: 11.5px; color: var(--rdr-ink3); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+#rdr-app .rdr-t-good .rdr-tile-main { color: var(--rdr-accent); }
+#rdr-app .rdr-t-warn .rdr-tile-main, #rdr-app .rdr-t-bad .rdr-tile-main { color: var(--rdr-red); }
+#rdr-app .rdr-t-none .rdr-tile-main { color: var(--rdr-ink3); }
 
-/* Disclaimer */
-#rdr-app .rdr-disclaimer { background: #ffffff; border: 1px dashed #b3c1d6; border-radius: 16px; padding: 16px 15px; margin-bottom: 4px; }
-#rdr-app .rdr-disclaimer h2 { display: block; font-size: 15px; font-weight: 800; margin: 0 0 8px; color: var(--rdr-navy); }
-#rdr-app .rdr-disclaimer ul { list-style: disc; margin: 0 0 10px; padding-left: 18px; font-size: 12.5px; line-height: 1.65; color: var(--rdr-ink-2); }
-#rdr-app .rdr-disclaimer li { margin-bottom: 4px; }
-#rdr-app .rdr-src { list-style: disc; margin: 0 0 10px; padding-left: 18px; font-size: 12.5px; line-height: 1.65; color: var(--rdr-ink-2); }
-#rdr-app .rdr-src a { color: var(--rdr-primary); text-decoration: underline; overflow-wrap: anywhere; word-break: break-all; }
-#rdr-app .rdr-meta { font-size: 11.5px; color: var(--rdr-ink-3); line-height: 1.55; }
+/* ---------- Issues ---------- */
+#rdr-app .rdr-issues { list-style: none; margin: 12px 0 0; padding: 0; }
+#rdr-app .rdr-issue { position: relative; padding: 9px 0 9px 14px; border-top: 1px solid var(--rdr-line); font-size: 12.5px; line-height: 1.6; color: var(--rdr-ink2); word-break: keep-all; overflow-wrap: anywhere; }
+#rdr-app .rdr-issue:first-child { border-top: 0; }
+#rdr-app .rdr-issue::before { content: ""; position: absolute; left: 0; top: 15px; width: 6px; height: 6px; border-radius: 50%; background: var(--rdr-ink3); }
+#rdr-app .rdr-issue-good::before { background: var(--rdr-accent); }
+#rdr-app .rdr-issue-warn::before, #rdr-app .rdr-issue-bad::before { background: var(--rdr-red); }
+#rdr-app .rdr-issue-info::before { background: var(--rdr-ink3); }
+#rdr-app .rdr-issue b { color: var(--rdr-ink); font-weight: 700; }
+#rdr-app .rdr-ico { display: none; }
 
-@media (min-width: 560px) {
-  #rdr-app { padding: 18px; }
-  #rdr-app .rdr-grid2 { grid-template-columns: 1fr 1fr; }
-  #rdr-app .rdr-hero { padding: 26px 24px 22px; }
-  #rdr-app .rdr-hero h1 { font-size: 27px; }
-  #rdr-app .rdr-card { padding: 22px 20px; }
+/* ---------- Statement (정산 명세서) ---------- */
+#rdr-app .rdr-net { background: var(--rdr-paper); border: 1px solid var(--rdr-line2); border-top: 3px solid var(--rdr-accent); border-radius: 8px; overflow: hidden; }
+#rdr-app .rdr-net-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 11px 18px; border-bottom: 1px solid var(--rdr-line); font-size: 13.5px; color: var(--rdr-ink2); line-height: 1.45; }
+#rdr-app .rdr-net-row > span:first-child { min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
+#rdr-app .rdr-net-row > span:last-child { flex: none; text-align: right; font-weight: 600; color: var(--rdr-ink); font-variant-numeric: tabular-nums; }
+#rdr-app .rdr-net-row:has(+ .rdr-net-total) { border-bottom: 0; }
+#rdr-app .rdr-sub-row > span:first-child { padding-left: 10px; color: var(--rdr-ink3); }
+#rdr-app .rdr-sub-row > span:last-child { font-weight: 500; color: var(--rdr-ink2); }
+#rdr-app .rdr-net-total { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 15px 18px 14px; border-top: 1px solid var(--rdr-ink); background: #FAFAFA; }
+#rdr-app .rdr-net-total-label { min-width: 0; font-size: 14px; font-weight: 700; color: var(--rdr-ink); }
+#rdr-app .rdr-net-total-value { flex: none; font-size: 29px; font-weight: 800; letter-spacing: -0.025em; color: var(--rdr-accent); font-variant-numeric: tabular-nums; white-space: nowrap; line-height: 1.15; }
+#rdr-app .rdr-net-zero .rdr-net-total-value { color: var(--rdr-ink3); }
+#rdr-app .rdr-net-neg .rdr-net-total-value { color: var(--rdr-red); }
+#rdr-app .rdr-net-note { margin: 10px 0 0; font-size: 12.5px; color: var(--rdr-ink2); line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
+#rdr-app .rdr-net-note.rdr-note-good { color: var(--rdr-accent-deep); }
+#rdr-app .rdr-net-note.rdr-note-warn { color: var(--rdr-red); }
+#rdr-app .rdr-net-note.rdr-note-bad { color: var(--rdr-red); font-weight: 600; }
+
+/* ---------- Buttons, toast, letters ---------- */
+#rdr-app .rdr-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; }
+#rdr-app .rdr-btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 48px; padding: 0 20px; border: 1px solid var(--rdr-accent); border-radius: 6px; background: var(--rdr-accent); color: #FFFFFF; font-size: 14px; font-weight: 700; line-height: 1.3; text-decoration: none; cursor: pointer; transition: background .12s, border-color .12s; }
+#rdr-app .rdr-btn:hover { background: var(--rdr-accent-deep); border-color: var(--rdr-accent-deep); }
+#rdr-app .rdr-btn:active { background: #093A30; }
+#rdr-app .rdr-btn:focus-visible { outline: 2px solid var(--rdr-accent); outline-offset: 3px; }
+#rdr-app .rdr-btn:disabled { background: var(--rdr-line); border-color: var(--rdr-line); color: var(--rdr-ink3); cursor: default; }
+#rdr-app .rdr-btn-ghost { background: #FFFFFF; color: var(--rdr-ink2); border-color: var(--rdr-line2); }
+#rdr-app .rdr-btn-ghost:hover { background: var(--rdr-fill); border-color: #9CA3AF; color: var(--rdr-ink); }
+#rdr-app .rdr-toast { margin: 10px 0 0; min-height: 1.4em; font-size: 12.5px; font-weight: 700; color: var(--rdr-accent); line-height: 1.45; }
+#rdr-app .rdr-toast.rdr-toast-bad { color: var(--rdr-red); }
+#rdr-app .rdr-counsel, #rdr-app .rdr-letter { display: block; width: 100%; min-height: 360px; margin-top: 4px; padding: 16px; border: 1px solid var(--rdr-line2); border-radius: 6px; background: #FFFFFF; font-family: inherit; font-size: 13.5px; line-height: 1.7; color: var(--rdr-ink); resize: vertical; white-space: pre-wrap; word-break: keep-all; overflow-wrap: anywhere; }
+#rdr-app .rdr-counsel:focus, #rdr-app .rdr-letter:focus { outline: none; border-color: var(--rdr-accent); box-shadow: 0 0 0 3px rgba(15, 92, 77, .18); }
+
+/* ---------- Footer / disclaimer ---------- */
+#rdr-app .rdr-disclaimer { margin-top: 36px; padding: 22px 0 0; border: 0; border-top: 1px solid var(--rdr-line2); border-radius: 0; background: none; }
+#rdr-app .rdr-disclaimer h2 { margin: 0 0 8px; font-size: 13px; font-weight: 800; letter-spacing: -0.005em; color: var(--rdr-ink); }
+#rdr-app .rdr-disclaimer ul { list-style: none; margin: 0 0 16px; padding: 0; }
+#rdr-app .rdr-disclaimer li { position: relative; padding: 7px 0 7px 14px; border-top: 1px solid var(--rdr-line); font-size: 12.5px; color: var(--rdr-ink2); line-height: 1.65; word-break: keep-all; overflow-wrap: anywhere; }
+#rdr-app .rdr-disclaimer li:first-child { border-top: 0; }
+#rdr-app .rdr-disclaimer li::before { content: ""; position: absolute; left: 0; top: 15px; width: 4px; height: 4px; background: var(--rdr-ink3); }
+#rdr-app .rdr-disclaimer li strong { color: var(--rdr-ink); font-weight: 700; }
+#rdr-app .rdr-src { list-style: none; margin: 0 0 14px; padding: 0; }
+#rdr-app .rdr-src li { padding: 7px 0; border-top: 1px solid var(--rdr-line); font-size: 12.5px; color: var(--rdr-ink2); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+#rdr-app .rdr-src li:first-child { border-top: 0; }
+#rdr-app .rdr-src a { color: var(--rdr-accent-deep); text-decoration: underline; text-underline-offset: 2px; word-break: break-all; }
+#rdr-app .rdr-meta { margin-top: 14px; font-size: 11.5px; color: var(--rdr-ink3); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+
+/* ---------- Mobile live summary bar ---------- */
+#rdr-app .rdr-mbar { display: none; }
+#rdr-app .rdr-verdict, #rdr-app .rdr-net { scroll-margin-top: 20px; }
+@media (max-width: 959px) {
+  #rdr-app { padding-bottom: 92px; }
+  #rdr-app .rdr-mbar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; background: #FFFFFF; border-top: 1px solid var(--rdr-line2); }
+  #rdr-app .rdr-mbar-info { flex: 1 1 auto; min-width: 0; }
+  #rdr-app .rdr-mbar-label { display: block; font-size: 11px; font-weight: 700; letter-spacing: .06em; color: var(--rdr-ink3); line-height: 1.3; }
+  #rdr-app .rdr-mbar-value { display: block; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: var(--rdr-accent); font-variant-numeric: tabular-nums; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #rdr-app .rdr-mbar-value.rdr-mbar-zero { color: var(--rdr-ink3); }
+  #rdr-app .rdr-mbar-value.rdr-mbar-text { font-size: 15px; letter-spacing: -0.01em; color: var(--rdr-ink); }
+  #rdr-app .rdr-mbar-btn { flex: none; min-height: 44px; padding: 0 15px; border: 1px solid var(--rdr-accent); border-radius: 6px; background: var(--rdr-accent); color: #FFFFFF; font-family: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; }
+  #rdr-app .rdr-mbar-btn:active { background: var(--rdr-accent-deep); }
+  #rdr-app .rdr-mbar-btn:focus-visible { outline: 2px solid var(--rdr-accent); outline-offset: 2px; }
 }
-@media (min-width: 700px) {
-  #rdr-app .rdr-tiles { grid-template-columns: repeat(3, 1fr); }
+@media (min-width: 760px) {
+  #rdr-app .rdr-checklist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; align-items: stretch; }
+  #rdr-app .rdr-checklist li { display: flex; }
+  #rdr-app .rdr-checklist .rdr-item { flex: 1; margin-bottom: 0; }
 }
+@media (max-width: 480px) {
+  #rdr-app { --rdr-pad: 14px; padding-bottom: 92px; }
+  #rdr-app .rdr-hero { padding: 28px 0 20px; }
+  #rdr-app .rdr-hero h1 { font-size: 27px; letter-spacing: -0.03em; }
+  #rdr-app .rdr-lead { font-size: 14.5px; }
+  #rdr-app .rdr-card > h2, #rdr-app .rdr-post > h2 { font-size: 15px; }
+  #rdr-app .rdr-net-total-value { font-size: 25px; }
+  #rdr-app .rdr-tile-main { font-size: 16px; }
+  #rdr-app .rdr-net-row { padding: 10px 14px; }
+  #rdr-app .rdr-net-total { padding: 13px 14px 12px; }
+  #rdr-app .rdr-counsel, #rdr-app .rdr-letter { min-height: 420px; padding: 13px; font-size: 13px; }
+  #rdr-app .rdr-actions .rdr-btn { flex: 1 1 100%; }
+}
+@media (max-width: 360px) {
+  #rdr-app .rdr-hero h1 { font-size: 24px; }
+  #rdr-app .rdr-net-total-value { font-size: 23px; }
+  #rdr-app .rdr-tile { padding: 10px 9px 11px; }
+  #rdr-app .rdr-tile-main { font-size: 15px; }
+  #rdr-app .rdr-check, #rdr-app .rdr-radio { gap: 9px; padding: 11px 10px; }
+  #rdr-app .rdr-check-text, #rdr-app .rdr-radio-text { font-size: 13.5px; }
+  #rdr-app .rdr-net-row { padding: 10px 12px; font-size: 13px; }
+  #rdr-app .rdr-net-total { padding: 12px 12px 11px; }
+}
+@media (min-width: 960px) {
+  #rdr-app { --rdr-pad: 28px; }
+  #rdr-app .rdr-hero { padding: 52px 0 30px; }
+  #rdr-app .rdr-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 44px; align-items: start; }
+  #rdr-app .rdr-aside { position: sticky; top: 24px; }
+}
+@media (min-width: 1100px) {
+  #rdr-app .rdr-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 470px); }
+}
+#rdr-app .rdr-verdict-eligible { background: var(--rdr-accent-soft); border-color: var(--rdr-accent-line); border-left-color: var(--rdr-accent); }
+#rdr-app .rdr-verdict-eligible .rdr-verdict-label { color: var(--rdr-accent-deep); }
+#rdr-app .rdr-verdict-eligible-pre { background: var(--rdr-accent-soft); border-color: var(--rdr-accent-line); border-left-color: var(--rdr-accent); }
+#rdr-app .rdr-verdict-eligible-pre .rdr-verdict-label { color: var(--rdr-accent-deep); }
+#rdr-app .rdr-verdict-exempt { background: var(--rdr-accent-soft); border-color: var(--rdr-accent-line); border-left-color: var(--rdr-accent); }
+#rdr-app .rdr-verdict-exempt .rdr-verdict-label { color: var(--rdr-accent-deep); }
+#rdr-app .rdr-verdict-exception { background: var(--rdr-red-soft); border-color: var(--rdr-red-line); border-left-color: var(--rdr-red); }
+#rdr-app .rdr-verdict-exception .rdr-verdict-label { color: #8F1D14; }
+#rdr-app .rdr-verdict-general { background: #FAFAFA; border-color: var(--rdr-line2); border-left-color: var(--rdr-line2); }
+#rdr-app .rdr-verdict-general .rdr-verdict-label { color: var(--rdr-ink); }
+#rdr-app .rdr-verdict-need-input { background: #FAFAFA; border-color: var(--rdr-line2); border-left-color: var(--rdr-line2); }
+#rdr-app .rdr-verdict-need-input .rdr-verdict-label { color: var(--rdr-ink); }
 </style>
 
 <div id="rdr-app" class="rdr-app">
 
-  <header class="rdr-hero">
+<header class="rdr-hero">
     <div class="rdr-badges">
       <span class="rdr-badge">무료 도구</span>
       <span class="rdr-badge">서버 전송 없음</span>
@@ -208,343 +286,363 @@ body.rdr-standalone { margin: 0; padding: 12px 0; background: #e8edf5; }
     <div class="rdr-todaybar">근거: 소비자분쟁해결기준 개정(공정위 2026-12-28 발표 · 2026-12-31 시행 · 고시 제2026-25호, 장기 물품대여서비스업) · 기준일 <span id="rdr-today">오늘</span> · 참고용</div>
   </header>
 
-  <!-- ===== 1. 부품 단종 선택권 판별 ===== -->
-  <section class="rdr-card" aria-labelledby="rdr-h-case">
-    <h2 id="rdr-h-case"><span class="rdr-step">1</span>부품 단종 선택권 해당 여부 판별</h2>
-    <p class="rdr-desc">2026년 12월 31일부터 장기 물품대여서비스업(가전 구독·렌탈) 기준은 계약기간 이내에 부품 단종으로 서비스 제공 또는 소유권 이전이 불가능해지면 소비자가 <strong>계속 이용</strong>과 <strong>계약 해지</strong> 중 고를 수 있게 했습니다. 아래 세 요건을 모두 충족해야 이 기준을 검토할 수 있습니다.</p>
+  <div class="rdr-layout">
+    <div class="rdr-col-main">
 
-    <div class="rdr-field">
-      <label for="rdr-notice-date">부품 단종 통보일(알게 된 날) <span class="rdr-opt">선택</span></label>
-      <input type="date" id="rdr-notice-date" class="rdr-input" autocomplete="off">
-      <p class="rdr-help">사업자가 “부품이 단종돼 수리·교환이 불가능하다”고 알린 날입니다. 문자·앱 알림·통화 일시를 기준으로 적으세요.</p>
-    </div>
+      <!-- ===== 1. 부품 단종 선택권 판별 ===== -->
+      <section class="rdr-card" aria-labelledby="rdr-h-case">
+        <h2 id="rdr-h-case"><span class="rdr-step">01</span>부품 단종 선택권 해당 여부 판별</h2>
+        <p class="rdr-desc">2026년 12월 31일부터 장기 물품대여서비스업(가전 구독·렌탈) 기준은 계약기간 이내에 부품 단종으로 서비스 제공 또는 소유권 이전이 불가능해지면 소비자가 <strong>계속 이용</strong>과 <strong>계약 해지</strong> 중 고를 수 있게 했습니다. 아래 세 요건을 모두 충족해야 이 기준을 검토할 수 있습니다.</p>
 
-    <fieldset class="rdr-fieldset">
-      <legend>부품 단종 선택권 요건 — 모두 해당해야 합니다</legend>
-
-      <label class="rdr-check">
-        <input type="checkbox" id="rdr-req-inTerm">
-        <span class="rdr-checkbox-ui"></span>
-        <span class="rdr-check-text"><b>계약기간 이내</b> — 계약기간이 남아 있는 상태에서 부품 단종을 통보받았다
-          <small>기준 문구는 “계약기간 이내에 부품 단종으로 서비스 제공이 불가능한 경우”입니다. 약정 기간이 끝났거나 소유권 이전이 이미 완료된 뒤라면 적용되지 않습니다</small>
-        </span>
-      </label>
-
-      <label class="rdr-check">
-        <input type="checkbox" id="rdr-req-fault">
-        <span class="rdr-checkbox-ui"></span>
-        <span class="rdr-check-text"><b>사업자 귀책</b> — 성능유지·하자보수·관리 의무 위반 등 사업자 책임에 따른 부품 단종이다
-          <small>적절한 성능유지의무, 물품의 하자보수 또는 관리의무를 불이행·해태한 경우, 품질의 현저한 악화, 그 밖에 계약에서 정한 사업자의 의무를 위반한 경우가 사업자 귀책사유입니다</small>
-        </span>
-      </label>
-
-      <label class="rdr-check">
-        <input type="checkbox" id="rdr-req-impossible">
-        <span class="rdr-checkbox-ui"></span>
-        <span class="rdr-check-text"><b>서비스 제공·소유권 이전 불가</b> — 부품 단종으로 수리가 안 되거나 소유권 이전이 불가능하다
-          <small>“부품 단종으로 수리 불가” 통보, 대체 부품·동일 제품 없음, 소유권 이전 예정 제품의 공급 불가 등을 확인하세요</small>
-        </span>
-      </label>
-    </fieldset>
-
-    <fieldset class="rdr-fieldset">
-      <legend>아래 사유에 해당하나요? (해당하면 선택권 기준 밖일 수 있습니다)</legend>
-
-      <label class="rdr-check">
-        <input type="checkbox" id="rdr-exc-afterEnd">
-        <span class="rdr-checkbox-ui"></span>
-        <span class="rdr-check-text"><b>계약 만료·소유권 이전 완료 후 통보</b>
-          <small>부품 단종 통보가 계약기간 만료 또는 소유권 이전 완료 뒤였다</small>
-        </span>
-      </label>
-
-      <label class="rdr-check">
-        <input type="checkbox" id="rdr-exc-notFault">
-        <span class="rdr-checkbox-ui"></span>
-        <span class="rdr-check-text"><b>사업자 귀책이 아닌 사유</b>
-          <small>소비자 과실, 천재지변 등 사업자 책임이 아닌 사유로 부품이 단종됐다고 확인됐다</small>
-        </span>
-      </label>
-    </fieldset>
-
-    <fieldset class="rdr-fieldset">
-      <legend>함께 확인할 위약금 면제·감면 사유 (기존 장기 물품대여서비스업 기준)</legend>
-
-      <label class="rdr-check">
-        <input type="checkbox" id="rdr-exempt-moveUnserviceable">
-        <span class="rdr-checkbox-ui"></span>
-        <span class="rdr-check-text"><b>정기관리 불가·기능 상실 우려 지역으로 이사</b> — 위약금 없이 해지
-          <small>정기관리가 안 되는 지역이나 제품 본래의 기능 상실이 우려되는 지역으로 이사하는 경우</small>
-        </span>
-      </label>
-
-      <label class="rdr-check">
-        <input type="checkbox" id="rdr-exempt-moveOverseas">
-        <span class="rdr-checkbox-ui"></span>
-        <span class="rdr-check-text"><b>해외 이주</b> — 관련 자료 제출 시 위약금 50% 감면
-        </span>
-      </label>
-
-      <label class="rdr-check">
-        <input type="checkbox" id="rdr-exempt-repairDelay">
-        <span class="rdr-checkbox-ui"></span>
-        <span class="rdr-check-text"><b>회사 점검·수리 지연</b> — 지연 기간 요금 감액, 2회째부터 위약금 없이 해지
-          <small>사업자의 점검·수리(A/S)가 지연된 경우. 고객의 고의·중과실로 지연된 경우는 제외</small>
-        </span>
-      </label>
-
-      <label class="rdr-check">
-        <input type="checkbox" id="rdr-exempt-waterIssue">
-        <span class="rdr-checkbox-ui"></span>
-        <span class="rdr-check-text"><b>정수기 이물질 혼입·수질 이상</b> — 제품 교환 또는 위약금 없이 해지
-          <small>필터 하자면 필터를 교체하고, 같은 하자가 재발(2회부터)하면 교환 또는 해지</small>
-        </span>
-      </label>
-
-      <label class="rdr-check">
-        <input type="checkbox" id="rdr-exempt-falseAd">
-        <span class="rdr-checkbox-ui"></span>
-        <span class="rdr-check-text"><b>허위·과장 권유</b> — 계약 해제
-        </span>
-      </label>
-
-      <label class="rdr-check">
-        <input type="checkbox" id="rdr-exempt-simpleChange">
-        <span class="rdr-checkbox-ui"></span>
-        <span class="rdr-check-text"><b>단순 변심 중도 해지</b> — 위약금 발생(참고)
-          <small>의무사용기간 1년 초과면 잔여월 임대료의 10%, 1년 이하면 잔여월 임대료의 30%와 임대차기간 임대료 총합의 10% 중 적은 금액 등. 부품 단종 기준과는 별개입니다</small>
-        </span>
-      </label>
-    </fieldset>
-  </section>
-
-  <!-- ===== 2. 판별 결과 ===== -->
-  <section class="rdr-card" aria-labelledby="rdr-h-judge">
-    <h2 id="rdr-h-judge"><span class="rdr-step">2</span>부품 단종 선택권 판별 결과</h2>
-
-    <div id="rdr-verdict" class="rdr-verdict rdr-verdict-need-input" role="status" aria-live="polite">
-      <div class="rdr-verdict-label"><span class="rdr-vdot"></span><span id="rdr-verdict-label">요건을 체크하면 판정이 표시됩니다</span></div>
-      <p class="rdr-verdict-detail" id="rdr-verdict-detail">3가지 요건과 해당 사유를 체크하면 부품 단종 선택권 적용 가능성을 판단합니다.</p>
-    </div>
-
-    <div class="rdr-tiles">
-      <div class="rdr-tile rdr-t-none" id="rdr-tile-req">
-        <div class="rdr-tile-label">요건 충족</div>
-        <div class="rdr-tile-main" id="rdr-tile-req-main">0 / 3</div>
-        <div class="rdr-tile-sub" id="rdr-tile-req-sub">미확인 3개</div>
-      </div>
-      <div class="rdr-tile rdr-t-none" id="rdr-tile-exc">
-        <div class="rdr-tile-label">제외 사유</div>
-        <div class="rdr-tile-main" id="rdr-tile-exc-main">해당 없음</div>
-        <div class="rdr-tile-sub" id="rdr-tile-exc-sub">제외 사유 2가지</div>
-      </div>
-      <div class="rdr-tile rdr-t-none" id="rdr-tile-notice">
-        <div class="rdr-tile-label">단종 통보일 · 시행일</div>
-        <div class="rdr-tile-main" id="rdr-tile-notice-main">미입력</div>
-        <div class="rdr-tile-sub" id="rdr-tile-notice-sub">개정 기준 시행일 2026-12-31</div>
-      </div>
-    </div>
-
-    <ul class="rdr-issues" id="rdr-issues"></ul>
-  </section>
-
-  <!-- ===== 3. 품목·계약 정보 ===== -->
-  <section class="rdr-card" aria-labelledby="rdr-h-contract">
-    <h2 id="rdr-h-contract"><span class="rdr-step">3</span>품목·계약 정보 입력</h2>
-    <p class="rdr-desc">계약서에 적힌 값 그대로 넣으세요. 계산은 모두 월 단위이며, 소유권 이전 조건이 있는 계약만 감가상각 환급금이 추가됩니다.</p>
-
-    <div class="rdr-field">
-      <label for="rdr-preset">품목 프리셋 (내용연수 자동 입력)</label>
-      <select id="rdr-preset" class="rdr-input">
-        <option value="">선택 안 함 (내용연수 직접 입력)</option>
-        <option value="massage">안마의자 — 72개월 (별표Ⅲ 6년)</option>
-        <option value="bidet">비데 — 72개월 (별표Ⅲ 6년)</option>
-        <option value="purifier">정수기 — 84개월 (별표Ⅲ 7년)</option>
-        <option value="custom">직접 입력</option>
-      </select>
-      <p class="rdr-help" id="rdr-preset-help">별표Ⅳ 내용연수는 사업자가 품질보증서에 표시한 부품보유기간입니다. 그 기간이 별표Ⅲ 부품보유기간보다 짧거나 없으면 별표Ⅲ 기간(안마의자·비데 6년, 정수기 7년)을 적용합니다. 품질보증서 기간이 더 길면 직접 입력하세요.</p>
-    </div>
-
-    <div class="rdr-grid2">
-      <div class="rdr-field">
-        <label for="rdr-contract-months">계약기간 (개월) <span class="rdr-req">필수</span></label>
-        <div class="rdr-input-wrap">
-          <input type="text" id="rdr-contract-months" class="rdr-input rdr-has-unit rdr-int" data-int="contractMonths" inputmode="numeric" autocomplete="off" placeholder="예: 60">
-          <span class="rdr-unit">개월</span>
+        <div class="rdr-field">
+          <label for="rdr-notice-date">부품 단종 통보일(알게 된 날) <span class="rdr-opt">선택</span></label>
+          <input type="date" id="rdr-notice-date" class="rdr-input" autocomplete="off">
+          <p class="rdr-help">사업자가 “부품이 단종돼 수리·교환이 불가능하다”고 알린 날입니다. 문자·앱 알림·통화 일시를 기준으로 적으세요.</p>
         </div>
-      </div>
-      <div class="rdr-field">
-        <label for="rdr-used-months">사용한 기간 (개월) <span class="rdr-req">필수</span></label>
-        <div class="rdr-input-wrap">
-          <input type="text" id="rdr-used-months" class="rdr-input rdr-has-unit rdr-int" data-int="usedMonths" inputmode="numeric" autocomplete="off" placeholder="예: 36">
-          <span class="rdr-unit">개월</span>
+
+        <fieldset class="rdr-fieldset">
+          <legend>부품 단종 선택권 요건 — 모두 해당해야 합니다</legend>
+
+          <label class="rdr-check">
+            <input type="checkbox" id="rdr-req-inTerm">
+            <span class="rdr-checkbox-ui"></span>
+            <span class="rdr-check-text"><b>계약기간 이내</b> — 계약기간이 남아 있는 상태에서 부품 단종을 통보받았다
+              <small>기준 문구는 “계약기간 이내에 부품 단종으로 서비스 제공이 불가능한 경우”입니다. 약정 기간이 끝났거나 소유권 이전이 이미 완료된 뒤라면 적용되지 않습니다</small>
+            </span>
+          </label>
+
+          <label class="rdr-check">
+            <input type="checkbox" id="rdr-req-fault">
+            <span class="rdr-checkbox-ui"></span>
+            <span class="rdr-check-text"><b>사업자 귀책</b> — 성능유지·하자보수·관리 의무 위반 등 사업자 책임에 따른 부품 단종이다
+              <small>적절한 성능유지의무, 물품의 하자보수 또는 관리의무를 불이행·해태한 경우, 품질의 현저한 악화, 그 밖에 계약에서 정한 사업자의 의무를 위반한 경우가 사업자 귀책사유입니다</small>
+            </span>
+          </label>
+
+          <label class="rdr-check">
+            <input type="checkbox" id="rdr-req-impossible">
+            <span class="rdr-checkbox-ui"></span>
+            <span class="rdr-check-text"><b>서비스 제공·소유권 이전 불가</b> — 부품 단종으로 수리가 안 되거나 소유권 이전이 불가능하다
+              <small>“부품 단종으로 수리 불가” 통보, 대체 부품·동일 제품 없음, 소유권 이전 예정 제품의 공급 불가 등을 확인하세요</small>
+            </span>
+          </label>
+        </fieldset>
+
+        <fieldset class="rdr-fieldset">
+          <legend>아래 사유에 해당하나요? (해당하면 선택권 기준 밖일 수 있습니다)</legend>
+
+          <label class="rdr-check">
+            <input type="checkbox" id="rdr-exc-afterEnd">
+            <span class="rdr-checkbox-ui"></span>
+            <span class="rdr-check-text"><b>계약 만료·소유권 이전 완료 후 통보</b>
+              <small>부품 단종 통보가 계약기간 만료 또는 소유권 이전 완료 뒤였다</small>
+            </span>
+          </label>
+
+          <label class="rdr-check">
+            <input type="checkbox" id="rdr-exc-notFault">
+            <span class="rdr-checkbox-ui"></span>
+            <span class="rdr-check-text"><b>사업자 귀책이 아닌 사유</b>
+              <small>소비자 과실, 천재지변 등 사업자 책임이 아닌 사유로 부품이 단종됐다고 확인됐다</small>
+            </span>
+          </label>
+        </fieldset>
+
+        <fieldset class="rdr-fieldset">
+          <legend>함께 확인할 위약금 면제·감면 사유 (기존 장기 물품대여서비스업 기준)</legend>
+
+          <label class="rdr-check">
+            <input type="checkbox" id="rdr-exempt-moveUnserviceable">
+            <span class="rdr-checkbox-ui"></span>
+            <span class="rdr-check-text"><b>정기관리 불가·기능 상실 우려 지역으로 이사</b> — 위약금 없이 해지
+              <small>정기관리가 안 되는 지역이나 제품 본래의 기능 상실이 우려되는 지역으로 이사하는 경우</small>
+            </span>
+          </label>
+
+          <label class="rdr-check">
+            <input type="checkbox" id="rdr-exempt-moveOverseas">
+            <span class="rdr-checkbox-ui"></span>
+            <span class="rdr-check-text"><b>해외 이주</b> — 관련 자료 제출 시 위약금 50% 감면
+            </span>
+          </label>
+
+          <label class="rdr-check">
+            <input type="checkbox" id="rdr-exempt-repairDelay">
+            <span class="rdr-checkbox-ui"></span>
+            <span class="rdr-check-text"><b>회사 점검·수리 지연</b> — 지연 기간 요금 감액, 2회째부터 위약금 없이 해지
+              <small>사업자의 점검·수리(A/S)가 지연된 경우. 고객의 고의·중과실로 지연된 경우는 제외</small>
+            </span>
+          </label>
+
+          <label class="rdr-check">
+            <input type="checkbox" id="rdr-exempt-waterIssue">
+            <span class="rdr-checkbox-ui"></span>
+            <span class="rdr-check-text"><b>정수기 이물질 혼입·수질 이상</b> — 제품 교환 또는 위약금 없이 해지
+              <small>필터 하자면 필터를 교체하고, 같은 하자가 재발(2회부터)하면 교환 또는 해지</small>
+            </span>
+          </label>
+
+          <label class="rdr-check">
+            <input type="checkbox" id="rdr-exempt-falseAd">
+            <span class="rdr-checkbox-ui"></span>
+            <span class="rdr-check-text"><b>허위·과장 권유</b> — 계약 해제
+            </span>
+          </label>
+
+          <label class="rdr-check">
+            <input type="checkbox" id="rdr-exempt-simpleChange">
+            <span class="rdr-checkbox-ui"></span>
+            <span class="rdr-check-text"><b>단순 변심 중도 해지</b> — 위약금 발생(참고)
+              <small>의무사용기간 1년 초과면 잔여월 임대료의 10%, 1년 이하면 잔여월 임대료의 30%와 임대차기간 임대료 총합의 10% 중 적은 금액 등. 부품 단종 기준과는 별개입니다</small>
+            </span>
+          </label>
+        </fieldset>
+      </section>
+
+      <!-- ===== 3. 품목·계약 정보 ===== -->
+      <section class="rdr-card" aria-labelledby="rdr-h-contract">
+        <h2 id="rdr-h-contract"><span class="rdr-step">02</span>품목·계약 정보 입력</h2>
+        <p class="rdr-desc">계약서에 적힌 값 그대로 넣으세요. 계산은 모두 월 단위이며, 소유권 이전 조건이 있는 계약만 감가상각 환급금이 추가됩니다.</p>
+
+        <div class="rdr-field">
+          <label for="rdr-preset">품목 프리셋 (내용연수 자동 입력)</label>
+          <select id="rdr-preset" class="rdr-input">
+            <option value="">선택 안 함 (내용연수 직접 입력)</option>
+            <option value="massage">안마의자 — 72개월 (별표Ⅲ 6년)</option>
+            <option value="bidet">비데 — 72개월 (별표Ⅲ 6년)</option>
+            <option value="purifier">정수기 — 84개월 (별표Ⅲ 7년)</option>
+            <option value="custom">직접 입력</option>
+          </select>
+          <p class="rdr-help" id="rdr-preset-help">별표Ⅳ 내용연수는 사업자가 품질보증서에 표시한 부품보유기간입니다. 그 기간이 별표Ⅲ 부품보유기간보다 짧거나 없으면 별표Ⅲ 기간(안마의자·비데 6년, 정수기 7년)을 적용합니다. 품질보증서 기간이 더 길면 직접 입력하세요.</p>
         </div>
-      </div>
-      <div class="rdr-field">
-        <label for="rdr-life-months">내용연수 (개월) <span class="rdr-req">필수</span></label>
-        <div class="rdr-input-wrap">
-          <input type="text" id="rdr-life-months" class="rdr-input rdr-has-unit rdr-int" data-int="lifeMonths" inputmode="numeric" autocomplete="off" placeholder="예: 72">
-          <span class="rdr-unit">개월</span>
+
+        <div class="rdr-grid2">
+          <div class="rdr-field">
+            <label for="rdr-contract-months">계약기간 (개월) <span class="rdr-req">필수</span></label>
+            <div class="rdr-input-wrap">
+              <input type="text" id="rdr-contract-months" class="rdr-input rdr-has-unit rdr-int" data-int="contractMonths" inputmode="numeric" autocomplete="off" placeholder="예: 60">
+              <span class="rdr-unit">개월</span>
+            </div>
+          </div>
+          <div class="rdr-field">
+            <label for="rdr-used-months">사용한 기간 (개월) <span class="rdr-req">필수</span></label>
+            <div class="rdr-input-wrap">
+              <input type="text" id="rdr-used-months" class="rdr-input rdr-has-unit rdr-int" data-int="usedMonths" inputmode="numeric" autocomplete="off" placeholder="예: 36">
+              <span class="rdr-unit">개월</span>
+            </div>
+          </div>
+          <div class="rdr-field">
+            <label for="rdr-life-months">내용연수 (개월) <span class="rdr-req">필수</span></label>
+            <div class="rdr-input-wrap">
+              <input type="text" id="rdr-life-months" class="rdr-input rdr-has-unit rdr-int" data-int="lifeMonths" inputmode="numeric" autocomplete="off" placeholder="예: 72">
+              <span class="rdr-unit">개월</span>
+            </div>
+            <p class="rdr-fielderr" id="rdr-err-lifeMonths">내용연수는 1 이상의 정수로 입력하세요.</p>
+          </div>
+          <div class="rdr-field">
+            <label for="rdr-sale-price">소비자판매가 (원) <span class="rdr-opt">소유권 이전 조건 시</span></label>
+            <div class="rdr-input-wrap">
+              <input type="text" id="rdr-sale-price" class="rdr-input rdr-has-unit rdr-amount" data-money="salePrice" inputmode="numeric" autocomplete="off" placeholder="예: 3,600,000">
+              <span class="rdr-unit">원</span>
+            </div>
+            <p class="rdr-help">계약서에 적힌 판매가. 없으면 계약 당시 동일 제품의 일시불 판매가를 적으세요.</p>
+            <p class="rdr-fielderr" id="rdr-err-salePrice">음수 금액은 입력할 수 없습니다. 0 이상의 금액을 입력하세요.</p>
+          </div>
+          <div class="rdr-field">
+            <label for="rdr-registration-fee">등록비 (원) <span class="rdr-opt">선택</span></label>
+            <div class="rdr-input-wrap">
+              <input type="text" id="rdr-registration-fee" class="rdr-input rdr-has-unit rdr-amount" data-money="registrationFee" inputmode="numeric" autocomplete="off" placeholder="예: 200,000">
+              <span class="rdr-unit">원</span>
+            </div>
+            <p class="rdr-help">계약 시 낸 등록비(설치등록비). 해지 때 등록비 상당 손해배상금의 기준이 됩니다.</p>
+            <p class="rdr-fielderr" id="rdr-err-registrationFee">음수 금액은 입력할 수 없습니다. 0 이상의 금액을 입력하세요.</p>
+          </div>
+          <div class="rdr-field">
+            <label for="rdr-monthly-rent">월 임대료 (원) <span class="rdr-opt">선택</span></label>
+            <div class="rdr-input-wrap">
+              <input type="text" id="rdr-monthly-rent" class="rdr-input rdr-has-unit rdr-amount" data-money="monthlyRent" inputmode="numeric" autocomplete="off" placeholder="예: 50,000">
+              <span class="rdr-unit">원</span>
+            </div>
+            <p class="rdr-help">해지월 일할 정산과 장애 기간 사용료 면제 계산에 씁니다.</p>
+            <p class="rdr-fielderr" id="rdr-err-monthlyRent">음수 금액은 입력할 수 없습니다. 0 이상의 금액을 입력하세요.</p>
+          </div>
         </div>
-        <p class="rdr-fielderr" id="rdr-err-lifeMonths">내용연수는 1 이상의 정수로 입력하세요.</p>
-      </div>
-      <div class="rdr-field">
-        <label for="rdr-sale-price">소비자판매가 (원) <span class="rdr-opt">소유권 이전 조건 시</span></label>
-        <div class="rdr-input-wrap">
-          <input type="text" id="rdr-sale-price" class="rdr-input rdr-has-unit rdr-amount" data-money="salePrice" inputmode="numeric" autocomplete="off" placeholder="예: 3,600,000">
-          <span class="rdr-unit">원</span>
+
+        <label class="rdr-check" style="margin-bottom:4px;">
+          <input type="checkbox" id="rdr-own-transfer">
+          <span class="rdr-checkbox-ui"></span>
+          <span class="rdr-check-text"><b>계약기간 종료 시 소유권 이전 조건이 있다</b> — “다 내면 내 것이 되는” 계약
+            <small>있으면 등록비 상당 손해배상금 외에 환급금(소비자판매가 − 감가상각비 − 잔여 계약기간 물품 대금)을 추가로 받습니다</small>
+          </span>
+        </label>
+        <p class="rdr-fielderr" id="rdr-err-usedOver">사용한 기간이 계약기간보다 큽니다. 개월 수를 확인하세요.</p>
+        <p class="rdr-fielderr" id="rdr-err-months">계약기간·사용기간·내용연수는 1 이상의 정수로 입력하세요.</p>
+      </section>
+
+      <!-- ===== 4. 해지월 일할 정산·장애 기간 면제 ===== -->
+      <section class="rdr-card" aria-labelledby="rdr-h-prorate">
+        <h2 id="rdr-h-prorate"><span class="rdr-step">03</span>해지월 일할 정산·장애 기간 면제 계산</h2>
+        <p class="rdr-desc">해지하면 소비자는 <strong>해지한 달의 실제 사용일까지</strong> 비례 정산한 월 임대료를 냅니다. 부품 단종으로 쓰지 못한 <strong>장애 기간</strong>은 사용료가 면제되고 이미 낸 금액은 돌려받습니다.</p>
+
+        <div class="rdr-grid2">
+          <div class="rdr-field">
+            <label for="rdr-term-month">해지 연월 <span class="rdr-opt">선택</span></label>
+            <input type="month" id="rdr-term-month" class="rdr-input" autocomplete="off">
+            <p class="rdr-help">해지한 달의 일수(28~31일)를 자동으로 반영합니다.</p>
+            <p class="rdr-fielderr" id="rdr-err-termMonth">해지 연월을 확인하세요.</p>
+          </div>
+          <div class="rdr-field">
+            <label for="rdr-term-used-days">해지월 실제 사용일수 (일) <span class="rdr-opt">선택</span></label>
+            <div class="rdr-input-wrap">
+              <input type="text" id="rdr-term-used-days" class="rdr-input rdr-has-unit rdr-int rdr-int-2" data-int="terminateMonthUsedDays" inputmode="numeric" autocomplete="off" placeholder="예: 15">
+              <span class="rdr-unit">일</span>
+            </div>
+            <p class="rdr-fielderr" id="rdr-err-termUsedDays">그 달의 일수(1일~말일) 안에서 입력하세요.</p>
+          </div>
+          <div class="rdr-field">
+            <label for="rdr-term-paid">해지월에 이미 낸 월 임대료 (원) <span class="rdr-opt">선택</span></label>
+            <div class="rdr-input-wrap">
+              <input type="text" id="rdr-term-paid" class="rdr-input rdr-has-unit rdr-amount" data-money="terminateMonthPaid" inputmode="numeric" autocomplete="off" placeholder="예: 50,000">
+              <span class="rdr-unit">원</span>
+            </div>
+            <p class="rdr-help">선납한 경우 정산액보다 많이 냈으면 차액을 돌려받습니다.</p>
+            <p class="rdr-fielderr" id="rdr-err-termPaid">음수 금액은 입력할 수 없습니다. 0 이상의 금액을 입력하세요.</p>
+          </div>
+          <div class="rdr-field">
+            <label for="rdr-down-start">장애(미사용) 시작일 <span class="rdr-opt">선택</span></label>
+            <input type="date" id="rdr-down-start" class="rdr-input" autocomplete="off">
+          </div>
+          <div class="rdr-field">
+            <label for="rdr-down-end">장애(미사용) 종료일 <span class="rdr-opt">선택</span></label>
+            <input type="date" id="rdr-down-end" class="rdr-input" autocomplete="off">
+            <p class="rdr-fielderr" id="rdr-err-down">종료일이 시작일보다 앞설 수 없습니다. 날짜를 다시 확인하세요.</p>
+          </div>
         </div>
-        <p class="rdr-help">계약서에 적힌 판매가. 없으면 계약 당시 동일 제품의 일시불 판매가를 적으세요.</p>
-        <p class="rdr-fielderr" id="rdr-err-salePrice">음수 금액은 입력할 수 없습니다. 0 이상의 금액을 입력하세요.</p>
-      </div>
-      <div class="rdr-field">
-        <label for="rdr-registration-fee">등록비 (원) <span class="rdr-opt">선택</span></label>
-        <div class="rdr-input-wrap">
-          <input type="text" id="rdr-registration-fee" class="rdr-input rdr-has-unit rdr-amount" data-money="registrationFee" inputmode="numeric" autocomplete="off" placeholder="예: 200,000">
-          <span class="rdr-unit">원</span>
-        </div>
-        <p class="rdr-help">계약 시 낸 등록비(설치등록비). 해지 때 등록비 상당 손해배상금의 기준이 됩니다.</p>
-        <p class="rdr-fielderr" id="rdr-err-registrationFee">음수 금액은 입력할 수 없습니다. 0 이상의 금액을 입력하세요.</p>
-      </div>
-      <div class="rdr-field">
-        <label for="rdr-monthly-rent">월 임대료 (원) <span class="rdr-opt">선택</span></label>
-        <div class="rdr-input-wrap">
-          <input type="text" id="rdr-monthly-rent" class="rdr-input rdr-has-unit rdr-amount" data-money="monthlyRent" inputmode="numeric" autocomplete="off" placeholder="예: 50,000">
-          <span class="rdr-unit">원</span>
-        </div>
-        <p class="rdr-help">해지월 일할 정산과 장애 기간 사용료 면제 계산에 씁니다.</p>
-        <p class="rdr-fielderr" id="rdr-err-monthlyRent">음수 금액은 입력할 수 없습니다. 0 이상의 금액을 입력하세요.</p>
-      </div>
+        <p class="rdr-help" style="margin:-8px 0 0;">장애 기간은 시작일과 종료일을 모두 포함해 셉니다(같은 날이면 1일). 면제액은 월 30일 기준 일할(월 임대료 × 일수 ÷ 30) 참고 금액입니다.</p>
+      </section>
+
     </div>
 
-    <label class="rdr-check" style="margin-bottom:4px;">
-      <input type="checkbox" id="rdr-own-transfer">
-      <span class="rdr-checkbox-ui"></span>
-      <span class="rdr-check-text"><b>계약기간 종료 시 소유권 이전 조건이 있다</b> — “다 내면 내 것이 되는” 계약
-        <small>있으면 등록비 상당 손해배상금 외에 환급금(소비자판매가 − 감가상각비 − 잔여 계약기간 물품 대금)을 추가로 받습니다</small>
-      </span>
-    </label>
-    <p class="rdr-fielderr" id="rdr-err-usedOver">사용한 기간이 계약기간보다 큽니다. 개월 수를 확인하세요.</p>
-    <p class="rdr-fielderr" id="rdr-err-months">계약기간·사용기간·내용연수는 1 이상의 정수로 입력하세요.</p>
-  </section>
+    <aside class="rdr-aside" id="rdr-aside" aria-label="판별 결과와 해지·환급금 정산">
 
-  <!-- ===== 4. 해지월 일할 정산·장애 기간 면제 ===== -->
-  <section class="rdr-card" aria-labelledby="rdr-h-prorate">
-    <h2 id="rdr-h-prorate"><span class="rdr-step">4</span>해지월 일할 정산·장애 기간 면제 계산</h2>
-    <p class="rdr-desc">해지하면 소비자는 <strong>해지한 달의 실제 사용일까지</strong> 비례 정산한 월 임대료를 냅니다. 부품 단종으로 쓰지 못한 <strong>장애 기간</strong>은 사용료가 면제되고 이미 낸 금액은 돌려받습니다.</p>
+      <!-- ===== 2. 판별 결과 ===== -->
+      <section class="rdr-card" aria-labelledby="rdr-h-judge">
+        <div class="rdr-kicker">실시간 진단</div>
+        <h2 id="rdr-h-judge">부품 단종 선택권 판별 결과</h2>
 
-    <div class="rdr-grid2">
-      <div class="rdr-field">
-        <label for="rdr-term-month">해지 연월 <span class="rdr-opt">선택</span></label>
-        <input type="month" id="rdr-term-month" class="rdr-input" autocomplete="off">
-        <p class="rdr-help">해지한 달의 일수(28~31일)를 자동으로 반영합니다.</p>
-        <p class="rdr-fielderr" id="rdr-err-termMonth">해지 연월을 확인하세요.</p>
-      </div>
-      <div class="rdr-field">
-        <label for="rdr-term-used-days">해지월 실제 사용일수 (일) <span class="rdr-opt">선택</span></label>
-        <div class="rdr-input-wrap">
-          <input type="text" id="rdr-term-used-days" class="rdr-input rdr-has-unit rdr-int rdr-int-2" data-int="terminateMonthUsedDays" inputmode="numeric" autocomplete="off" placeholder="예: 15">
-          <span class="rdr-unit">일</span>
+        <div id="rdr-verdict" class="rdr-verdict rdr-verdict-need-input" role="status" aria-live="polite">
+          <div class="rdr-verdict-label"><span class="rdr-vdot"></span><span id="rdr-verdict-label">요건을 체크하면 판정이 표시됩니다</span></div>
+          <p class="rdr-verdict-detail" id="rdr-verdict-detail">3가지 요건과 해당 사유를 체크하면 부품 단종 선택권 적용 가능성을 판단합니다.</p>
         </div>
-        <p class="rdr-fielderr" id="rdr-err-termUsedDays">그 달의 일수(1일~말일) 안에서 입력하세요.</p>
-      </div>
-      <div class="rdr-field">
-        <label for="rdr-term-paid">해지월에 이미 낸 월 임대료 (원) <span class="rdr-opt">선택</span></label>
-        <div class="rdr-input-wrap">
-          <input type="text" id="rdr-term-paid" class="rdr-input rdr-has-unit rdr-amount" data-money="terminateMonthPaid" inputmode="numeric" autocomplete="off" placeholder="예: 50,000">
-          <span class="rdr-unit">원</span>
+
+        <div class="rdr-tiles">
+          <div class="rdr-tile rdr-t-none" id="rdr-tile-req">
+            <div class="rdr-tile-label">요건 충족</div>
+            <div class="rdr-tile-main" id="rdr-tile-req-main">0 / 3</div>
+            <div class="rdr-tile-sub" id="rdr-tile-req-sub">미확인 3개</div>
+          </div>
+          <div class="rdr-tile rdr-t-none" id="rdr-tile-exc">
+            <div class="rdr-tile-label">제외 사유</div>
+            <div class="rdr-tile-main" id="rdr-tile-exc-main">해당 없음</div>
+            <div class="rdr-tile-sub" id="rdr-tile-exc-sub">제외 사유 2가지</div>
+          </div>
+          <div class="rdr-tile rdr-t-none" id="rdr-tile-notice">
+            <div class="rdr-tile-label">단종 통보일 · 시행일</div>
+            <div class="rdr-tile-main" id="rdr-tile-notice-main">미입력</div>
+            <div class="rdr-tile-sub" id="rdr-tile-notice-sub">개정 기준 시행일 2026-12-31</div>
+          </div>
         </div>
-        <p class="rdr-help">선납한 경우 정산액보다 많이 냈으면 차액을 돌려받습니다.</p>
-        <p class="rdr-fielderr" id="rdr-err-termPaid">음수 금액은 입력할 수 없습니다. 0 이상의 금액을 입력하세요.</p>
+
+        <ul class="rdr-issues" id="rdr-issues"></ul>
+      </section>
+
+      <!-- ===== 5. 해지·환급금 정산 결과 ===== -->
+      <section class="rdr-card" aria-labelledby="rdr-h-money">
+        <div class="rdr-kicker">정산 명세서</div>
+        <h2 id="rdr-h-money">해지·환급금 정산 결과</h2>
+        <p class="rdr-desc">부품 단종으로 해지하면 <strong>위약금 0원</strong>이고, 소비자는 <strong>등록비 상당 손해배상금</strong>과(소유권 이전 조건이 있으면) <strong>환급금</strong>을 받습니다. 여기에 장애 기간 사용료 면제와 해지월 정산 차액을 더해 총 협의액을 보여줍니다.</p>
+
+        <div class="rdr-net" aria-live="polite">
+          <div class="rdr-net-row"><span>위약금 (부품 단종 해지)</span><span id="rdr-sum-penalty">0원 (면제)</span></div>
+          <div class="rdr-net-row"><span>손해배상금 (등록비 상당)</span><span id="rdr-sum-damages">—</span></div>
+          <div class="rdr-net-row"><span>환급금 (소유권 이전 조건)</span><span id="rdr-sum-refund">—</span></div>
+          <div class="rdr-net-row rdr-sub-row"><span>↳ 감가상각비</span><span id="rdr-sum-depreciation">—</span></div>
+          <div class="rdr-net-row rdr-sub-row"><span>↳ 잔여 계약기간 물품 대금</span><span id="rdr-sum-remaining">—</span></div>
+          <div class="rdr-net-row"><span>장애 기간 사용료 면제·반환</span><span id="rdr-sum-down">—</span></div>
+          <div class="rdr-net-row"><span>해지월 일할 정산 임대료</span><span id="rdr-sum-prorated">—</span></div>
+          <div class="rdr-net-row"><span>해지월 정산 차액 (낸 금액 − 정산액)</span><span id="rdr-sum-diff">—</span></div>
+          <div class="rdr-net-total" id="rdr-sum-total-box">
+            <span class="rdr-net-total-label">해지 시 받을 금액 합계</span>
+            <span class="rdr-net-total-value" id="rdr-sum-total">—</span>
+          </div>
+        </div>
+        <p class="rdr-net-note" id="rdr-sum-note">계약 정보를 입력하면 손해배상금·환급금·해지월 정산액을 계산합니다. 예: 안마의자 판매가 3,600,000원, 계약 60개월, 36개월 사용, 내용연수 72개월 → 감가상각비 1,800,000원, 잔여 물품 대금 1,440,000원, 환급금 360,000원(+ 등록비 상당 손해배상금).</p>
+      </section>
+
+    </aside>
+  </div>
+
+    <!-- ===== 6. 증빙 체크리스트 ===== -->
+    <section class="rdr-card rdr-post" aria-labelledby="rdr-h-check">
+      <h2 id="rdr-h-check"><span class="rdr-step">04</span>증빙 체크리스트</h2>
+      <p class="rdr-pathnote" id="rdr-list-note">요건과 제외 사유를 체크하면 조건에 맞는 증빙 목록이 정리됩니다.</p>
+
+      <div class="rdr-progress-wrap">
+        <div class="rdr-progress-bar" role="progressbar" aria-label="증빙 체크리스트 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="rdr-progress-bar"><span class="rdr-progress-fill" id="rdr-progress-fill"></span></div>
+        <span class="rdr-progress-text" id="rdr-progress-text">0 / 0 완료</span>
       </div>
-      <div class="rdr-field">
-        <label for="rdr-down-start">장애(미사용) 시작일 <span class="rdr-opt">선택</span></label>
-        <input type="date" id="rdr-down-start" class="rdr-input" autocomplete="off">
+
+      <ul class="rdr-checklist" id="rdr-checklist"></ul>
+
+      <div class="rdr-actions">
+        <button type="button" class="rdr-btn rdr-btn-ghost" id="rdr-reset">체크 초기화</button>
       </div>
-      <div class="rdr-field">
-        <label for="rdr-down-end">장애(미사용) 종료일 <span class="rdr-opt">선택</span></label>
-        <input type="date" id="rdr-down-end" class="rdr-input" autocomplete="off">
-        <p class="rdr-fielderr" id="rdr-err-down">종료일이 시작일보다 앞설 수 없습니다. 날짜를 다시 확인하세요.</p>
+    </section>
+
+    <!-- ===== 7. 1372 상담 문안 ===== -->
+    <section class="rdr-card rdr-post" aria-labelledby="rdr-h-counsel">
+      <h2 id="rdr-h-counsel"><span class="rdr-step">05</span>1372 상담 문안 자동 생성</h2>
+      <p class="rdr-desc">위에서 입력한 통보일, 계약 정보, 판별 결과, 해지·환급금 계산이 그대로 들어간 상담 문안입니다. 복사해서 1372 소비자상담센터 전화·상담 신청에 붙여넣어 쓰세요.</p>
+
+      <textarea id="rdr-counsel" class="rdr-counsel" readonly rows="16" aria-label="1372 상담 문안 미리보기"></textarea>
+
+      <div class="rdr-actions">
+        <button type="button" class="rdr-btn rdr-btn-primary" id="rdr-copy">1372 상담 문안 복사</button>
       </div>
+      <p class="rdr-toast" id="rdr-toast" role="status" aria-live="polite"></p>
+    </section>
+
+    <!-- ===== 면책 및 출처 ===== -->
+    <section class="rdr-disclaimer" aria-labelledby="rdr-h-disc">
+      <h2 id="rdr-h-disc">면책 및 참고 안내</h2>
+      <ul>
+        <li>이 도구의 판정·계산 결과는 입력값을 바탕으로 한 <strong>참고용 정리</strong>이며 법적 효력이 없습니다.</li>
+        <li>소비자분쟁해결기준은 소비자기본법 제16조에 따른 <strong>합의·권고 기준</strong>으로, 법적 강제력이나 자동 지급이 보장되는 금액이 아닙니다. 당사자 사이에 분쟁 해결 방법에 대한 별도 의사표시가 없을 때 적용됩니다.</li>
+        <li>개정 기준은 공정위가 2026년 12월 28일 확정 발표했고 <strong>2026년 12월 31일 시행</strong>합니다(공정거래위원회고시 제2026-25호).</li>
+        <li>2026년 12월 31일 시행 전 이미 발생한 분쟁에는 종전 기준이 적용될 수 있습니다. 단종 통보일·분쟁 시점을 확인해 국가법령정보센터의 소비자분쟁해결기준 고시 원문 또는 1372에서 확인하세요. 종전 기준에도 사업자 귀책으로 계약을 해지하면 등록비 상당 손해배상금을 받도록 되어 있습니다.</li>
+        <li>내용연수는 별표Ⅳ에 따라 사업자가 품질보증서에 표시한 부품보유기간을 적용하고, 그 기간이 별표Ⅲ 부품보유기간보다 짧거나 기재가 없으면 별표Ⅲ 기간(안마의자·비데 6년, 정수기 7년)을 적용합니다. 품질보증서 기간이 더 길면 그 기간을 직접 입력하세요.</li>
+        <li>환급금의 소비자 판매가는 계약서에 기재된 금액을 적용하고, 계약서에 기재되지 않은 경우 계약 당시 동일 제품의 일시불 판매가로 합니다. 감가상각은 정액법, 월 단위 계산입니다.</li>
+        <li>장애 기간 사용료 면제액과 해지월 일할 정산액은 도구가 월 30일·해지월 실제 일수 기준으로 계산한 참고 금액이며, 실제 청구 주기·약관·사업자 정산 방식에 따라 달라질 수 있습니다.</li>
+        <li>위약금 면제·감면 사유(정기관리 불가 지역 이사, 해외 이주 50% 감면, 점검·수리 지연 2회째, 정수기 이물질·수질 이상 등)는 종전부터 있던 장기 물품대여서비스업 기준입니다.</li>
+        <li>최종 적용과 지급 여부는 사업자·플랫폼 협의, 1372 소비자상담센터 상담, 한국소비자원 피해구제 기준에 따릅니다.</li>
+        <li>입력값은 어느 서버로도 전송·저장되지 않으며 브라우저 안에서만 계산됩니다. 증빙 체크리스트 진행 상태만 이 기기의 브라우저 저장소에 저장됩니다. (페이지 방문 통계용 Cloudflare Web Analytics 비콘만 익명으로 전송됩니다.)</li>
+      </ul>
+      <h2>출처</h2>
+      <ul class="rdr-src">
+        <li><a href="https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&amp;key=12&amp;nttSn=48394" target="_blank" rel="noopener noreferrer">공정거래위원회 보도자료 — 소비자분쟁해결기준 개정·시행 (2026-12-28 등록, 2026-12-31 시행)</a></li>
+        <li><a href="https://deundeunohu.kr/news/120-%EB%A0%8C%ED%84%B8-%EC%A0%95%EC%88%98%EA%B8%B0-%EC%95%88%EB%A7%88%EC%9D%98%EC%9E%90-%EB%B6%80%ED%92%88-%EB%8B%A8%EC%A2%85%EB%90%98%EB%A9%B4-%EA%B5%90%ED%99%98-%EB%98%90%EB%8A%94-%EC%9C%84%EC%95%BD%EA%B8%88-%EC%97%86%EC%9D%B4-%ED%95%B4%EC%A7%80-12%EC%9B%94-31%EC%9D%BC-%EC%8B%9C%ED%96%89" target="_blank" rel="noopener noreferrer">든든오후 — 렌털 정수기·안마의자 부품 단종되면 교환 또는 위약금 없이 해지, 12월 31일 시행 (2026-12-28)</a></li>
+        <li><a href="https://dpick.net/articles/dpick-mag-20261230-1230-consumer-dispute-standards-appliance-rail-yoga-pilates" target="_blank" rel="noopener noreferrer">디픽넷 — 12월 31일부터 소비자분쟁해결기준 바뀐다…가전 구독 부품 단종·열차 지연·요가·필라테스 (2026-12-30)</a></li>
+      </ul>
+      <p class="rdr-meta">근거: 소비자기본법 제16조 / 소비자분쟁해결기준(장기 물품대여서비스업) 개정 · 공정위 2026-12-28 발표 · 2026-12-31 시행 · 고시 제2026-25호 / 별표Ⅲ 품목별 품질보증기간 및 부품보유기간 · 별표Ⅳ 품목별 내용연수표 / 2026-12 기준</p>
+    </section>
+
+  <div class="rdr-mbar" id="rdr-mbar" role="region" aria-label="실시간 요약">
+    <div class="rdr-mbar-info">
+      <span class="rdr-mbar-label" id="rdr-mbar-label">해지 시 받을 금액</span>
+      <span class="rdr-mbar-value" id="rdr-mbar-value">—</span>
     </div>
-    <p class="rdr-help" style="margin:-8px 0 0;">장애 기간은 시작일과 종료일을 모두 포함해 셉니다(같은 날이면 1일). 면제액은 월 30일 기준 일할(월 임대료 × 일수 ÷ 30) 참고 금액입니다.</p>
-  </section>
-
-  <!-- ===== 5. 해지·환급금 정산 결과 ===== -->
-  <section class="rdr-card" aria-labelledby="rdr-h-money">
-    <h2 id="rdr-h-money"><span class="rdr-step">5</span>해지·환급금 정산 결과</h2>
-    <p class="rdr-desc">부품 단종으로 해지하면 <strong>위약금 0원</strong>이고, 소비자는 <strong>등록비 상당 손해배상금</strong>과(소유권 이전 조건이 있으면) <strong>환급금</strong>을 받습니다. 여기에 장애 기간 사용료 면제와 해지월 정산 차액을 더해 총 협의액을 보여줍니다.</p>
-
-    <div class="rdr-net" aria-live="polite">
-      <div class="rdr-net-row"><span>위약금 (부품 단종 해지)</span><span id="rdr-sum-penalty">0원 (면제)</span></div>
-      <div class="rdr-net-row"><span>손해배상금 (등록비 상당)</span><span id="rdr-sum-damages">—</span></div>
-      <div class="rdr-net-row"><span>환급금 (소유권 이전 조건)</span><span id="rdr-sum-refund">—</span></div>
-      <div class="rdr-net-row rdr-sub-row"><span>↳ 감가상각비</span><span id="rdr-sum-depreciation">—</span></div>
-      <div class="rdr-net-row rdr-sub-row"><span>↳ 잔여 계약기간 물품 대금</span><span id="rdr-sum-remaining">—</span></div>
-      <div class="rdr-net-row"><span>장애 기간 사용료 면제·반환</span><span id="rdr-sum-down">—</span></div>
-      <div class="rdr-net-row"><span>해지월 일할 정산 임대료</span><span id="rdr-sum-prorated">—</span></div>
-      <div class="rdr-net-row"><span>해지월 정산 차액 (낸 금액 − 정산액)</span><span id="rdr-sum-diff">—</span></div>
-      <div class="rdr-net-total" id="rdr-sum-total-box">
-        <span class="rdr-net-total-label">해지 시 받을 금액 합계</span>
-        <span class="rdr-net-total-value" id="rdr-sum-total">—</span>
-      </div>
-    </div>
-    <p class="rdr-net-note" id="rdr-sum-note">계약 정보를 입력하면 손해배상금·환급금·해지월 정산액을 계산합니다. 예: 안마의자 판매가 3,600,000원, 계약 60개월, 36개월 사용, 내용연수 72개월 → 감가상각비 1,800,000원, 잔여 물품 대금 1,440,000원, 환급금 360,000원(+ 등록비 상당 손해배상금).</p>
-  </section>
-
-  <!-- ===== 6. 증빙 체크리스트 ===== -->
-  <section class="rdr-card" aria-labelledby="rdr-h-check">
-    <h2 id="rdr-h-check"><span class="rdr-step">6</span>증빙 체크리스트</h2>
-    <p class="rdr-pathnote" id="rdr-list-note">요건과 제외 사유를 체크하면 조건에 맞는 증빙 목록이 정리됩니다.</p>
-
-    <div class="rdr-progress-wrap">
-      <div class="rdr-progress-bar" role="progressbar" aria-label="증빙 체크리스트 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="rdr-progress-bar"><span class="rdr-progress-fill" id="rdr-progress-fill"></span></div>
-      <span class="rdr-progress-text" id="rdr-progress-text">0 / 0 완료</span>
-    </div>
-
-    <ul class="rdr-checklist" id="rdr-checklist"></ul>
-
-    <div class="rdr-actions">
-      <button type="button" class="rdr-btn rdr-btn-ghost" id="rdr-reset">체크 초기화</button>
-    </div>
-  </section>
-
-  <!-- ===== 7. 1372 상담 문안 ===== -->
-  <section class="rdr-card" aria-labelledby="rdr-h-counsel">
-    <h2 id="rdr-h-counsel"><span class="rdr-step">7</span>1372 상담 문안 자동 생성</h2>
-    <p class="rdr-desc">위에서 입력한 통보일, 계약 정보, 판별 결과, 해지·환급금 계산이 그대로 들어간 상담 문안입니다. 복사해서 1372 소비자상담센터 전화·상담 신청에 붙여넣어 쓰세요.</p>
-
-    <textarea id="rdr-counsel" class="rdr-counsel" readonly rows="16" aria-label="1372 상담 문안 미리보기"></textarea>
-
-    <div class="rdr-actions">
-      <button type="button" class="rdr-btn rdr-btn-primary" id="rdr-copy">1372 상담 문안 복사</button>
-    </div>
-    <p class="rdr-toast" id="rdr-toast" role="status" aria-live="polite"></p>
-  </section>
-
-  <!-- ===== 면책 및 출처 ===== -->
-  <section class="rdr-disclaimer" aria-labelledby="rdr-h-disc">
-    <h2 id="rdr-h-disc">면책 및 참고 안내</h2>
-    <ul>
-      <li>이 도구의 판정·계산 결과는 입력값을 바탕으로 한 <strong>참고용 정리</strong>이며 법적 효력이 없습니다.</li>
-      <li>소비자분쟁해결기준은 소비자기본법 제16조에 따른 <strong>합의·권고 기준</strong>으로, 법적 강제력이나 자동 지급이 보장되는 금액이 아닙니다. 당사자 사이에 분쟁 해결 방법에 대한 별도 의사표시가 없을 때 적용됩니다.</li>
-      <li>개정 기준은 공정위가 2026년 12월 28일 확정 발표했고 <strong>2026년 12월 31일 시행</strong>합니다(공정거래위원회고시 제2026-25호).</li>
-      <li>2026년 12월 31일 시행 전 이미 발생한 분쟁에는 종전 기준이 적용될 수 있습니다. 단종 통보일·분쟁 시점을 확인해 국가법령정보센터의 소비자분쟁해결기준 고시 원문 또는 1372에서 확인하세요. 종전 기준에도 사업자 귀책으로 계약을 해지하면 등록비 상당 손해배상금을 받도록 되어 있습니다.</li>
-      <li>내용연수는 별표Ⅳ에 따라 사업자가 품질보증서에 표시한 부품보유기간을 적용하고, 그 기간이 별표Ⅲ 부품보유기간보다 짧거나 기재가 없으면 별표Ⅲ 기간(안마의자·비데 6년, 정수기 7년)을 적용합니다. 품질보증서 기간이 더 길면 그 기간을 직접 입력하세요.</li>
-      <li>환급금의 소비자 판매가는 계약서에 기재된 금액을 적용하고, 계약서에 기재되지 않은 경우 계약 당시 동일 제품의 일시불 판매가로 합니다. 감가상각은 정액법, 월 단위 계산입니다.</li>
-      <li>장애 기간 사용료 면제액과 해지월 일할 정산액은 도구가 월 30일·해지월 실제 일수 기준으로 계산한 참고 금액이며, 실제 청구 주기·약관·사업자 정산 방식에 따라 달라질 수 있습니다.</li>
-      <li>위약금 면제·감면 사유(정기관리 불가 지역 이사, 해외 이주 50% 감면, 점검·수리 지연 2회째, 정수기 이물질·수질 이상 등)는 종전부터 있던 장기 물품대여서비스업 기준입니다.</li>
-      <li>최종 적용과 지급 여부는 사업자·플랫폼 협의, 1372 소비자상담센터 상담, 한국소비자원 피해구제 기준에 따릅니다.</li>
-      <li>입력값은 어느 서버로도 전송·저장되지 않으며 브라우저 안에서만 계산됩니다. 증빙 체크리스트 진행 상태만 이 기기의 브라우저 저장소에 저장됩니다. (페이지 방문 통계용 Cloudflare Web Analytics 비콘만 익명으로 전송됩니다.)</li>
-    </ul>
-    <h2>출처</h2>
-    <ul class="rdr-src">
-      <li><a href="https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&amp;key=12&amp;nttSn=48394" target="_blank" rel="noopener noreferrer">공정거래위원회 보도자료 — 소비자분쟁해결기준 개정·시행 (2026-12-28 등록, 2026-12-31 시행)</a></li>
-      <li><a href="https://deundeunohu.kr/news/120-%EB%A0%8C%ED%84%B8-%EC%A0%95%EC%88%98%EA%B8%B0-%EC%95%88%EB%A7%88%EC%9D%98%EC%9E%90-%EB%B6%80%ED%92%88-%EB%8B%A8%EC%A2%85%EB%90%98%EB%A9%B4-%EA%B5%90%ED%99%98-%EB%98%90%EB%8A%94-%EC%9C%84%EC%95%BD%EA%B8%88-%EC%97%86%EC%9D%B4-%ED%95%B4%EC%A7%80-12%EC%9B%94-31%EC%9D%BC-%EC%8B%9C%ED%96%89" target="_blank" rel="noopener noreferrer">든든오후 — 렌털 정수기·안마의자 부품 단종되면 교환 또는 위약금 없이 해지, 12월 31일 시행 (2026-12-28)</a></li>
-      <li><a href="https://dpick.net/articles/dpick-mag-20261230-1230-consumer-dispute-standards-appliance-rail-yoga-pilates" target="_blank" rel="noopener noreferrer">디픽넷 — 12월 31일부터 소비자분쟁해결기준 바뀐다…가전 구독 부품 단종·열차 지연·요가·필라테스 (2026-12-30)</a></li>
-    </ul>
-    <p class="rdr-meta">근거: 소비자기본법 제16조 / 소비자분쟁해결기준(장기 물품대여서비스업) 개정 · 공정위 2026-12-28 발표 · 2026-12-31 시행 · 고시 제2026-25호 / 별표Ⅲ 품목별 품질보증기간 및 부품보유기간 · 별표Ⅳ 품목별 내용연수표 / 2026-12 기준</p>
-  </section>
+    <button type="button" class="rdr-mbar-btn" id="rdr-mbar-btn">정산서 보기</button>
+  </div>
 
 </div>
 
@@ -1647,6 +1745,18 @@ window.RentalRefundCore = (function () {
     elCounsel.value = Core.buildCounselText(buildInput());
   }
 
+  function updateBar() {
+    var label = $('rdr-mbar-label'), value = $('rdr-mbar-value');
+    if (!label || !value) return;
+    var src = $('rdr-sum-total');
+    var box = $('rdr-sum-total-box');
+    var txt = src ? src.textContent : '—';
+    label.textContent = '해지 시 받을 금액';
+    value.textContent = txt;
+    var zero = !src || txt === '—' || txt === '0원' || (box && box.className.indexOf('rdr-net-zero') !== -1);
+    value.className = 'rdr-mbar-value' + (zero ? ' rdr-mbar-zero' : '');
+  }
+
   function render() {
     var input = buildInput();
     var res = Core.evaluateCase(input);
@@ -1657,6 +1767,7 @@ window.RentalRefundCore = (function () {
     renderSettlement(res.settlement);
     renderChecklist(res);
     renderCounsel();
+    updateBar();
   }
 
   function onMoneyInput(e) {
@@ -1818,6 +1929,14 @@ window.RentalRefundCore = (function () {
 
   var todayEl = $('rdr-today');
   if (todayEl) todayEl.textContent = state.today;
+
+  var mbarBtn = $('rdr-mbar-btn');
+  if (mbarBtn) {
+    mbarBtn.addEventListener('click', function () {
+      var target = $('rdr-aside') || $('rdr-verdict');
+      if (target && target.scrollIntoView) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
 
   render();
 })();

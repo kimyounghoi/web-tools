@@ -8,193 +8,270 @@
 </head>
 <body class="lrg-standalone">
 <style id="lrg-style">
-/* ===== Scoped styles: all selectors live under #lrg-app so the block can be pasted into a Tistory HTML post ===== */
-body.lrg-standalone { margin: 0; padding: 12px 0; background: #e8edf5; }
+/* ===== Editorial fintech design system — every rule scoped under #lrg-app ===== */
+body.lrg-standalone { margin: 0; padding: 0; background: #F6F7F8; }
 #lrg-app.lrg-app {
-  --lrg-bg: #f2f5fa;
-  --lrg-card: #ffffff;
-  --lrg-ink: #13233f;
-  --lrg-ink-2: #42536e;
-  --lrg-ink-3: #64748d;
-  --lrg-line: #d9e2ee;
-  --lrg-line-soft: #e9eef5;
-  --lrg-primary: #1d4ed8;
-  --lrg-primary-deep: #163c8c;
-  --lrg-navy: #16294a;
-  --lrg-good: #0f6e44;
-  --lrg-good-bg: #e7f5ed;
-  --lrg-warn: #8f4a00;
-  --lrg-warn-bg: #fff2dc;
-  --lrg-bad: #a81b12;
-  --lrg-bad-bg: #fdebe9;
-  --lrg-info: #1d4ed8;
-  --lrg-info-bg: #e9f0ff;
-  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
-  color: var(--lrg-ink);
-  background: var(--lrg-bg);
-  border-radius: 20px;
-  padding: 14px;
-  max-width: 860px;
-  margin: 0 auto;
+  --lrg-canvas: #F6F7F8;
+  --lrg-paper: #FFFFFF;
+  --lrg-ink: #111827;
+  --lrg-ink2: #4B5563;
+  --lrg-ink3: #6B7280;
+  --lrg-line: #E5E7EB;
+  --lrg-line2: #D1D5DB;
+  --lrg-fill: #F3F4F6;
+  --lrg-accent: #0F5C4D;
+  --lrg-accent-deep: #0B463A;
+  --lrg-accent-soft: #EAF2EF;
+  --lrg-accent-line: #BFD8D1;
+  --lrg-red: #B42318;
+  --lrg-red-soft: #FDF2F1;
+  --lrg-red-line: #F2C6C1;
+  --lrg-pad: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
   line-height: 1.55;
-  font-size: 16px;
-  text-align: left;
-  letter-spacing: 0;
+  letter-spacing: -0.005em;
+  color: var(--lrg-ink);
+  background: var(--lrg-canvas);
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 var(--lrg-pad) 56px;
   box-sizing: border-box;
+  text-align: left;
   -webkit-text-size-adjust: 100%;
-  -webkit-tap-highlight-color: rgba(29, 78, 216, .12);
+  -webkit-tap-highlight-color: rgba(15, 92, 77, .10);
 }
 #lrg-app *, #lrg-app *::before, #lrg-app *::after { box-sizing: border-box; }
-#lrg-app h1, #lrg-app h2, #lrg-app p, #lrg-app ul, #lrg-app li, #lrg-app fieldset, #lrg-app legend, #lrg-app label { margin: 0; }
+#lrg-app h1, #lrg-app h2, #lrg-app h3, #lrg-app h4, #lrg-app p, #lrg-app ul, #lrg-app ol, #lrg-app li, #lrg-app dl, #lrg-app dt, #lrg-app dd, #lrg-app fieldset, #lrg-app legend { margin: 0; }
 #lrg-app button { font-family: inherit; }
+#lrg-app [hidden] { display: none !important; }
+#lrg-app a { color: inherit; overflow-wrap: anywhere; }
 
-/* Hero */
-#lrg-app .lrg-hero { background: linear-gradient(135deg, #16294a 0%, #23477f 100%); color: #ffffff; border-radius: 18px; padding: 22px 18px 18px; margin-bottom: 14px; }
-#lrg-app .lrg-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
-#lrg-app .lrg-badge { font-size: 12px; font-weight: 700; padding: 4px 9px; border-radius: 999px; background: rgba(255, 255, 255, .14); color: #e7eefc; border: 1px solid rgba(255, 255, 255, .22); }
-#lrg-app .lrg-hero h1 { margin: 0 0 8px; font-size: 23px; line-height: 1.3; letter-spacing: -0.02em; color: #ffffff; font-weight: 800; }
-#lrg-app .lrg-lead { margin: 0; font-size: 14.5px; color: #d5e0f5; line-height: 1.55; }
-#lrg-app .lrg-lead strong { color: #ffffff; font-weight: 700; }
-#lrg-app .lrg-todaybar { margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, .16); font-size: 12.5px; color: #b9c9e6; line-height: 1.5; }
+/* ---------- Masthead ---------- */
+#lrg-app .lrg-hero { padding: 44px 0 26px; border: 0; border-bottom: 1px solid var(--lrg-line2); border-radius: 0; background: none; color: var(--lrg-ink); box-shadow: none; margin: 0; }
+#lrg-app .lrg-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 0 0 14px; padding: 0; font-size: 12px; font-weight: 700; letter-spacing: .08em; color: var(--lrg-accent); line-height: 1.4; }
+#lrg-app .lrg-badges::before { content: ""; display: inline-block; flex: none; width: 22px; height: 2px; background: var(--lrg-accent); }
+#lrg-app .lrg-badge { display: inline; padding: 0; border: 0; border-radius: 0; background: none; color: inherit; font-size: inherit; font-weight: inherit; }
+#lrg-app .lrg-badge + .lrg-badge::before { content: "·"; margin-right: 6px; color: var(--lrg-ink3); font-weight: 500; }
+#lrg-app .lrg-hero h1 { font-size: 38px; line-height: 1.22; font-weight: 800; letter-spacing: -0.035em; color: var(--lrg-ink); word-break: keep-all; overflow-wrap: anywhere; margin: 0 0 14px; max-width: 800px; }
+#lrg-app .lrg-lead { margin: 0; font-size: 15.5px; line-height: 1.65; color: var(--lrg-ink2); max-width: 740px; word-break: keep-all; overflow-wrap: anywhere; }
+#lrg-app .lrg-lead strong { color: var(--lrg-ink); font-weight: 700; }
+#lrg-app .lrg-todaybar { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--lrg-line); font-size: 12.5px; color: var(--lrg-ink3); line-height: 1.55; overflow-wrap: anywhere; }
+#lrg-app .lrg-todaybar span, #lrg-app .lrg-todaybar b { color: var(--lrg-ink2); font-weight: 600; font-variant-numeric: tabular-nums; }
 
-/* Cards */
-#lrg-app .lrg-card { background: var(--lrg-card); border: 1px solid var(--lrg-line); border-radius: 16px; padding: 18px 15px; margin-bottom: 14px; box-shadow: 0 1px 2px rgba(16, 38, 74, .05); }
-#lrg-app .lrg-card h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; font-size: 18px; font-weight: 800; color: var(--lrg-navy); letter-spacing: -0.01em; line-height: 1.35; }
-#lrg-app .lrg-step { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 9px; background: var(--lrg-primary); color: #ffffff; font-size: 14px; font-weight: 800; flex: none; }
-#lrg-app .lrg-desc { margin: -4px 0 14px; font-size: 13.5px; color: var(--lrg-ink-2); line-height: 1.55; }
+/* ---------- Layout ---------- */
+#lrg-app .lrg-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 30px; padding-top: 30px; }
+#lrg-app .lrg-col-main { min-width: 0; }
+#lrg-app .lrg-aside { min-width: 0; }
 
-/* Fields */
-#lrg-app .lrg-field { margin-bottom: 16px; }
-#lrg-app .lrg-field > label, #lrg-app .lrg-fieldset > legend { display: block; font-size: 14.5px; font-weight: 700; color: var(--lrg-ink); margin-bottom: 7px; padding: 0; width: 100%; }
-#lrg-app .lrg-fieldset > legend { line-height: 1.4; }
-#lrg-app .lrg-req { font-size: 11px; font-weight: 700; color: var(--lrg-bad); background: var(--lrg-bad-bg); padding: 2px 6px; border-radius: 5px; margin-left: 4px; vertical-align: 1px; }
-#lrg-app .lrg-opt { font-size: 11px; font-weight: 700; color: var(--lrg-ink-2); background: #eef2f7; padding: 2px 6px; border-radius: 5px; margin-left: 4px; vertical-align: 1px; }
+/* ---------- Blocks ---------- */
+#lrg-app .lrg-card { display: block; padding: 24px 0 26px; margin: 0; border: 0; border-top: 1px solid var(--lrg-line); border-radius: 0; background: none; box-shadow: none; }
+#lrg-app .lrg-col-main > .lrg-card:first-child { border-top: 0; padding-top: 0; }
+#lrg-app .lrg-aside > .lrg-card:first-child { border-top: 0; padding-top: 0; }
+#lrg-app .lrg-post { padding: 26px 0 28px; border-top: 1px solid var(--lrg-line2); }
+#lrg-app .lrg-kicker { display: flex; align-items: center; gap: 8px; margin: 0 0 7px; font-size: 11.5px; font-weight: 700; letter-spacing: .08em; color: var(--lrg-accent); line-height: 1.4; }
+#lrg-app .lrg-card > h2, #lrg-app .lrg-post > h2 { display: flex; align-items: baseline; gap: 10px; margin: 0 0 16px; font-size: 16px; font-weight: 800; letter-spacing: -0.015em; color: var(--lrg-ink); line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
+#lrg-app .lrg-step { flex: none; font-size: 11.5px; font-weight: 700; letter-spacing: .08em; color: var(--lrg-accent); font-variant-numeric: tabular-nums; }
+#lrg-app .lrg-desc { margin: -8px 0 16px; font-size: 13px; color: var(--lrg-ink2); line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
+#lrg-app .lrg-desc strong { color: var(--lrg-ink); font-weight: 700; }
+#lrg-app .lrg-h3 { margin: 16px 0 8px; font-size: 13.5px; font-weight: 800; letter-spacing: -0.005em; color: var(--lrg-ink); line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
+
+/* ---------- Fields ---------- */
+#lrg-app .lrg-field { margin-bottom: 18px; }
+#lrg-app .lrg-field:last-child { margin-bottom: 0; }
+#lrg-app label[for] { display: block; margin-bottom: 7px; font-size: 13px; font-weight: 600; color: var(--lrg-ink2); line-height: 1.4; }
+#lrg-app .lrg-sub-label { display: block; margin-bottom: 6px; font-size: 12.5px; font-weight: 600; color: var(--lrg-ink2); line-height: 1.4; }
+#lrg-app .lrg-tag, #lrg-app .lrg-opt, #lrg-app .lrg-req { margin-left: 5px; font-size: 11.5px; font-weight: 500; color: var(--lrg-ink3); }
+#lrg-app .lrg-fieldset { min-width: 0; margin: 0 0 20px; padding: 0; border: 0; }
+#lrg-app .lrg-fieldset:last-child { margin-bottom: 0; }
+#lrg-app .lrg-fieldset > legend { display: block; width: 100%; margin: 0 0 10px; padding: 0; font-size: 13px; font-weight: 600; color: var(--lrg-ink2); line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
+#lrg-app .lrg-input { display: block; width: 100%; max-width: 100%; height: 48px; padding: 0 13px; border: 1px solid var(--lrg-line2); border-radius: 6px; background: #FFFFFF; font-family: inherit; font-size: 16px; line-height: 1.4; color: var(--lrg-ink); font-variant-numeric: tabular-nums; -webkit-appearance: none; appearance: none; transition: border-color .12s, box-shadow .12s; }
+#lrg-app select.lrg-input { -webkit-appearance: menulist; appearance: menulist; padding-right: 8px; }
+#lrg-app input[type="date"].lrg-input, #lrg-app input[type="month"].lrg-input, #lrg-app input[type="datetime-local"].lrg-input { -webkit-appearance: auto; appearance: auto; }
+#lrg-app .lrg-input::placeholder { color: #9CA3AF; }
+#lrg-app .lrg-input:hover { border-color: #9CA3AF; }
+#lrg-app .lrg-input:focus { outline: none; border-color: var(--lrg-accent); box-shadow: 0 0 0 3px rgba(15, 92, 77, .18); }
+#lrg-app .lrg-input.lrg-invalid { border-color: var(--lrg-red); box-shadow: 0 0 0 3px rgba(180, 35, 24, .10); }
+#lrg-app .lrg-input:disabled { background: var(--lrg-fill); color: var(--lrg-ink3); }
+#lrg-app .lrg-counsel:disabled { background: var(--lrg-fill); color: var(--lrg-ink3); }
 #lrg-app .lrg-input-wrap { position: relative; }
-#lrg-app .lrg-input { display: block; width: 100%; min-height: 50px; padding: 12px 14px; border: 1.5px solid var(--lrg-line); border-radius: 12px; font-size: 16px; line-height: 1.4; color: var(--lrg-ink); background: #ffffff; font-family: inherit; appearance: none; -webkit-appearance: none; margin: 0; }
-#lrg-app .lrg-input::placeholder { color: #9aa8bd; }
-#lrg-app .lrg-input:focus { outline: none; border-color: var(--lrg-primary); box-shadow: 0 0 0 3px rgba(29, 78, 216, .15); }
-#lrg-app .lrg-input:disabled { background: #f1f4f9; color: #8d9cb3; }
 #lrg-app .lrg-input.lrg-has-unit { padding-right: 36px; }
-#lrg-app .lrg-unit { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); font-size: 14px; color: var(--lrg-ink-3); pointer-events: none; }
-#lrg-app .lrg-input.lrg-invalid { border-color: var(--lrg-bad); box-shadow: 0 0 0 3px rgba(168, 27, 18, .1); }
-#lrg-app .lrg-help { margin: 6px 0 0; font-size: 12.5px; color: var(--lrg-ink-3); line-height: 1.5; }
-#lrg-app .lrg-fielderr { margin: 6px 0 0; font-size: 12.5px; font-weight: 700; color: var(--lrg-bad); display: none; line-height: 1.45; }
+#lrg-app .lrg-unit { position: absolute; right: 13px; top: 50%; transform: translateY(-50%); font-size: 13.5px; color: var(--lrg-ink3); pointer-events: none; }
+#lrg-app .lrg-help { margin: 6px 0 0; font-size: 12.5px; color: var(--lrg-ink3); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+#lrg-app .lrg-fielderr { display: none; margin: 6px 0 0; font-size: 12.5px; font-weight: 600; color: var(--lrg-red); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; }
 #lrg-app .lrg-fielderr.lrg-show { display: block; }
+#lrg-app .lrg-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px; }
 
-/* Checkbox & radio rows (48px+ touch targets) */
-#lrg-app .lrg-fieldset { border: 0; margin: 0 0 16px; padding: 0; min-width: 0; }
-#lrg-app .lrg-check, #lrg-app .lrg-radio { position: relative; display: flex; align-items: flex-start; gap: 11px; min-height: 52px; padding: 12px 13px; border: 1.5px solid var(--lrg-line); border-radius: 12px; margin-bottom: 8px; background: #ffffff; cursor: pointer; font-size: 14.5px; line-height: 1.45; color: var(--lrg-ink); }
-#lrg-app .lrg-check input, #lrg-app .lrg-radio input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
-#lrg-app .lrg-checkbox-ui { flex: none; width: 24px; height: 24px; margin-top: 0; border: 2px solid #b3c1d6; border-radius: 7px; background: #ffffff; position: relative; transition: background .12s, border-color .12s; }
-#lrg-app .lrg-radio-ui { flex: none; width: 24px; height: 24px; border: 2px solid #b3c1d6; border-radius: 50%; background: #ffffff; position: relative; transition: background .12s, border-color .12s; }
-#lrg-app .lrg-check input:checked + .lrg-checkbox-ui { background: var(--lrg-primary); border-color: var(--lrg-primary); }
-#lrg-app .lrg-check input:checked + .lrg-checkbox-ui::after { content: ""; position: absolute; left: 7px; top: 2.5px; width: 6px; height: 12px; border: solid #ffffff; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
-#lrg-app .lrg-radio input:checked + .lrg-radio-ui { border-color: var(--lrg-primary); }
-#lrg-app .lrg-radio input:checked + .lrg-radio-ui::after { content: ""; position: absolute; left: 4px; top: 4px; width: 12px; height: 12px; border-radius: 50%; background: var(--lrg-primary); }
-#lrg-app .lrg-check input:focus-visible + .lrg-checkbox-ui, #lrg-app .lrg-radio input:focus-visible + .lrg-radio-ui { outline: 3px solid rgba(29, 78, 216, .35); outline-offset: 2px; }
-#lrg-app .lrg-check:has(input:checked), #lrg-app .lrg-radio:has(input:checked) { border-color: var(--lrg-primary); background: #f5f8ff; }
-#lrg-app .lrg-check-text, #lrg-app .lrg-radio-text { flex: 1; min-width: 0; }
+/* ---------- Choice rows (radio / checkbox) ---------- */
+#lrg-app .lrg-check, #lrg-app .lrg-radio { position: relative; display: flex; align-items: flex-start; gap: 11px; width: 100%; min-height: 52px; margin: 0 0 8px; padding: 12px 13px; border: 1px solid var(--lrg-line2); border-radius: 6px; background: #FFFFFF; color: var(--lrg-ink); font-size: 14.5px; line-height: 1.45; cursor: pointer; transition: border-color .12s, background .12s; }
+#lrg-app .lrg-check:hover, #lrg-app .lrg-radio:hover { border-color: #9CA3AF; }
+#lrg-app .lrg-fieldset > .lrg-check:last-child, #lrg-app .lrg-fieldset > .lrg-radio:last-child { margin-bottom: 0; }
+#lrg-app .lrg-check input, #lrg-app .lrg-radio input { position: absolute; left: 12px; top: 11px; z-index: 1; width: 22px; height: 22px; margin: 0; opacity: 0; cursor: pointer; }
+#lrg-app .lrg-checkbox-ui { flex: none; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid #9CA3AF; border-radius: 4px; background: #FFFFFF; position: relative; transition: background .12s, border-color .12s; }
+#lrg-app .lrg-radio-ui { flex: none; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid #9CA3AF; border-radius: 50%; background: #FFFFFF; position: relative; transition: border-color .12s; }
+#lrg-app .lrg-check input:checked + .lrg-checkbox-ui { background: var(--lrg-accent); border-color: var(--lrg-accent); }
+#lrg-app .lrg-check input:checked + .lrg-checkbox-ui::after { content: ""; position: absolute; left: 6px; top: 2px; width: 4px; height: 9px; border: solid #FFFFFF; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+#lrg-app .lrg-radio input:checked + .lrg-radio-ui { border-color: var(--lrg-accent); }
+#lrg-app .lrg-radio input:checked + .lrg-radio-ui::after { content: ""; position: absolute; left: 4px; top: 4px; width: 9px; height: 9px; border-radius: 50%; background: var(--lrg-accent); }
+#lrg-app .lrg-check input:focus-visible + .lrg-checkbox-ui, #lrg-app .lrg-radio input:focus-visible + .lrg-radio-ui { outline: 2px solid var(--lrg-accent); outline-offset: 2px; }
+#lrg-app .lrg-check:has(input:checked), #lrg-app .lrg-radio:has(input:checked) { border-color: var(--lrg-accent); background: #F7FAF9; }
+#lrg-app .lrg-check:has(input:focus-visible), #lrg-app .lrg-radio:has(input:focus-visible) { outline: 2px solid var(--lrg-accent); outline-offset: 2px; }
+#lrg-app .lrg-check-text, #lrg-app .lrg-radio-text { flex: 1; min-width: 0; font-size: 14.5px; line-height: 1.45; color: var(--lrg-ink); }
 #lrg-app .lrg-check-text b, #lrg-app .lrg-radio-text b { font-weight: 700; }
-#lrg-app .lrg-check-text small { display: block; margin-top: 3px; font-size: 12.5px; color: var(--lrg-ink-3); font-weight: 400; line-height: 1.45; }
+#lrg-app .lrg-check-text small, #lrg-app .lrg-radio-text small { display: block; margin-top: 3px; font-size: 12.5px; font-weight: 400; color: var(--lrg-ink3); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; }
+#lrg-app .lrg-group-req, #lrg-app .lrg-group-warn, #lrg-app .lrg-group-warning { border-left: 2px solid var(--lrg-red); }
 
-/* Verdict */
-#lrg-app .lrg-verdict { border-radius: 14px; padding: 14px 15px; border: 1.5px solid var(--lrg-line); margin-bottom: 12px; background: #f7f9fc; color: var(--lrg-ink-2); }
-#lrg-app .lrg-verdict-label { font-size: 16.5px; font-weight: 800; display: flex; align-items: flex-start; gap: 8px; line-height: 1.35; color: inherit; }
-#lrg-app .lrg-verdict-detail { margin: 5px 0 0; font-size: 13px; line-height: 1.5; color: inherit; opacity: .95; }
-#lrg-app .lrg-vdot { flex: none; width: 10px; height: 10px; border-radius: 50%; margin-top: 7px; background: currentColor; }
-#lrg-app .lrg-verdict-eligible { color: var(--lrg-good); background: var(--lrg-good-bg); border-color: #b7e2c9; }
-#lrg-app .lrg-verdict-exception { color: var(--lrg-warn); background: var(--lrg-warn-bg); border-color: #f0cf97; }
-#lrg-app .lrg-verdict-general { color: var(--lrg-ink-2); background: #eef2f7; border-color: #cfd8e5; }
-#lrg-app .lrg-verdict-need-input { color: var(--lrg-info); background: var(--lrg-info-bg); border-color: #c3d5fb; }
-
-/* Tiles */
-#lrg-app .lrg-tiles { display: grid; grid-template-columns: 1fr; gap: 8px; margin-bottom: 12px; }
-#lrg-app .lrg-tile { border: 1.5px solid var(--lrg-line); border-radius: 12px; padding: 12px 13px; background: #fbfcfe; }
-#lrg-app .lrg-tile-label { font-size: 12px; font-weight: 700; color: var(--lrg-ink-3); letter-spacing: .01em; }
-#lrg-app .lrg-tile-main { font-size: 19px; font-weight: 800; color: var(--lrg-navy); margin: 3px 0 3px; letter-spacing: -0.01em; line-height: 1.25; word-break: keep-all; }
-#lrg-app .lrg-tile-sub { font-size: 12.5px; font-weight: 600; color: var(--lrg-ink-2); line-height: 1.4; word-break: keep-all; }
-#lrg-app .lrg-tile.lrg-t-good { border-color: #b7e2c9; background: #f4fbf7; }
-#lrg-app .lrg-tile.lrg-t-good .lrg-tile-sub { color: var(--lrg-good); }
-#lrg-app .lrg-tile.lrg-t-warn { border-color: #f0cf97; background: #fffaf1; }
-#lrg-app .lrg-tile.lrg-t-warn .lrg-tile-sub { color: var(--lrg-warn); }
-#lrg-app .lrg-tile.lrg-t-bad { border-color: #f0b8b4; background: #fff6f5; }
-#lrg-app .lrg-tile.lrg-t-bad .lrg-tile-sub { color: var(--lrg-bad); }
-#lrg-app .lrg-tile.lrg-t-none .lrg-tile-sub { color: var(--lrg-ink-3); }
-
-/* Issues */
-#lrg-app .lrg-issues { list-style: none; margin: 0; padding: 0; }
-#lrg-app .lrg-issue { display: flex; gap: 9px; align-items: flex-start; padding: 9px 0; border-top: 1px solid var(--lrg-line-soft); font-size: 13.5px; line-height: 1.5; color: var(--lrg-ink-2); }
-#lrg-app .lrg-issue:first-child { border-top: 0; }
-#lrg-app .lrg-ico { flex: none; width: 20px; height: 20px; border-radius: 50%; font-size: 11px; font-weight: 800; display: inline-flex; align-items: center; justify-content: center; margin-top: 1px; line-height: 1; }
-#lrg-app .lrg-issue-good .lrg-ico { background: var(--lrg-good-bg); color: var(--lrg-good); }
-#lrg-app .lrg-issue-warn .lrg-ico { background: var(--lrg-warn-bg); color: var(--lrg-warn); }
-#lrg-app .lrg-issue-bad .lrg-ico { background: var(--lrg-bad-bg); color: var(--lrg-bad); }
-#lrg-app .lrg-issue-info .lrg-ico { background: var(--lrg-info-bg); color: var(--lrg-info); }
-
-/* Calculator */
-#lrg-app .lrg-grid2 { display: grid; grid-template-columns: 1fr; gap: 0 14px; }
-#lrg-app .lrg-net { border: 1.5px solid var(--lrg-line); border-radius: 14px; background: #fbfcfe; padding: 2px 14px 0; margin-top: 4px; overflow: hidden; }
-#lrg-app .lrg-net-row { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--lrg-line-soft); font-size: 14px; color: var(--lrg-ink-2); }
-#lrg-app .lrg-net-row span:last-child { font-weight: 700; color: var(--lrg-ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
-#lrg-app .lrg-net-total { margin: 2px -14px 0; padding: 13px 14px; background: var(--lrg-navy); color: #ffffff; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-#lrg-app .lrg-net-total-label { font-size: 14px; font-weight: 700; color: #d5e0f5; }
-#lrg-app .lrg-net-total-value { font-size: 21px; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap; font-variant-numeric: tabular-nums; }
-#lrg-app .lrg-net-total.lrg-net-zero { background: #33476a; }
-#lrg-app .lrg-net-note { margin: 10px 0 0; font-size: 13px; line-height: 1.5; color: var(--lrg-ink-2); }
-#lrg-app .lrg-net-note.lrg-note-warn { color: var(--lrg-warn); font-weight: 700; }
-#lrg-app .lrg-net-note.lrg-note-bad { color: var(--lrg-bad); font-weight: 700; }
-#lrg-app .lrg-net-note.lrg-note-good { color: var(--lrg-good); font-weight: 700; }
-
-/* Checklist */
-#lrg-app .lrg-pathnote { font-size: 13px; line-height: 1.5; padding: 10px 12px; border-radius: 10px; background: #eef4ff; color: #1c3d7a; border: 1px solid #cfdefb; margin-bottom: 12px; font-weight: 600; }
-#lrg-app .lrg-progress-wrap { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
-#lrg-app .lrg-progress-bar { flex: 1; height: 8px; background: #e6ecf5; border-radius: 99px; overflow: hidden; }
-#lrg-app .lrg-progress-fill { display: block; height: 100%; width: 0%; background: linear-gradient(90deg, #2563eb, #0f6e44); border-radius: 99px; transition: width .2s; }
-#lrg-app .lrg-progress-text { font-size: 12.5px; font-weight: 700; color: var(--lrg-ink-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
-#lrg-app .lrg-checklist { list-style: none; margin: 0 0 6px; padding: 0; }
+/* ---------- Checklist & progress ---------- */
+#lrg-app .lrg-checklist { list-style: none; margin: 0; padding: 0; }
 #lrg-app .lrg-checklist li { margin: 0; }
-#lrg-app .lrg-item { min-height: 52px; padding: 11px 12px; margin-bottom: 8px; }
-#lrg-app .lrg-item.lrg-group-req { border-left: 4px solid #d98a00; }
-#lrg-app .lrg-item.lrg-group-warn { border-color: #f0b8b4; background: #fffaf9; }
+#lrg-app .lrg-item { margin-bottom: 8px; }
+#lrg-app .lrg-progress-wrap { display: flex; align-items: center; gap: 12px; margin: 0 0 14px; }
+#lrg-app .lrg-progress-bar { flex: 1 1 auto; height: 8px; background: var(--lrg-fill); overflow: hidden; border-radius: 2px; }
+#lrg-app .lrg-progress-fill { display: block; height: 100%; width: 0%; background: var(--lrg-accent); transition: width .22s ease; }
+#lrg-app .lrg-progress-text { flex: none; font-size: 12px; font-weight: 600; color: var(--lrg-ink3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+#lrg-app .lrg-pathnote { margin: 0 0 14px; padding: 10px 12px; border-left: 2px solid var(--lrg-accent-line); background: var(--lrg-accent-soft); font-size: 12.5px; font-weight: 500; color: var(--lrg-ink2); line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
 
-/* Counsel textarea */
-#lrg-app .lrg-counsel { display: block; width: 100%; min-height: 340px; padding: 12px 13px; border: 1.5px solid var(--lrg-line); border-radius: 12px; font-family: inherit; font-size: 13.5px; line-height: 1.65; color: var(--lrg-ink); background: #fbfcfe; resize: vertical; white-space: pre-wrap; }
-#lrg-app .lrg-counsel:focus { outline: none; border-color: var(--lrg-primary); box-shadow: 0 0 0 3px rgba(29, 78, 216, .15); }
+/* ---------- Verdict ---------- */
+#lrg-app .lrg-verdict { padding: 15px 16px 14px; border: 1px solid var(--lrg-line2); border-left-width: 3px; border-radius: 6px; background: #FAFAFA; }
+#lrg-app .lrg-verdict-label { display: flex; align-items: flex-start; gap: 9px; font-size: 16.5px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.4; color: var(--lrg-ink); word-break: keep-all; overflow-wrap: anywhere; }
+#lrg-app .lrg-vdot { flex: none; width: 8px; height: 8px; margin-top: 8px; border-radius: 50%; background: currentColor; opacity: .85; }
+#lrg-app .lrg-verdict-detail { margin: 6px 0 0; font-size: 13px; line-height: 1.6; color: var(--lrg-ink2); word-break: keep-all; overflow-wrap: anywhere; }
 
-/* Buttons & toast */
-#lrg-app .lrg-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
-#lrg-app .lrg-btn { min-height: 50px; padding: 12px 18px; border-radius: 12px; font-size: 15px; font-weight: 700; cursor: pointer; border: 1.5px solid transparent; flex: 1 1 auto; text-align: center; line-height: 1.3; }
-#lrg-app .lrg-btn-primary { background: var(--lrg-primary); color: #ffffff; box-shadow: 0 2px 6px rgba(29, 78, 216, .25); }
-#lrg-app .lrg-btn-primary:active { background: var(--lrg-primary-deep); }
-#lrg-app .lrg-btn-ghost { background: #ffffff; color: var(--lrg-ink-2); border-color: var(--lrg-line); flex: 0 1 auto; }
-#lrg-app .lrg-btn:focus-visible { outline: 3px solid rgba(29, 78, 216, .4); outline-offset: 2px; }
-#lrg-app .lrg-toast { margin: 10px 0 0; font-size: 13px; font-weight: 700; color: var(--lrg-good); min-height: 1.4em; }
-#lrg-app .lrg-toast.lrg-toast-bad { color: var(--lrg-bad); }
+/* ---------- Tiles ---------- */
+#lrg-app .lrg-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 12px; border: 1px solid var(--lrg-line); border-radius: 6px; overflow: hidden; background: #FFFFFF; }
+#lrg-app .lrg-tile { min-width: 0; padding: 11px 12px 12px; border-top: 1px solid var(--lrg-line); }
+#lrg-app .lrg-tile:nth-child(-n+2) { border-top: 0; }
+#lrg-app .lrg-tile:nth-child(2n) { border-left: 1px solid var(--lrg-line); }
+#lrg-app .lrg-tile:last-child:nth-child(odd) { grid-column: 1 / -1; border-left: 0; }
+#lrg-app .lrg-tile-label { font-size: 11.5px; font-weight: 600; color: var(--lrg-ink3); line-height: 1.35; overflow-wrap: anywhere; }
+#lrg-app .lrg-tile-main { margin-top: 3px; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; color: var(--lrg-ink); font-variant-numeric: tabular-nums; line-height: 1.25; overflow-wrap: anywhere; }
+#lrg-app .lrg-tile-sub { margin-top: 3px; font-size: 11.5px; color: var(--lrg-ink3); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+#lrg-app .lrg-t-good .lrg-tile-main { color: var(--lrg-accent); }
+#lrg-app .lrg-t-warn .lrg-tile-main, #lrg-app .lrg-t-bad .lrg-tile-main { color: var(--lrg-red); }
+#lrg-app .lrg-t-none .lrg-tile-main { color: var(--lrg-ink3); }
 
-/* Disclaimer */
-#lrg-app .lrg-disclaimer { background: #ffffff; border: 1px dashed #b3c1d6; border-radius: 16px; padding: 16px 15px; margin-bottom: 4px; }
-#lrg-app .lrg-disclaimer h2 { display: block; font-size: 15px; font-weight: 800; margin: 0 0 8px; color: var(--lrg-navy); }
-#lrg-app .lrg-disclaimer ul { list-style: disc; margin: 0 0 10px; padding-left: 18px; font-size: 12.5px; line-height: 1.65; color: var(--lrg-ink-2); }
-#lrg-app .lrg-disclaimer li { margin-bottom: 4px; }
-#lrg-app .lrg-src { list-style: disc; margin: 0 0 10px; padding-left: 18px; font-size: 12.5px; line-height: 1.65; color: var(--lrg-ink-2); }
-#lrg-app .lrg-src a { color: var(--lrg-primary); text-decoration: underline; overflow-wrap: anywhere; word-break: break-all; }
-#lrg-app .lrg-meta { font-size: 11.5px; color: var(--lrg-ink-3); line-height: 1.55; }
+/* ---------- Issues ---------- */
+#lrg-app .lrg-issues { list-style: none; margin: 12px 0 0; padding: 0; }
+#lrg-app .lrg-issue { position: relative; padding: 9px 0 9px 14px; border-top: 1px solid var(--lrg-line); font-size: 12.5px; line-height: 1.6; color: var(--lrg-ink2); word-break: keep-all; overflow-wrap: anywhere; }
+#lrg-app .lrg-issue:first-child { border-top: 0; }
+#lrg-app .lrg-issue::before { content: ""; position: absolute; left: 0; top: 15px; width: 6px; height: 6px; border-radius: 50%; background: var(--lrg-ink3); }
+#lrg-app .lrg-issue-good::before { background: var(--lrg-accent); }
+#lrg-app .lrg-issue-warn::before, #lrg-app .lrg-issue-bad::before { background: var(--lrg-red); }
+#lrg-app .lrg-issue-info::before { background: var(--lrg-ink3); }
+#lrg-app .lrg-issue b { color: var(--lrg-ink); font-weight: 700; }
+#lrg-app .lrg-ico { display: none; }
 
-@media (min-width: 560px) {
-  #lrg-app { padding: 18px; }
-  #lrg-app .lrg-grid2 { grid-template-columns: 1fr 1fr; }
-  #lrg-app .lrg-hero { padding: 26px 24px 22px; }
-  #lrg-app .lrg-hero h1 { font-size: 27px; }
-  #lrg-app .lrg-card { padding: 22px 20px; }
+/* ---------- Statement (정산 명세서) ---------- */
+#lrg-app .lrg-net { background: var(--lrg-paper); border: 1px solid var(--lrg-line2); border-top: 3px solid var(--lrg-accent); border-radius: 8px; overflow: hidden; }
+#lrg-app .lrg-net-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 11px 18px; border-bottom: 1px solid var(--lrg-line); font-size: 13.5px; color: var(--lrg-ink2); line-height: 1.45; }
+#lrg-app .lrg-net-row > span:first-child { min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
+#lrg-app .lrg-net-row > span:last-child { flex: none; text-align: right; font-weight: 600; color: var(--lrg-ink); font-variant-numeric: tabular-nums; }
+#lrg-app .lrg-net-row:has(+ .lrg-net-total) { border-bottom: 0; }
+#lrg-app .lrg-sub-row > span:first-child { padding-left: 10px; color: var(--lrg-ink3); }
+#lrg-app .lrg-sub-row > span:last-child { font-weight: 500; color: var(--lrg-ink2); }
+#lrg-app .lrg-net-total { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 15px 18px 14px; border-top: 1px solid var(--lrg-ink); background: #FAFAFA; }
+#lrg-app .lrg-net-total-label { min-width: 0; font-size: 14px; font-weight: 700; color: var(--lrg-ink); }
+#lrg-app .lrg-net-total-value { flex: none; font-size: 29px; font-weight: 800; letter-spacing: -0.025em; color: var(--lrg-accent); font-variant-numeric: tabular-nums; white-space: nowrap; line-height: 1.15; }
+#lrg-app .lrg-net-zero .lrg-net-total-value { color: var(--lrg-ink3); }
+#lrg-app .lrg-net-neg .lrg-net-total-value { color: var(--lrg-red); }
+#lrg-app .lrg-net-note { margin: 10px 0 0; font-size: 12.5px; color: var(--lrg-ink2); line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
+#lrg-app .lrg-net-note.lrg-note-good { color: var(--lrg-accent-deep); }
+#lrg-app .lrg-net-note.lrg-note-warn { color: var(--lrg-red); }
+#lrg-app .lrg-net-note.lrg-note-bad { color: var(--lrg-red); font-weight: 600; }
+
+/* ---------- Buttons, toast, letters ---------- */
+#lrg-app .lrg-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; }
+#lrg-app .lrg-btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 48px; padding: 0 20px; border: 1px solid var(--lrg-accent); border-radius: 6px; background: var(--lrg-accent); color: #FFFFFF; font-size: 14px; font-weight: 700; line-height: 1.3; text-decoration: none; cursor: pointer; transition: background .12s, border-color .12s; }
+#lrg-app .lrg-btn:hover { background: var(--lrg-accent-deep); border-color: var(--lrg-accent-deep); }
+#lrg-app .lrg-btn:active { background: #093A30; }
+#lrg-app .lrg-btn:focus-visible { outline: 2px solid var(--lrg-accent); outline-offset: 3px; }
+#lrg-app .lrg-btn:disabled { background: var(--lrg-line); border-color: var(--lrg-line); color: var(--lrg-ink3); cursor: default; }
+#lrg-app .lrg-btn-ghost { background: #FFFFFF; color: var(--lrg-ink2); border-color: var(--lrg-line2); }
+#lrg-app .lrg-btn-ghost:hover { background: var(--lrg-fill); border-color: #9CA3AF; color: var(--lrg-ink); }
+#lrg-app .lrg-toast { margin: 10px 0 0; min-height: 1.4em; font-size: 12.5px; font-weight: 700; color: var(--lrg-accent); line-height: 1.45; }
+#lrg-app .lrg-toast.lrg-toast-bad { color: var(--lrg-red); }
+#lrg-app .lrg-counsel, #lrg-app .lrg-letter { display: block; width: 100%; min-height: 360px; margin-top: 4px; padding: 16px; border: 1px solid var(--lrg-line2); border-radius: 6px; background: #FFFFFF; font-family: inherit; font-size: 13.5px; line-height: 1.7; color: var(--lrg-ink); resize: vertical; white-space: pre-wrap; word-break: keep-all; overflow-wrap: anywhere; }
+#lrg-app .lrg-counsel:focus, #lrg-app .lrg-letter:focus { outline: none; border-color: var(--lrg-accent); box-shadow: 0 0 0 3px rgba(15, 92, 77, .18); }
+
+/* ---------- Footer / disclaimer ---------- */
+#lrg-app .lrg-disclaimer { margin-top: 36px; padding: 22px 0 0; border: 0; border-top: 1px solid var(--lrg-line2); border-radius: 0; background: none; }
+#lrg-app .lrg-disclaimer h2 { margin: 0 0 8px; font-size: 13px; font-weight: 800; letter-spacing: -0.005em; color: var(--lrg-ink); }
+#lrg-app .lrg-disclaimer ul { list-style: none; margin: 0 0 16px; padding: 0; }
+#lrg-app .lrg-disclaimer li { position: relative; padding: 7px 0 7px 14px; border-top: 1px solid var(--lrg-line); font-size: 12.5px; color: var(--lrg-ink2); line-height: 1.65; word-break: keep-all; overflow-wrap: anywhere; }
+#lrg-app .lrg-disclaimer li:first-child { border-top: 0; }
+#lrg-app .lrg-disclaimer li::before { content: ""; position: absolute; left: 0; top: 15px; width: 4px; height: 4px; background: var(--lrg-ink3); }
+#lrg-app .lrg-disclaimer li strong { color: var(--lrg-ink); font-weight: 700; }
+#lrg-app .lrg-src { list-style: none; margin: 0 0 14px; padding: 0; }
+#lrg-app .lrg-src li { padding: 7px 0; border-top: 1px solid var(--lrg-line); font-size: 12.5px; color: var(--lrg-ink2); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+#lrg-app .lrg-src li:first-child { border-top: 0; }
+#lrg-app .lrg-src a { color: var(--lrg-accent-deep); text-decoration: underline; text-underline-offset: 2px; word-break: break-all; }
+#lrg-app .lrg-meta { margin-top: 14px; font-size: 11.5px; color: var(--lrg-ink3); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+
+/* ---------- Mobile live summary bar ---------- */
+#lrg-app .lrg-mbar { display: none; }
+#lrg-app .lrg-verdict, #lrg-app .lrg-net { scroll-margin-top: 20px; }
+@media (max-width: 959px) {
+  #lrg-app { padding-bottom: 92px; }
+  #lrg-app .lrg-mbar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; background: #FFFFFF; border-top: 1px solid var(--lrg-line2); }
+  #lrg-app .lrg-mbar-info { flex: 1 1 auto; min-width: 0; }
+  #lrg-app .lrg-mbar-label { display: block; font-size: 11px; font-weight: 700; letter-spacing: .06em; color: var(--lrg-ink3); line-height: 1.3; }
+  #lrg-app .lrg-mbar-value { display: block; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: var(--lrg-accent); font-variant-numeric: tabular-nums; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #lrg-app .lrg-mbar-value.lrg-mbar-zero { color: var(--lrg-ink3); }
+  #lrg-app .lrg-mbar-value.lrg-mbar-text { font-size: 15px; letter-spacing: -0.01em; color: var(--lrg-ink); }
+  #lrg-app .lrg-mbar-btn { flex: none; min-height: 44px; padding: 0 15px; border: 1px solid var(--lrg-accent); border-radius: 6px; background: var(--lrg-accent); color: #FFFFFF; font-family: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; }
+  #lrg-app .lrg-mbar-btn:active { background: var(--lrg-accent-deep); }
+  #lrg-app .lrg-mbar-btn:focus-visible { outline: 2px solid var(--lrg-accent); outline-offset: 2px; }
 }
-@media (min-width: 700px) {
-  #lrg-app .lrg-tiles { grid-template-columns: repeat(3, 1fr); }
+@media (min-width: 760px) {
+  #lrg-app .lrg-checklist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; align-items: stretch; }
+  #lrg-app .lrg-checklist li { display: flex; }
+  #lrg-app .lrg-checklist .lrg-item { flex: 1; margin-bottom: 0; }
 }
+@media (max-width: 480px) {
+  #lrg-app { --lrg-pad: 14px; padding-bottom: 92px; }
+  #lrg-app .lrg-hero { padding: 28px 0 20px; }
+  #lrg-app .lrg-hero h1 { font-size: 27px; letter-spacing: -0.03em; }
+  #lrg-app .lrg-lead { font-size: 14.5px; }
+  #lrg-app .lrg-card > h2, #lrg-app .lrg-post > h2 { font-size: 15px; }
+  #lrg-app .lrg-net-total-value { font-size: 25px; }
+  #lrg-app .lrg-tile-main { font-size: 16px; }
+  #lrg-app .lrg-net-row { padding: 10px 14px; }
+  #lrg-app .lrg-net-total { padding: 13px 14px 12px; }
+  #lrg-app .lrg-counsel, #lrg-app .lrg-letter { min-height: 420px; padding: 13px; font-size: 13px; }
+  #lrg-app .lrg-actions .lrg-btn { flex: 1 1 100%; }
+}
+@media (max-width: 360px) {
+  #lrg-app .lrg-hero h1 { font-size: 24px; }
+  #lrg-app .lrg-net-total-value { font-size: 23px; }
+  #lrg-app .lrg-tile { padding: 10px 9px 11px; }
+  #lrg-app .lrg-tile-main { font-size: 15px; }
+  #lrg-app .lrg-check, #lrg-app .lrg-radio { gap: 9px; padding: 11px 10px; }
+  #lrg-app .lrg-check-text, #lrg-app .lrg-radio-text { font-size: 13.5px; }
+  #lrg-app .lrg-net-row { padding: 10px 12px; font-size: 13px; }
+  #lrg-app .lrg-net-total { padding: 12px 12px 11px; }
+}
+@media (min-width: 960px) {
+  #lrg-app { --lrg-pad: 28px; }
+  #lrg-app .lrg-hero { padding: 52px 0 30px; }
+  #lrg-app .lrg-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 44px; align-items: start; }
+  #lrg-app .lrg-aside { position: sticky; top: 24px; }
+}
+@media (min-width: 1100px) {
+  #lrg-app .lrg-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 470px); }
+}
+#lrg-app .lrg-verdict-eligible { background: var(--lrg-accent-soft); border-color: var(--lrg-accent-line); border-left-color: var(--lrg-accent); }
+#lrg-app .lrg-verdict-eligible .lrg-verdict-label { color: var(--lrg-accent-deep); }
+#lrg-app .lrg-verdict-exception { background: var(--lrg-red-soft); border-color: var(--lrg-red-line); border-left-color: var(--lrg-red); }
+#lrg-app .lrg-verdict-exception .lrg-verdict-label { color: #8F1D14; }
+#lrg-app .lrg-verdict-general { background: #FAFAFA; border-color: var(--lrg-line2); border-left-color: var(--lrg-line2); }
+#lrg-app .lrg-verdict-general .lrg-verdict-label { color: var(--lrg-ink); }
+#lrg-app .lrg-verdict-need-input { background: #FAFAFA; border-color: var(--lrg-line2); border-left-color: var(--lrg-line2); }
+#lrg-app .lrg-verdict-need-input .lrg-verdict-label { color: var(--lrg-ink); }
 </style>
 
 <div id="lrg-app" class="lrg-app">
 
-  <header class="lrg-hero">
+<header class="lrg-hero">
     <div class="lrg-badges">
       <span class="lrg-badge">무료 도구</span>
       <span class="lrg-badge">서버 전송 없음</span>
@@ -205,261 +282,286 @@ body.lrg-standalone { margin: 0; padding: 12px 0; background: #e8edf5; }
     <div class="lrg-todaybar">근거: 소비자분쟁해결기준 개정(공정위 2026-12-28 발표 · 2026-12-31 시행) · 기준일 <span id="lrg-today">오늘</span> · 참고용</div>
   </header>
 
-  <!-- ===== 1. 사건 정보와 요건·예외 체크 ===== -->
-  <section class="lrg-card" aria-labelledby="lrg-h-case">
-    <h2 id="lrg-h-case"><span class="lrg-step">1</span>사건 정보와 요건·예외 체크</h2>
-    <p class="lrg-desc">네 가지 날짜를 구분해 적어 두면 시행 전후 경과규정을 확인하기 쉽고, 1372 상담 문안에도 그대로 들어갑니다. 아래 요건은 모두 해당해야 200% 배상 기준을 검토할 수 있습니다.</p>
+  <div class="lrg-layout">
+    <div class="lrg-col-main">
 
-    <div class="lrg-grid2">
-      <div class="lrg-field">
-        <label for="lrg-booking-date">예약일 <span class="lrg-opt">선택</span></label>
-        <input type="date" id="lrg-booking-date" class="lrg-input" autocomplete="off">
-      </div>
-      <div class="lrg-field">
-        <label for="lrg-announce-date">행사계획 발표일 <span class="lrg-opt">선택</span></label>
-        <input type="date" id="lrg-announce-date" class="lrg-input" autocomplete="off">
-      </div>
-      <div class="lrg-field">
-        <label for="lrg-cancel-date">업소 취소 통보일 <span class="lrg-opt">선택</span></label>
-        <input type="date" id="lrg-cancel-date" class="lrg-input" autocomplete="off">
-      </div>
-      <div class="lrg-field">
-        <label for="lrg-stay-date">숙박 예정일 <span class="lrg-opt">선택</span></label>
-        <input type="date" id="lrg-stay-date" class="lrg-input" autocomplete="off">
-      </div>
-    </div>
-    <p class="lrg-help" style="margin:-6px 0 16px;">취소 통보일은 업소가 계약을 해제해 알린 날입니다. 예약 플랫폼 알림·문자·이메일의 발신 시각을 기준으로 적으세요.</p>
+      <!-- ===== 1. 사건 정보와 요건·예외 체크 ===== -->
+      <section class="lrg-card" aria-labelledby="lrg-h-case">
+        <h2 id="lrg-h-case"><span class="lrg-step">01</span>사건 정보와 요건·예외 체크</h2>
+        <p class="lrg-desc">네 가지 날짜를 구분해 적어 두면 시행 전후 경과규정을 확인하기 쉽고, 1372 상담 문안에도 그대로 들어갑니다. 아래 요건은 모두 해당해야 200% 배상 기준을 검토할 수 있습니다.</p>
 
-    <fieldset class="lrg-fieldset">
-      <legend>200% 배상 요건 — 모두 해당해야 합니다</legend>
-
-      <label class="lrg-check">
-        <input type="checkbox" id="lrg-req-event">
-        <span class="lrg-checkbox-ui"></span>
-        <span class="lrg-check-text"><b>대상 행사</b> — 지역축제·공연·체육행사다
-          <small>「재난 및 안전관리 기본법 시행령」 제73조의10 제1항 제1호 가~다목. 공연은 순간 최대 인원 5천 명 이상 예상 및 재해대처계획·재해예방조치 대상 시설·장소</small>
-        </span>
-      </label>
-
-      <label class="lrg-check">
-        <input type="checkbox" id="lrg-req-area">
-        <span class="lrg-checkbox-ui"></span>
-        <span class="lrg-check-text"><b>숙소 위치</b> — 행사가 개최되는 지방자치단체 안 숙박업소다
-          <small>행사장과 가까운지만이 아니라, 숙소 주소가 행사 개최 지자체 안에 있어야 합니다</small>
-        </span>
-      </label>
-
-      <label class="lrg-check">
-        <input type="checkbox" id="lrg-req-after">
-        <span class="lrg-checkbox-ui"></span>
-        <span class="lrg-check-text"><b>해제 시점·주체</b> — 행사계획 발표 이후 숙박업소가 계약을 해제했다
-          <small>소비자가 직접 취소한 경우는 해당하지 않습니다. 발표일과 취소 통보일을 비교하세요</small>
-        </span>
-      </label>
-
-      <label class="lrg-check">
-        <input type="checkbox" id="lrg-req-noCause">
-        <span class="lrg-checkbox-ui"></span>
-        <span class="lrg-check-text"><b>정당한 사유 없음</b> — 아래 4가지 예외 사유에 해당하지 않는다
-          <small>업소가 밝힌 사유가 예외 조건을 모두 충족하면 200% 배상 대상에서 빠집니다</small>
-        </span>
-      </label>
-    </fieldset>
-
-    <fieldset class="lrg-fieldset">
-      <legend>업소가 밝힌 사유가 아래 예외(정당한 사유)에 해당하나요?</legend>
-
-      <label class="lrg-check">
-        <input type="checkbox" id="lrg-exc-closed">
-        <span class="lrg-checkbox-ui"></span>
-        <span class="lrg-check-text"><b>숙박시설 전체 영업 불가</b>
-          <small>예약한 날에 시설 전체를 운영할 수 없는 사정이 있는 경우</small>
-        </span>
-      </label>
-
-      <label class="lrg-check">
-        <input type="checkbox" id="lrg-exc-room">
-        <span class="lrg-checkbox-ui"></span>
-        <span class="lrg-check-text"><b>예약 객실 이용 불가</b>
-          <small>객실을 쓸 수 없는 객관적 사정 + 동급 잔여 객실 없음 + 그날 실제로 해당 객실을 숙박에 사용하지 않음 — 세 가지 모두</small>
-        </span>
-      </label>
-
-      <label class="lrg-check">
-        <input type="checkbox" id="lrg-exc-overbook">
-        <span class="lrg-checkbox-ui"></span>
-        <span class="lrg-check-text"><b>초과예약</b>
-          <small>인지한 때부터 24시간 이내 소비자에게 통보 + 같은 날짜·동일 유형 객실을 당초 계약보다 높은 요금으로 판매하지 않음 — 둘 다</small>
-        </span>
-      </label>
-
-      <label class="lrg-check">
-        <input type="checkbox" id="lrg-exc-alternative">
-        <span class="lrg-checkbox-ui"></span>
-        <span class="lrg-check-text"><b>대체 숙소 제공 등 피해 보전</b>
-          <small>같은 지역에서 동급 이상의 대체 숙박을 제공하는 등 소비자 피해 보전을 게을리하지 않은 경우</small>
-        </span>
-      </label>
-    </fieldset>
-  </section>
-
-  <!-- ===== 2. 판별 결과 ===== -->
-  <section class="lrg-card" aria-labelledby="lrg-h-judge">
-    <h2 id="lrg-h-judge"><span class="lrg-step">2</span>200% 배상 해당 여부 판별 결과</h2>
-
-    <div id="lrg-verdict" class="lrg-verdict lrg-verdict-need-input" role="status" aria-live="polite">
-      <div class="lrg-verdict-label"><span class="lrg-vdot"></span><span id="lrg-verdict-label">요건을 체크하면 판정이 표시됩니다</span></div>
-      <p class="lrg-verdict-detail" id="lrg-verdict-detail">4가지 요건과 업소가 밝힌 예외 사유를 체크하면 200% 배상 가능성을 판단합니다.</p>
-    </div>
-
-    <div class="lrg-tiles">
-      <div class="lrg-tile lrg-t-none" id="lrg-tile-req">
-        <div class="lrg-tile-label">요건 충족</div>
-        <div class="lrg-tile-main" id="lrg-tile-req-main">0 / 4</div>
-        <div class="lrg-tile-sub" id="lrg-tile-req-sub">미확인 4개</div>
-      </div>
-      <div class="lrg-tile lrg-t-none" id="lrg-tile-exc">
-        <div class="lrg-tile-label">예외 사유</div>
-        <div class="lrg-tile-main" id="lrg-tile-exc-main">해당 없음</div>
-        <div class="lrg-tile-sub" id="lrg-tile-exc-sub">정당한 사유 4가지</div>
-      </div>
-      <div class="lrg-tile lrg-t-none" id="lrg-tile-act">
-        <div class="lrg-tile-label">취소 통보일 · 시행일</div>
-        <div class="lrg-tile-main" id="lrg-tile-act-main">미입력</div>
-        <div class="lrg-tile-sub" id="lrg-tile-act-sub">개정 기준 시행일 2026-12-31</div>
-      </div>
-    </div>
-
-    <ul class="lrg-issues" id="lrg-issues"></ul>
-  </section>
-
-  <!-- ===== 3. 초과예약 24시간 계산기 ===== -->
-  <section class="lrg-card" aria-labelledby="lrg-h-overbook">
-    <h2 id="lrg-h-overbook"><span class="lrg-step">3</span>초과예약 24시간 통보 계산기 <span class="lrg-opt">선택</span></h2>
-    <p class="lrg-desc">업소가 초과예약이라는 사실을 안 시각부터 24시간 이내에 소비자에게 통보해야 초과예약 예외의 첫째 조건을 충족합니다. 시각을 넣으면 경과 시간과 24시간 초과 여부를 계산합니다.</p>
-
-    <div class="lrg-grid2">
-      <div class="lrg-field">
-        <label for="lrg-observe-at">업소가 초과예약을 인지한 시각 <span class="lrg-opt">선택</span></label>
-        <input type="datetime-local" id="lrg-observe-at" class="lrg-input" autocomplete="off">
-      </div>
-      <div class="lrg-field">
-        <label for="lrg-notify-at">소비자에게 통보한 시각 <span class="lrg-opt">선택</span></label>
-        <input type="datetime-local" id="lrg-notify-at" class="lrg-input" autocomplete="off">
-      </div>
-    </div>
-    <p class="lrg-help" style="margin:-6px 0 14px;">예: 1월 2일 15:00에 인지했다면 1월 3일 15:00까지 통보해야 24시간 이내입니다. 정확히 24시간(1,440분)도 이내에 포함됩니다.</p>
-
-    <div class="lrg-tiles">
-      <div class="lrg-tile lrg-t-none" id="lrg-tile-elapsed">
-        <div class="lrg-tile-label">경과 시간</div>
-        <div class="lrg-tile-main" id="lrg-tile-elapsed-main">—</div>
-        <div class="lrg-tile-sub" id="lrg-tile-elapsed-sub">업소 인지 → 소비자 통보</div>
-      </div>
-      <div class="lrg-tile lrg-t-none" id="lrg-tile-notice">
-        <div class="lrg-tile-label">24시간 통보 요건</div>
-        <div class="lrg-tile-main" id="lrg-tile-notice-main">—</div>
-        <div class="lrg-tile-sub" id="lrg-tile-notice-sub">24시간 이내 통보여야 예외</div>
-      </div>
-    </div>
-    <p class="lrg-net-note" id="lrg-overbook-note">업소가 초과예약을 인지한 시각부터 24시간 이내에 소비자에게 통보해야 예외로 인정됩니다. 통보가 제때 이뤄졌더라도 같은 날짜·동일 유형의 객실을 원래 계약보다 높은 요금으로 판매하지 않았어야 합니다.</p>
-  </section>
-
-  <!-- ===== 4. 청구액 계산기 ===== -->
-  <section class="lrg-card" aria-labelledby="lrg-h-money">
-    <h2 id="lrg-h-money"><span class="lrg-step">4</span>청구액 계산기 (계약금 환급 + 200% 배상)</h2>
-    <p class="lrg-desc">배상금은 총 숙박요금의 200%이고, 이미 낸 계약금은 별도로 돌려받는 몫입니다. 계약금을 이미 환급받았다면 같은 돈을 두 번 더하지 않도록 추가 협의액에서 빼서 계산합니다.</p>
-
-    <div class="lrg-grid2">
-      <div class="lrg-field">
-        <label for="lrg-total-fee">총 숙박요금 (원)</label>
-        <div class="lrg-input-wrap">
-          <input type="text" id="lrg-total-fee" class="lrg-input lrg-has-unit lrg-amount" data-money="totalFee" inputmode="numeric" autocomplete="off" placeholder="예: 200,000">
-          <span class="lrg-unit">원</span>
+        <div class="lrg-grid2">
+          <div class="lrg-field">
+            <label for="lrg-booking-date">예약일 <span class="lrg-opt">선택</span></label>
+            <input type="date" id="lrg-booking-date" class="lrg-input" autocomplete="off">
+          </div>
+          <div class="lrg-field">
+            <label for="lrg-announce-date">행사계획 발표일 <span class="lrg-opt">선택</span></label>
+            <input type="date" id="lrg-announce-date" class="lrg-input" autocomplete="off">
+          </div>
+          <div class="lrg-field">
+            <label for="lrg-cancel-date">업소 취소 통보일 <span class="lrg-opt">선택</span></label>
+            <input type="date" id="lrg-cancel-date" class="lrg-input" autocomplete="off">
+          </div>
+          <div class="lrg-field">
+            <label for="lrg-stay-date">숙박 예정일 <span class="lrg-opt">선택</span></label>
+            <input type="date" id="lrg-stay-date" class="lrg-input" autocomplete="off">
+          </div>
         </div>
-        <p class="lrg-fielderr" id="lrg-err-totalFee">음수 금액은 입력할 수 없습니다. 0 이상의 금액을 입력하세요.</p>
-      </div>
-      <div class="lrg-field">
-        <label for="lrg-deposit">이미 낸 계약금 (원)</label>
-        <div class="lrg-input-wrap">
-          <input type="text" id="lrg-deposit" class="lrg-input lrg-has-unit lrg-amount" data-money="deposit" inputmode="numeric" autocomplete="off" placeholder="예: 50,000">
-          <span class="lrg-unit">원</span>
+        <p class="lrg-help" style="margin:-6px 0 16px;">취소 통보일은 업소가 계약을 해제해 알린 날입니다. 예약 플랫폼 알림·문자·이메일의 발신 시각을 기준으로 적으세요.</p>
+
+        <fieldset class="lrg-fieldset">
+          <legend>200% 배상 요건 — 모두 해당해야 합니다</legend>
+
+          <label class="lrg-check">
+            <input type="checkbox" id="lrg-req-event">
+            <span class="lrg-checkbox-ui"></span>
+            <span class="lrg-check-text"><b>대상 행사</b> — 지역축제·공연·체육행사다
+              <small>「재난 및 안전관리 기본법 시행령」 제73조의10 제1항 제1호 가~다목. 공연은 순간 최대 인원 5천 명 이상 예상 및 재해대처계획·재해예방조치 대상 시설·장소</small>
+            </span>
+          </label>
+
+          <label class="lrg-check">
+            <input type="checkbox" id="lrg-req-area">
+            <span class="lrg-checkbox-ui"></span>
+            <span class="lrg-check-text"><b>숙소 위치</b> — 행사가 개최되는 지방자치단체 안 숙박업소다
+              <small>행사장과 가까운지만이 아니라, 숙소 주소가 행사 개최 지자체 안에 있어야 합니다</small>
+            </span>
+          </label>
+
+          <label class="lrg-check">
+            <input type="checkbox" id="lrg-req-after">
+            <span class="lrg-checkbox-ui"></span>
+            <span class="lrg-check-text"><b>해제 시점·주체</b> — 행사계획 발표 이후 숙박업소가 계약을 해제했다
+              <small>소비자가 직접 취소한 경우는 해당하지 않습니다. 발표일과 취소 통보일을 비교하세요</small>
+            </span>
+          </label>
+
+          <label class="lrg-check">
+            <input type="checkbox" id="lrg-req-noCause">
+            <span class="lrg-checkbox-ui"></span>
+            <span class="lrg-check-text"><b>정당한 사유 없음</b> — 아래 4가지 예외 사유에 해당하지 않는다
+              <small>업소가 밝힌 사유가 예외 조건을 모두 충족하면 200% 배상 대상에서 빠집니다</small>
+            </span>
+          </label>
+        </fieldset>
+
+        <fieldset class="lrg-fieldset">
+          <legend>업소가 밝힌 사유가 아래 예외(정당한 사유)에 해당하나요?</legend>
+
+          <label class="lrg-check">
+            <input type="checkbox" id="lrg-exc-closed">
+            <span class="lrg-checkbox-ui"></span>
+            <span class="lrg-check-text"><b>숙박시설 전체 영업 불가</b>
+              <small>예약한 날에 시설 전체를 운영할 수 없는 사정이 있는 경우</small>
+            </span>
+          </label>
+
+          <label class="lrg-check">
+            <input type="checkbox" id="lrg-exc-room">
+            <span class="lrg-checkbox-ui"></span>
+            <span class="lrg-check-text"><b>예약 객실 이용 불가</b>
+              <small>객실을 쓸 수 없는 객관적 사정 + 동급 잔여 객실 없음 + 그날 실제로 해당 객실을 숙박에 사용하지 않음 — 세 가지 모두</small>
+            </span>
+          </label>
+
+          <label class="lrg-check">
+            <input type="checkbox" id="lrg-exc-overbook">
+            <span class="lrg-checkbox-ui"></span>
+            <span class="lrg-check-text"><b>초과예약</b>
+              <small>인지한 때부터 24시간 이내 소비자에게 통보 + 같은 날짜·동일 유형 객실을 당초 계약보다 높은 요금으로 판매하지 않음 — 둘 다</small>
+            </span>
+          </label>
+
+          <label class="lrg-check">
+            <input type="checkbox" id="lrg-exc-alternative">
+            <span class="lrg-checkbox-ui"></span>
+            <span class="lrg-check-text"><b>대체 숙소 제공 등 피해 보전</b>
+              <small>같은 지역에서 동급 이상의 대체 숙박을 제공하는 등 소비자 피해 보전을 게을리하지 않은 경우</small>
+            </span>
+          </label>
+        </fieldset>
+      </section>
+
+      <!-- ===== 3. 초과예약 24시간 계산기 ===== -->
+      <section class="lrg-card" aria-labelledby="lrg-h-overbook">
+        <h2 id="lrg-h-overbook"><span class="lrg-step">02</span>초과예약 24시간 통보 계산기 <span class="lrg-opt">선택</span></h2>
+        <p class="lrg-desc">업소가 초과예약이라는 사실을 안 시각부터 24시간 이내에 소비자에게 통보해야 초과예약 예외의 첫째 조건을 충족합니다. 시각을 넣으면 경과 시간과 24시간 초과 여부를 계산합니다.</p>
+
+        <div class="lrg-grid2">
+          <div class="lrg-field">
+            <label for="lrg-observe-at">업소가 초과예약을 인지한 시각 <span class="lrg-opt">선택</span></label>
+            <input type="datetime-local" id="lrg-observe-at" class="lrg-input" autocomplete="off">
+          </div>
+          <div class="lrg-field">
+            <label for="lrg-notify-at">소비자에게 통보한 시각 <span class="lrg-opt">선택</span></label>
+            <input type="datetime-local" id="lrg-notify-at" class="lrg-input" autocomplete="off">
+          </div>
         </div>
-        <p class="lrg-fielderr" id="lrg-err-deposit">이미 낸 계약금이 총 숙박요금보다 큽니다. 금액을 확인하세요.</p>
+        <p class="lrg-help" style="margin:-6px 0 14px;">예: 1월 2일 15:00에 인지했다면 1월 3일 15:00까지 통보해야 24시간 이내입니다. 정확히 24시간(1,440분)도 이내에 포함됩니다.</p>
+
+        <div class="lrg-tiles">
+          <div class="lrg-tile lrg-t-none" id="lrg-tile-elapsed">
+            <div class="lrg-tile-label">경과 시간</div>
+            <div class="lrg-tile-main" id="lrg-tile-elapsed-main">—</div>
+            <div class="lrg-tile-sub" id="lrg-tile-elapsed-sub">업소 인지 → 소비자 통보</div>
+          </div>
+          <div class="lrg-tile lrg-t-none" id="lrg-tile-notice">
+            <div class="lrg-tile-label">24시간 통보 요건</div>
+            <div class="lrg-tile-main" id="lrg-tile-notice-main">—</div>
+            <div class="lrg-tile-sub" id="lrg-tile-notice-sub">24시간 이내 통보여야 예외</div>
+          </div>
+        </div>
+        <p class="lrg-net-note" id="lrg-overbook-note">업소가 초과예약을 인지한 시각부터 24시간 이내에 소비자에게 통보해야 예외로 인정됩니다. 통보가 제때 이뤄졌더라도 같은 날짜·동일 유형의 객실을 원래 계약보다 높은 요금으로 판매하지 않았어야 합니다.</p>
+      </section>
+
+      <!-- ===== 4. 청구액 계산기 ===== -->
+      <section class="lrg-card" aria-labelledby="lrg-h-money">
+        <h2 id="lrg-h-money"><span class="lrg-step">03</span>청구액 계산기 (계약금 환급 + 200% 배상)</h2>
+        <p class="lrg-desc">배상금은 총 숙박요금의 200%이고, 이미 낸 계약금은 별도로 돌려받는 몫입니다. 계약금을 이미 환급받았다면 같은 돈을 두 번 더하지 않도록 추가 협의액에서 빼서 계산합니다.</p>
+
+        <div class="lrg-grid2">
+          <div class="lrg-field">
+            <label for="lrg-total-fee">총 숙박요금 (원)</label>
+            <div class="lrg-input-wrap">
+              <input type="text" id="lrg-total-fee" class="lrg-input lrg-has-unit lrg-amount" data-money="totalFee" inputmode="numeric" autocomplete="off" placeholder="예: 200,000">
+              <span class="lrg-unit">원</span>
+            </div>
+            <p class="lrg-fielderr" id="lrg-err-totalFee">음수 금액은 입력할 수 없습니다. 0 이상의 금액을 입력하세요.</p>
+          </div>
+          <div class="lrg-field">
+            <label for="lrg-deposit">이미 낸 계약금 (원)</label>
+            <div class="lrg-input-wrap">
+              <input type="text" id="lrg-deposit" class="lrg-input lrg-has-unit lrg-amount" data-money="deposit" inputmode="numeric" autocomplete="off" placeholder="예: 50,000">
+              <span class="lrg-unit">원</span>
+            </div>
+            <p class="lrg-fielderr" id="lrg-err-deposit">이미 낸 계약금이 총 숙박요금보다 큽니다. 금액을 확인하세요.</p>
+          </div>
+        </div>
+
+        <label class="lrg-check" style="margin-bottom:14px;">
+          <input type="checkbox" id="lrg-deposit-refunded">
+          <span class="lrg-checkbox-ui"></span>
+          <span class="lrg-check-text">업소가 <b>계약금을 이미 환급</b>했다
+            <small>환급받은 계약금은 총 합계에만 표시하고, 추가 청구 협의액에서는 빼고 계산합니다</small>
+          </span>
+        </label>
+
+    
+      </section>
+
+    </div>
+
+    <aside class="lrg-aside" id="lrg-aside" aria-label="판정 결과와 청구액">
+
+      <!-- ===== 2. 판별 결과 ===== -->
+      <section class="lrg-card" aria-labelledby="lrg-h-judge">
+        <div class="lrg-kicker">실시간 진단</div>
+        <h2 id="lrg-h-judge">200% 배상 해당 여부 판별 결과</h2>
+
+        <div id="lrg-verdict" class="lrg-verdict lrg-verdict-need-input" role="status" aria-live="polite">
+          <div class="lrg-verdict-label"><span class="lrg-vdot"></span><span id="lrg-verdict-label">요건을 체크하면 판정이 표시됩니다</span></div>
+          <p class="lrg-verdict-detail" id="lrg-verdict-detail">4가지 요건과 업소가 밝힌 예외 사유를 체크하면 200% 배상 가능성을 판단합니다.</p>
+        </div>
+
+        <div class="lrg-tiles">
+          <div class="lrg-tile lrg-t-none" id="lrg-tile-req">
+            <div class="lrg-tile-label">요건 충족</div>
+            <div class="lrg-tile-main" id="lrg-tile-req-main">0 / 4</div>
+            <div class="lrg-tile-sub" id="lrg-tile-req-sub">미확인 4개</div>
+          </div>
+          <div class="lrg-tile lrg-t-none" id="lrg-tile-exc">
+            <div class="lrg-tile-label">예외 사유</div>
+            <div class="lrg-tile-main" id="lrg-tile-exc-main">해당 없음</div>
+            <div class="lrg-tile-sub" id="lrg-tile-exc-sub">정당한 사유 4가지</div>
+          </div>
+          <div class="lrg-tile lrg-t-none" id="lrg-tile-act">
+            <div class="lrg-tile-label">취소 통보일 · 시행일</div>
+            <div class="lrg-tile-main" id="lrg-tile-act-main">미입력</div>
+            <div class="lrg-tile-sub" id="lrg-tile-act-sub">개정 기준 시행일 2026-12-31</div>
+          </div>
+        </div>
+
+        <ul class="lrg-issues" id="lrg-issues"></ul>
+      </section>
+
+      <section class="lrg-card" aria-label="청구액 정산">
+        <div class="lrg-kicker">정산 명세서</div>
+        <h2>청구액 정산</h2>
+      <div class="lrg-net" aria-live="polite">
+            <div class="lrg-net-row"><span>총 숙박요금</span><span id="lrg-money-totalFee">—</span></div>
+            <div class="lrg-net-row"><span>총요금 200% 배상금</span><span id="lrg-money-compensation">—</span></div>
+            <div class="lrg-net-row"><span>계약금 환급액</span><span id="lrg-money-depositRefund">—</span></div>
+            <div class="lrg-net-row"><span>총 합계 (계약금 환급 + 배상금)</span><span id="lrg-money-total">—</span></div>
+            <div class="lrg-net-total" id="lrg-money-additional">
+              <span class="lrg-net-total-label">추가 청구 협의액</span>
+              <span class="lrg-net-total-value" id="lrg-money-additional-value">—</span>
+            </div>
+          </div>
+          <p class="lrg-net-note" id="lrg-money-note">총 숙박요금을 입력하면 계약금 환급과 200% 배상금을 계산합니다. 예: 총요금 200,000원, 계약금 50,000원 → 환급 50,000원 + 배상 400,000원 = 합계 450,000원.</p>
+      </section>
+
+    </aside>
+  </div>
+
+    <!-- ===== 5. 증빙 체크리스트 ===== -->
+    <section class="lrg-card lrg-post" aria-labelledby="lrg-h-check">
+      <h2 id="lrg-h-check"><span class="lrg-step">04</span>증빙 체크리스트</h2>
+      <p class="lrg-pathnote" id="lrg-list-note">4가지 요건과 예외 사유를 체크하면 조건에 맞는 증빙 목록이 정리됩니다.</p>
+
+      <div class="lrg-progress-wrap">
+        <div class="lrg-progress-bar" role="progressbar" aria-label="증빙 체크리스트 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="lrg-progress-bar"><span class="lrg-progress-fill" id="lrg-progress-fill"></span></div>
+        <span class="lrg-progress-text" id="lrg-progress-text">0 / 0 완료</span>
       </div>
-    </div>
 
-    <label class="lrg-check" style="margin-bottom:14px;">
-      <input type="checkbox" id="lrg-deposit-refunded">
-      <span class="lrg-checkbox-ui"></span>
-      <span class="lrg-check-text">업소가 <b>계약금을 이미 환급</b>했다
-        <small>환급받은 계약금은 총 합계에만 표시하고, 추가 청구 협의액에서는 빼고 계산합니다</small>
-      </span>
-    </label>
+      <ul class="lrg-checklist" id="lrg-checklist"></ul>
 
-    <div class="lrg-net" aria-live="polite">
-      <div class="lrg-net-row"><span>총 숙박요금</span><span id="lrg-money-totalFee">—</span></div>
-      <div class="lrg-net-row"><span>총요금 200% 배상금</span><span id="lrg-money-compensation">—</span></div>
-      <div class="lrg-net-row"><span>계약금 환급액</span><span id="lrg-money-depositRefund">—</span></div>
-      <div class="lrg-net-row"><span>총 합계 (계약금 환급 + 배상금)</span><span id="lrg-money-total">—</span></div>
-      <div class="lrg-net-total" id="lrg-money-additional">
-        <span class="lrg-net-total-label">추가 청구 협의액</span>
-        <span class="lrg-net-total-value" id="lrg-money-additional-value">—</span>
+      <div class="lrg-actions">
+        <button type="button" class="lrg-btn lrg-btn-ghost" id="lrg-reset">체크 초기화</button>
       </div>
+    </section>
+
+    <!-- ===== 6. 1372 상담 문안 ===== -->
+    <section class="lrg-card lrg-post" aria-labelledby="lrg-h-counsel">
+      <h2 id="lrg-h-counsel"><span class="lrg-step">05</span>1372 상담 문안 자동 생성</h2>
+      <p class="lrg-desc">위에서 입력한 네 날짜, 금액, 요건·예외 판별 결과, 초과예약 통보 계산이 그대로 들어간 상담 문안입니다. 복사해서 1372 소비자상담센터 전화·상담 신청에 붙여넣어 쓰세요.</p>
+
+      <textarea id="lrg-counsel" class="lrg-counsel" readonly rows="16" aria-label="1372 상담 문안 미리보기"></textarea>
+
+      <div class="lrg-actions">
+        <button type="button" class="lrg-btn lrg-btn-primary" id="lrg-copy">1372 상담 문안 복사</button>
+      </div>
+      <p class="lrg-toast" id="lrg-toast" role="status" aria-live="polite"></p>
+    </section>
+
+    <!-- ===== 면책 및 출처 ===== -->
+    <section class="lrg-disclaimer" aria-labelledby="lrg-h-disc">
+      <h2 id="lrg-h-disc">면책 및 참고 안내</h2>
+      <ul>
+        <li>이 도구의 판정·계산 결과는 입력값을 바탕으로 한 <strong>참고용 정리</strong>이며 법적 효력이 없습니다.</li>
+        <li>소비자분쟁해결기준은 소비자기본법 제16조에 따른 <strong>합의·권고 기준</strong>으로, 법적 강제력이나 자동 지급이 보장되는 금액이 아닙니다. 당사자 사이에 분쟁 해결 방법에 대한 별도 의사표시가 없을 때 적용됩니다.</li>
+        <li>개정 기준은 공정위가 2026년 12월 28일 확정 발표했고 <strong>2026년 12월 31일 시행</strong>합니다.</li>
+        <li>시행 전 계약·취소에 관한 경과규정은 12월 28일 보도자료에 별도 명시되지 않았습니다. 예약일·행사계획 발표일·취소 통보일·숙박 예정일을 구분해 국가법령정보센터의 소비자분쟁해결기준 고시 원문 또는 1372에서 확인하세요.</li>
+        <li>대상 행사는 「재난 및 안전관리 기본법 시행령」 제73조의10 제1항 제1호 가~다목의 지역축제·공연·체육행사입니다. 공연은 순간 최대 인원 5천 명 이상 예상 및 재해대처계획·재해예방조치 대상 시설·장소입니다.</li>
+        <li>최종 적용과 배상 여부는 숙박업소·예약 플랫폼 협의, 1372 소비자상담센터 상담, 한국소비자원 피해구제 기준에 따릅니다.</li>
+        <li>입력값은 어느 서버로도 전송·저장되지 않으며 브라우저 안에서만 계산됩니다. 증빙 체크리스트 진행 상태만 이 기기의 브라우저 저장소에 저장됩니다.</li>
+      </ul>
+      <h2>출처</h2>
+      <ul class="lrg-src">
+        <li><a href="https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&amp;key=12&amp;nttSn=48394" target="_blank" rel="noopener noreferrer">공정거래위원회 보도자료 — 소비자분쟁해결기준 개정·시행 (2026-12-28 등록, 2026-12-31 시행)</a></li>
+        <li><a href="https://eiec.kdi.re.kr/policy/materialView.do?num=289617" target="_blank" rel="noopener noreferrer">KDI 경제교육·정보센터 — 소비자분쟁해결기준 개정안 행정예고 자료 (2026-11-16)</a></li>
+        <li><a href="https://unclepick.com/lodging-cancellation-200-percent-compensation-proposal-2026/" target="_blank" rel="noopener noreferrer">Unclepick — 숙박 예약 취소 배상 200% 적용 조건·예외·시행 시점 정리 (2026-12-28)</a></li>
+      </ul>
+      <p class="lrg-meta">근거: 소비자기본법 제16조 / 소비자분쟁해결기준(숙박업) 개정 · 공정위 2026-12-28 발표 · 2026-12-31 시행 / 재난 및 안전관리 기본법 시행령 제73조의10 제1항 제1호 · 2026-12 기준</p>
+    </section>
+
+  <div class="lrg-mbar" id="lrg-mbar" role="region" aria-label="실시간 요약">
+    <div class="lrg-mbar-info">
+      <span class="lrg-mbar-label" id="lrg-mbar-label">추가 청구 협의액</span>
+      <span class="lrg-mbar-value" id="lrg-mbar-value">—</span>
     </div>
-    <p class="lrg-net-note" id="lrg-money-note">총 숙박요금을 입력하면 계약금 환급과 200% 배상금을 계산합니다. 예: 총요금 200,000원, 계약금 50,000원 → 환급 50,000원 + 배상 400,000원 = 합계 450,000원.</p>
-  </section>
-
-  <!-- ===== 5. 증빙 체크리스트 ===== -->
-  <section class="lrg-card" aria-labelledby="lrg-h-check">
-    <h2 id="lrg-h-check"><span class="lrg-step">5</span>증빙 체크리스트</h2>
-    <p class="lrg-pathnote" id="lrg-list-note">4가지 요건과 예외 사유를 체크하면 조건에 맞는 증빙 목록이 정리됩니다.</p>
-
-    <div class="lrg-progress-wrap">
-      <div class="lrg-progress-bar" role="progressbar" aria-label="증빙 체크리스트 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="lrg-progress-bar"><span class="lrg-progress-fill" id="lrg-progress-fill"></span></div>
-      <span class="lrg-progress-text" id="lrg-progress-text">0 / 0 완료</span>
-    </div>
-
-    <ul class="lrg-checklist" id="lrg-checklist"></ul>
-
-    <div class="lrg-actions">
-      <button type="button" class="lrg-btn lrg-btn-ghost" id="lrg-reset">체크 초기화</button>
-    </div>
-  </section>
-
-  <!-- ===== 6. 1372 상담 문안 ===== -->
-  <section class="lrg-card" aria-labelledby="lrg-h-counsel">
-    <h2 id="lrg-h-counsel"><span class="lrg-step">6</span>1372 상담 문안 자동 생성</h2>
-    <p class="lrg-desc">위에서 입력한 네 날짜, 금액, 요건·예외 판별 결과, 초과예약 통보 계산이 그대로 들어간 상담 문안입니다. 복사해서 1372 소비자상담센터 전화·상담 신청에 붙여넣어 쓰세요.</p>
-
-    <textarea id="lrg-counsel" class="lrg-counsel" readonly rows="16" aria-label="1372 상담 문안 미리보기"></textarea>
-
-    <div class="lrg-actions">
-      <button type="button" class="lrg-btn lrg-btn-primary" id="lrg-copy">1372 상담 문안 복사</button>
-    </div>
-    <p class="lrg-toast" id="lrg-toast" role="status" aria-live="polite"></p>
-  </section>
-
-  <!-- ===== 면책 및 출처 ===== -->
-  <section class="lrg-disclaimer" aria-labelledby="lrg-h-disc">
-    <h2 id="lrg-h-disc">면책 및 참고 안내</h2>
-    <ul>
-      <li>이 도구의 판정·계산 결과는 입력값을 바탕으로 한 <strong>참고용 정리</strong>이며 법적 효력이 없습니다.</li>
-      <li>소비자분쟁해결기준은 소비자기본법 제16조에 따른 <strong>합의·권고 기준</strong>으로, 법적 강제력이나 자동 지급이 보장되는 금액이 아닙니다. 당사자 사이에 분쟁 해결 방법에 대한 별도 의사표시가 없을 때 적용됩니다.</li>
-      <li>개정 기준은 공정위가 2026년 12월 28일 확정 발표했고 <strong>2026년 12월 31일 시행</strong>합니다.</li>
-      <li>시행 전 계약·취소에 관한 경과규정은 12월 28일 보도자료에 별도 명시되지 않았습니다. 예약일·행사계획 발표일·취소 통보일·숙박 예정일을 구분해 국가법령정보센터의 소비자분쟁해결기준 고시 원문 또는 1372에서 확인하세요.</li>
-      <li>대상 행사는 「재난 및 안전관리 기본법 시행령」 제73조의10 제1항 제1호 가~다목의 지역축제·공연·체육행사입니다. 공연은 순간 최대 인원 5천 명 이상 예상 및 재해대처계획·재해예방조치 대상 시설·장소입니다.</li>
-      <li>최종 적용과 배상 여부는 숙박업소·예약 플랫폼 협의, 1372 소비자상담센터 상담, 한국소비자원 피해구제 기준에 따릅니다.</li>
-      <li>입력값은 어느 서버로도 전송·저장되지 않으며 브라우저 안에서만 계산됩니다. 증빙 체크리스트 진행 상태만 이 기기의 브라우저 저장소에 저장됩니다.</li>
-    </ul>
-    <h2>출처</h2>
-    <ul class="lrg-src">
-      <li><a href="https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&amp;key=12&amp;nttSn=48394" target="_blank" rel="noopener noreferrer">공정거래위원회 보도자료 — 소비자분쟁해결기준 개정·시행 (2026-12-28 등록, 2026-12-31 시행)</a></li>
-      <li><a href="https://eiec.kdi.re.kr/policy/materialView.do?num=289617" target="_blank" rel="noopener noreferrer">KDI 경제교육·정보센터 — 소비자분쟁해결기준 개정안 행정예고 자료 (2026-11-16)</a></li>
-      <li><a href="https://unclepick.com/lodging-cancellation-200-percent-compensation-proposal-2026/" target="_blank" rel="noopener noreferrer">Unclepick — 숙박 예약 취소 배상 200% 적용 조건·예외·시행 시점 정리 (2026-12-28)</a></li>
-    </ul>
-    <p class="lrg-meta">근거: 소비자기본법 제16조 / 소비자분쟁해결기준(숙박업) 개정 · 공정위 2026-12-28 발표 · 2026-12-31 시행 / 재난 및 안전관리 기본법 시행령 제73조의10 제1항 제1호 · 2026-12 기준</p>
-  </section>
+    <button type="button" class="lrg-mbar-btn" id="lrg-mbar-btn">청구액 보기</button>
+  </div>
 
 </div>
 
@@ -1314,6 +1416,18 @@ window.LodgingRefundCore = (function () {
     elCounsel.value = Core.buildCounselText(buildInput());
   }
 
+  function updateBar() {
+    var label = $('lrg-mbar-label'), value = $('lrg-mbar-value');
+    if (!label || !value) return;
+    var src = $('lrg-money-additional-value');
+    var box = $('lrg-money-additional');
+    var txt = src ? src.textContent : '—';
+    label.textContent = '추가 청구 협의액';
+    value.textContent = txt;
+    var zero = !src || txt === '—' || txt === '0원' || (box && box.className.indexOf('lrg-net-zero') !== -1);
+    value.className = 'lrg-mbar-value' + (zero ? ' lrg-mbar-zero' : '');
+  }
+
   function render() {
     var input = buildInput();
     var res = Core.evaluateCase(input);
@@ -1325,6 +1439,7 @@ window.LodgingRefundCore = (function () {
     renderMoney(res.claim);
     renderChecklist(res);
     renderCounsel();
+    updateBar();
   }
 
   function onAmountInput(e) {
@@ -1451,6 +1566,14 @@ window.LodgingRefundCore = (function () {
 
   var todayEl = $('lrg-today');
   if (todayEl) todayEl.textContent = state.today;
+
+  var mbarBtn = $('lrg-mbar-btn');
+  if (mbarBtn) {
+    mbarBtn.addEventListener('click', function () {
+      var target = $('lrg-aside') || $('lrg-verdict');
+      if (target && target.scrollIntoView) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  }
 
   render();
 })();

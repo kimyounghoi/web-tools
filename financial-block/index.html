@@ -8,212 +8,349 @@
 </head>
 <body class="fbc-standalone">
 <style id="fbc-style">
-/* ===== Scoped styles: all selectors live under #fbc-app so the block can be pasted into a Tistory HTML post ===== */
-body.fbc-standalone { margin: 0; padding: 12px 0; background: #e8edf5; }
+/* ===== Editorial fintech design system — every rule scoped under #fbc-app ===== */
+body.fbc-standalone { margin: 0; padding: 0; background: #F6F7F8; }
 #fbc-app.fbc-app {
-  --fbc-bg: #f2f5fa;
-  --fbc-card: #ffffff;
-  --fbc-ink: #13233f;
-  --fbc-ink-2: #42536e;
-  --fbc-ink-3: #64748d;
-  --fbc-line: #d9e2ee;
-  --fbc-line-soft: #e9eef5;
-  --fbc-primary: #1d4ed8;
-  --fbc-primary-deep: #163c8c;
-  --fbc-navy: #16294a;
-  --fbc-good: #0f6e44;
-  --fbc-good-bg: #e7f5ed;
-  --fbc-warn: #8f4a00;
-  --fbc-warn-bg: #fff2dc;
-  --fbc-bad: #a81b12;
-  --fbc-bad-bg: #fdebe9;
-  --fbc-info: #1d4ed8;
-  --fbc-info-bg: #e9f0ff;
-  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
-  color: var(--fbc-ink);
-  background: var(--fbc-bg);
-  border-radius: 20px;
-  padding: 14px;
-  max-width: 860px;
-  margin: 0 auto;
+  --fbc-canvas: #F6F7F8;
+  --fbc-paper: #FFFFFF;
+  --fbc-ink: #111827;
+  --fbc-ink2: #4B5563;
+  --fbc-ink3: #6B7280;
+  --fbc-line: #E5E7EB;
+  --fbc-line2: #D1D5DB;
+  --fbc-fill: #F3F4F6;
+  --fbc-accent: #0F5C4D;
+  --fbc-accent-deep: #0B463A;
+  --fbc-accent-soft: #EAF2EF;
+  --fbc-accent-line: #BFD8D1;
+  --fbc-red: #B42318;
+  --fbc-red-soft: #FDF2F1;
+  --fbc-red-line: #F2C6C1;
+  --fbc-pad: 20px;
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
   line-height: 1.55;
-  font-size: 16px;
-  text-align: left;
-  letter-spacing: 0;
+  letter-spacing: -0.005em;
+  color: var(--fbc-ink);
+  background: var(--fbc-canvas);
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 var(--fbc-pad) 56px;
   box-sizing: border-box;
+  text-align: left;
   -webkit-text-size-adjust: 100%;
-  -webkit-tap-highlight-color: rgba(29, 78, 216, .12);
+  -webkit-tap-highlight-color: rgba(15, 92, 77, .10);
 }
 #fbc-app *, #fbc-app *::before, #fbc-app *::after { box-sizing: border-box; }
-#fbc-app h1, #fbc-app h2, #fbc-app h3, #fbc-app p, #fbc-app ul, #fbc-app ol, #fbc-app li, #fbc-app dl, #fbc-app dt, #fbc-app dd, #fbc-app fieldset, #fbc-app legend, #fbc-app label { margin: 0; }
+#fbc-app h1, #fbc-app h2, #fbc-app h3, #fbc-app h4, #fbc-app p, #fbc-app ul, #fbc-app ol, #fbc-app li, #fbc-app dl, #fbc-app dt, #fbc-app dd, #fbc-app fieldset, #fbc-app legend { margin: 0; }
 #fbc-app button { font-family: inherit; }
 #fbc-app [hidden] { display: none !important; }
-#fbc-app a { overflow-wrap: anywhere; }
+#fbc-app a { color: inherit; overflow-wrap: anywhere; }
 
-/* Hero */
-#fbc-app .fbc-hero { background: linear-gradient(135deg, #16294a 0%, #23477f 100%); color: #ffffff; border-radius: 18px; padding: 22px 18px 18px; margin-bottom: 14px; }
-#fbc-app .fbc-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
-#fbc-app .fbc-badge { font-size: 12px; font-weight: 700; padding: 4px 9px; border-radius: 999px; background: rgba(255, 255, 255, .14); color: #e7eefc; border: 1px solid rgba(255, 255, 255, .22); }
-#fbc-app .fbc-hero h1 { margin: 0 0 8px; font-size: 22px; line-height: 1.32; letter-spacing: -0.02em; color: #ffffff; font-weight: 800; word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-lead { margin: 0; font-size: 14.5px; color: #d5e0f5; line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-lead strong { color: #ffffff; font-weight: 700; }
-#fbc-app .fbc-todaybar { margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, .16); font-size: 12.5px; color: #b9c9e6; line-height: 1.5; overflow-wrap: anywhere; }
+/* ---------- Masthead ---------- */
+#fbc-app .fbc-hero { padding: 44px 0 26px; border: 0; border-bottom: 1px solid var(--fbc-line2); border-radius: 0; background: none; color: var(--fbc-ink); box-shadow: none; margin: 0; }
+#fbc-app .fbc-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; margin: 0 0 14px; padding: 0; font-size: 12px; font-weight: 700; letter-spacing: .08em; color: var(--fbc-accent); line-height: 1.4; }
+#fbc-app .fbc-badges::before { content: ""; display: inline-block; flex: none; width: 22px; height: 2px; background: var(--fbc-accent); }
+#fbc-app .fbc-badge { display: inline; padding: 0; border: 0; border-radius: 0; background: none; color: inherit; font-size: inherit; font-weight: inherit; }
+#fbc-app .fbc-badge + .fbc-badge::before { content: "·"; margin-right: 6px; color: var(--fbc-ink3); font-weight: 500; }
+#fbc-app .fbc-hero h1 { font-size: 38px; line-height: 1.22; font-weight: 800; letter-spacing: -0.035em; color: var(--fbc-ink); word-break: keep-all; overflow-wrap: anywhere; margin: 0 0 14px; max-width: 800px; }
+#fbc-app .fbc-lead { margin: 0; font-size: 15.5px; line-height: 1.65; color: var(--fbc-ink2); max-width: 740px; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-lead strong { color: var(--fbc-ink); font-weight: 700; }
+#fbc-app .fbc-todaybar { margin-top: 18px; padding-top: 12px; border-top: 1px solid var(--fbc-line); font-size: 12.5px; color: var(--fbc-ink3); line-height: 1.55; overflow-wrap: anywhere; }
+#fbc-app .fbc-todaybar span, #fbc-app .fbc-todaybar b { color: var(--fbc-ink2); font-weight: 600; font-variant-numeric: tabular-nums; }
 
-/* Top banner */
-#fbc-app .fbc-banner { background: var(--fbc-warn-bg); border: 1.5px solid #f0cf97; color: #6b3a00; border-radius: 14px; padding: 13px 14px; margin-bottom: 14px; font-size: 13.5px; line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-banner strong { display: block; font-size: 14.5px; color: var(--fbc-warn); margin-bottom: 3px; }
+/* ---------- Layout ---------- */
+#fbc-app .fbc-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 30px; padding-top: 30px; }
+#fbc-app .fbc-col-main { min-width: 0; }
+#fbc-app .fbc-aside { min-width: 0; }
 
-/* Cards */
-#fbc-app .fbc-card { background: var(--fbc-card); border: 1px solid var(--fbc-line); border-radius: 16px; padding: 18px 15px; margin-bottom: 14px; box-shadow: 0 1px 2px rgba(16, 38, 74, .05); }
-#fbc-app .fbc-card h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; font-size: 18px; font-weight: 800; color: var(--fbc-navy); letter-spacing: -0.01em; line-height: 1.35; word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-h3 { font-size: 15px; font-weight: 800; color: var(--fbc-navy); margin: 16px 0 8px; line-height: 1.4; word-break: keep-all; }
-#fbc-app .fbc-step { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 9px; background: var(--fbc-primary); color: #ffffff; font-size: 14px; font-weight: 800; flex: none; }
-#fbc-app .fbc-desc { margin: 0 0 12px; font-size: 13.5px; color: var(--fbc-ink-2); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-desc strong { color: var(--fbc-ink); }
+/* ---------- Blocks ---------- */
+#fbc-app .fbc-card { display: block; padding: 24px 0 26px; margin: 0; border: 0; border-top: 1px solid var(--fbc-line); border-radius: 0; background: none; box-shadow: none; }
+#fbc-app .fbc-col-main > .fbc-card:first-child { border-top: 0; padding-top: 0; }
+#fbc-app .fbc-aside > .fbc-card:first-child { border-top: 0; padding-top: 0; }
+#fbc-app .fbc-post { padding: 26px 0 28px; border-top: 1px solid var(--fbc-line2); }
+#fbc-app .fbc-kicker { display: flex; align-items: center; gap: 8px; margin: 0 0 7px; font-size: 11.5px; font-weight: 700; letter-spacing: .08em; color: var(--fbc-accent); line-height: 1.4; }
+#fbc-app .fbc-card > h2, #fbc-app .fbc-post > h2 { display: flex; align-items: baseline; gap: 10px; margin: 0 0 16px; font-size: 16px; font-weight: 800; letter-spacing: -0.015em; color: var(--fbc-ink); line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-step { flex: none; font-size: 11.5px; font-weight: 700; letter-spacing: .08em; color: var(--fbc-accent); font-variant-numeric: tabular-nums; }
+#fbc-app .fbc-desc { margin: -8px 0 16px; font-size: 13px; color: var(--fbc-ink2); line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-desc strong { color: var(--fbc-ink); font-weight: 700; }
+#fbc-app .fbc-h3 { margin: 16px 0 8px; font-size: 13.5px; font-weight: 800; letter-spacing: -0.005em; color: var(--fbc-ink); line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
 
-/* Presets */
-#fbc-app .fbc-presets { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }
-#fbc-app .fbc-preset { min-height: 50px; padding: 10px 8px; border-radius: 12px; border: 1.5px solid var(--fbc-primary); background: #f5f8ff; color: var(--fbc-primary-deep); font-size: 13.5px; font-weight: 800; line-height: 1.3; cursor: pointer; word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-preset.fbc-preset-ghost { border-color: var(--fbc-line); background: #ffffff; color: var(--fbc-ink-2); font-weight: 700; }
-#fbc-app .fbc-preset.is-active { background: var(--fbc-primary); color: #ffffff; box-shadow: 0 2px 6px rgba(29, 78, 216, .28); }
-#fbc-app .fbc-preset:focus-visible { outline: 3px solid rgba(29, 78, 216, .4); outline-offset: 2px; }
-#fbc-app .fbc-preset-note { margin: 0 0 14px; font-size: 12.5px; line-height: 1.55; color: var(--fbc-ink-2); background: #f7f9fc; border: 1px dashed var(--fbc-line); border-radius: 10px; padding: 9px 11px; word-break: keep-all; overflow-wrap: anywhere; }
+/* ---------- Fields ---------- */
+#fbc-app .fbc-field { margin-bottom: 18px; }
+#fbc-app .fbc-field:last-child { margin-bottom: 0; }
+#fbc-app label[for] { display: block; margin-bottom: 7px; font-size: 13px; font-weight: 600; color: var(--fbc-ink2); line-height: 1.4; }
+#fbc-app .fbc-sub-label { display: block; margin-bottom: 6px; font-size: 12.5px; font-weight: 600; color: var(--fbc-ink2); line-height: 1.4; }
+#fbc-app .fbc-tag, #fbc-app .fbc-opt, #fbc-app .fbc-req { margin-left: 5px; font-size: 11.5px; font-weight: 500; color: var(--fbc-ink3); }
+#fbc-app .fbc-fieldset { min-width: 0; margin: 0 0 20px; padding: 0; border: 0; }
+#fbc-app .fbc-fieldset:last-child { margin-bottom: 0; }
+#fbc-app .fbc-fieldset > legend { display: block; width: 100%; margin: 0 0 10px; padding: 0; font-size: 13px; font-weight: 600; color: var(--fbc-ink2); line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-input { display: block; width: 100%; max-width: 100%; height: 48px; padding: 0 13px; border: 1px solid var(--fbc-line2); border-radius: 6px; background: #FFFFFF; font-family: inherit; font-size: 16px; line-height: 1.4; color: var(--fbc-ink); font-variant-numeric: tabular-nums; -webkit-appearance: none; appearance: none; transition: border-color .12s, box-shadow .12s; }
+#fbc-app select.fbc-input { -webkit-appearance: menulist; appearance: menulist; padding-right: 8px; }
+#fbc-app input[type="date"].fbc-input, #fbc-app input[type="month"].fbc-input, #fbc-app input[type="datetime-local"].fbc-input { -webkit-appearance: auto; appearance: auto; }
+#fbc-app .fbc-input::placeholder { color: #9CA3AF; }
+#fbc-app .fbc-input:hover { border-color: #9CA3AF; }
+#fbc-app .fbc-input:focus { outline: none; border-color: var(--fbc-accent); box-shadow: 0 0 0 3px rgba(15, 92, 77, .18); }
+#fbc-app .fbc-input.fbc-invalid { border-color: var(--fbc-red); box-shadow: 0 0 0 3px rgba(180, 35, 24, .10); }
+#fbc-app .fbc-input:disabled { background: var(--fbc-fill); color: var(--fbc-ink3); }
+#fbc-app .fbc-counsel:disabled { background: var(--fbc-fill); color: var(--fbc-ink3); }
+#fbc-app .fbc-input-wrap { position: relative; }
+#fbc-app .fbc-input.fbc-has-unit { padding-right: 36px; }
+#fbc-app .fbc-unit { position: absolute; right: 13px; top: 50%; transform: translateY(-50%); font-size: 13.5px; color: var(--fbc-ink3); pointer-events: none; }
+#fbc-app .fbc-help { margin: 6px 0 0; font-size: 12.5px; color: var(--fbc-ink3); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-fielderr { display: none; margin: 6px 0 0; font-size: 12.5px; font-weight: 600; color: var(--fbc-red); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-fielderr.fbc-show { display: block; }
+#fbc-app .fbc-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 14px; }
 
-/* Fieldsets & checkbox rows (48px+ touch targets) */
-#fbc-app .fbc-fieldset { border: 0; margin: 0 0 12px; padding: 0; min-width: 0; }
-#fbc-app .fbc-fieldset > legend { display: block; font-size: 14.5px; font-weight: 700; color: var(--fbc-ink); margin-bottom: 7px; padding: 0; width: 100%; line-height: 1.4; word-break: keep-all; }
-#fbc-app .fbc-check { position: relative; display: flex; align-items: flex-start; gap: 11px; min-height: 52px; padding: 12px 13px; border: 1.5px solid var(--fbc-line); border-radius: 12px; margin-bottom: 8px; background: #ffffff; cursor: pointer; font-size: 14.5px; line-height: 1.45; color: var(--fbc-ink); }
-#fbc-app .fbc-check input { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; }
-#fbc-app .fbc-checkbox-ui { flex: none; width: 24px; height: 24px; border: 2px solid #b3c1d6; border-radius: 7px; background: #ffffff; position: relative; transition: background .12s, border-color .12s; }
-#fbc-app .fbc-check input:checked + .fbc-checkbox-ui { background: var(--fbc-primary); border-color: var(--fbc-primary); }
-#fbc-app .fbc-check input:checked + .fbc-checkbox-ui::after { content: ""; position: absolute; left: 7px; top: 2.5px; width: 6px; height: 12px; border: solid #ffffff; border-width: 0 2.5px 2.5px 0; transform: rotate(45deg); }
-#fbc-app .fbc-check input:focus-visible + .fbc-checkbox-ui { outline: 3px solid rgba(29, 78, 216, .35); outline-offset: 2px; }
-#fbc-app .fbc-check:has(input:checked) { border-color: var(--fbc-primary); background: #f5f8ff; }
-#fbc-app .fbc-check-text { flex: 1; min-width: 0; }
-#fbc-app .fbc-check-text b { font-weight: 700; }
-#fbc-app .fbc-check-text small { display: block; margin-top: 3px; font-size: 12.5px; color: var(--fbc-ink-3); font-weight: 400; line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-check.fbc-check-opt { border-style: dashed; }
-#fbc-app .fbc-tag { display: inline-block; font-size: 11px; font-weight: 700; color: var(--fbc-ink-2); background: #eef2f7; padding: 2px 6px; border-radius: 5px; margin-left: 4px; vertical-align: 1px; }
+/* ---------- Choice rows (radio / checkbox) ---------- */
+#fbc-app .fbc-check, #fbc-app .fbc-radio { position: relative; display: flex; align-items: flex-start; gap: 11px; width: 100%; min-height: 52px; margin: 0 0 8px; padding: 12px 13px; border: 1px solid var(--fbc-line2); border-radius: 6px; background: #FFFFFF; color: var(--fbc-ink); font-size: 14.5px; line-height: 1.45; cursor: pointer; transition: border-color .12s, background .12s; }
+#fbc-app .fbc-check:hover, #fbc-app .fbc-radio:hover { border-color: #9CA3AF; }
+#fbc-app .fbc-fieldset > .fbc-check:last-child, #fbc-app .fbc-fieldset > .fbc-radio:last-child { margin-bottom: 0; }
+#fbc-app .fbc-check input, #fbc-app .fbc-radio input { position: absolute; left: 12px; top: 11px; z-index: 1; width: 22px; height: 22px; margin: 0; opacity: 0; cursor: pointer; }
+#fbc-app .fbc-checkbox-ui { flex: none; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid #9CA3AF; border-radius: 4px; background: #FFFFFF; position: relative; transition: background .12s, border-color .12s; }
+#fbc-app .fbc-radio-ui { flex: none; width: 20px; height: 20px; margin-top: 1px; border: 1.5px solid #9CA3AF; border-radius: 50%; background: #FFFFFF; position: relative; transition: border-color .12s; }
+#fbc-app .fbc-check input:checked + .fbc-checkbox-ui { background: var(--fbc-accent); border-color: var(--fbc-accent); }
+#fbc-app .fbc-check input:checked + .fbc-checkbox-ui::after { content: ""; position: absolute; left: 6px; top: 2px; width: 4px; height: 9px; border: solid #FFFFFF; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+#fbc-app .fbc-radio input:checked + .fbc-radio-ui { border-color: var(--fbc-accent); }
+#fbc-app .fbc-radio input:checked + .fbc-radio-ui::after { content: ""; position: absolute; left: 4px; top: 4px; width: 9px; height: 9px; border-radius: 50%; background: var(--fbc-accent); }
+#fbc-app .fbc-check input:focus-visible + .fbc-checkbox-ui, #fbc-app .fbc-radio input:focus-visible + .fbc-radio-ui { outline: 2px solid var(--fbc-accent); outline-offset: 2px; }
+#fbc-app .fbc-check:has(input:checked), #fbc-app .fbc-radio:has(input:checked) { border-color: var(--fbc-accent); background: #F7FAF9; }
+#fbc-app .fbc-check:has(input:focus-visible), #fbc-app .fbc-radio:has(input:focus-visible) { outline: 2px solid var(--fbc-accent); outline-offset: 2px; }
+#fbc-app .fbc-check-text, #fbc-app .fbc-radio-text { flex: 1; min-width: 0; font-size: 14.5px; line-height: 1.45; color: var(--fbc-ink); }
+#fbc-app .fbc-check-text b, #fbc-app .fbc-radio-text b { font-weight: 700; }
+#fbc-app .fbc-check-text small, #fbc-app .fbc-radio-text small { display: block; margin-top: 3px; font-size: 12.5px; font-weight: 400; color: var(--fbc-ink3); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-group-req, #fbc-app .fbc-group-warn, #fbc-app .fbc-group-warning { border-left: 2px solid var(--fbc-red); }
 
-/* Messages */
-#fbc-app .fbc-banners { display: grid; gap: 8px; margin: 4px 0 6px; }
-#fbc-app .fbc-msg { border-radius: 14px; padding: 12px 13px; border: 1.5px solid var(--fbc-line); background: #f7f9fc; font-size: 13px; line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-msg-title { display: block; font-size: 14px; font-weight: 800; margin-bottom: 3px; }
-#fbc-app .fbc-msg-text { display: block; }
-#fbc-app .fbc-msg-warn { background: var(--fbc-warn-bg); border-color: #f0cf97; color: #6b3a00; }
-#fbc-app .fbc-msg-warn .fbc-msg-title { color: var(--fbc-warn); }
-#fbc-app .fbc-msg-info { background: var(--fbc-info-bg); border-color: #c3d5fb; color: #1c3d7a; }
-#fbc-app .fbc-msg-info .fbc-msg-title { color: var(--fbc-info); }
-#fbc-app .fbc-msg-bad { background: var(--fbc-bad-bg); border-color: #f0b8b4; color: #7d140d; }
-#fbc-app .fbc-msg-bad .fbc-msg-title { color: var(--fbc-bad); }
-#fbc-app .fbc-msg-good { background: var(--fbc-good-bg); border-color: #b7e2c9; color: #0c5536; }
-#fbc-app .fbc-msg-good .fbc-msg-title { color: var(--fbc-good); }
-
-/* Impacts */
-#fbc-app .fbc-impacts { display: grid; grid-template-columns: 1fr; gap: 8px; }
-#fbc-app .fbc-impact { border: 1.5px solid var(--fbc-line); border-radius: 12px; padding: 12px 13px; background: #fbfcfe; min-width: 0; }
-#fbc-app .fbc-impact-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 5px; }
-#fbc-app .fbc-impact-label { font-size: 14px; font-weight: 800; color: var(--fbc-navy); line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; min-width: 0; }
-#fbc-app .fbc-status { flex: none; font-size: 11.5px; font-weight: 800; padding: 3px 8px; border-radius: 999px; white-space: nowrap; line-height: 1.4; border: 1px solid transparent; }
-#fbc-app .fbc-impact-text { font-size: 12.5px; line-height: 1.55; color: var(--fbc-ink-2); word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-s-block { border-color: #f0b8b4; background: #fff6f5; }
-#fbc-app .fbc-s-block .fbc-status { background: var(--fbc-bad); color: #ffffff; }
-#fbc-app .fbc-s-block .fbc-impact-text { color: #7d140d; }
-#fbc-app .fbc-s-caution { border-color: #f0cf97; background: #fffaf1; }
-#fbc-app .fbc-s-caution .fbc-status { background: var(--fbc-warn); color: #ffffff; }
-#fbc-app .fbc-s-caution .fbc-impact-text { color: #6b3a00; }
-#fbc-app .fbc-s-verify { border-color: #c3d5fb; background: #f5f8ff; }
-#fbc-app .fbc-s-verify .fbc-status { background: var(--fbc-info); color: #ffffff; }
-#fbc-app .fbc-s-verify .fbc-impact-text { color: #1c3d7a; }
-#fbc-app .fbc-s-keep { border-color: var(--fbc-line); background: #fbfcfe; }
-#fbc-app .fbc-s-keep .fbc-status { background: #eef2f7; color: var(--fbc-ink-2); border-color: #d9e2ee; }
-#fbc-app .fbc-note { margin: 10px 0 0; font-size: 13px; line-height: 1.55; color: var(--fbc-ink-2); word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-note.fbc-note-warn { color: var(--fbc-warn); font-weight: 700; }
-#fbc-app .fbc-note.fbc-note-good { color: var(--fbc-good); font-weight: 700; }
-
-/* Guide cards */
-#fbc-app .fbc-pathnote { font-size: 13px; line-height: 1.5; padding: 10px 12px; border-radius: 10px; background: #eef4ff; color: #1c3d7a; border: 1px solid #cfdefb; margin-bottom: 12px; font-weight: 600; word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-guides { display: grid; gap: 10px; }
-#fbc-app .fbc-guide { border: 1.5px solid var(--fbc-line); border-radius: 14px; padding: 14px 13px; background: #fbfcfe; min-width: 0; }
-#fbc-app .fbc-guide-name { display: block; font-size: 15.5px; font-weight: 800; color: var(--fbc-navy); line-height: 1.4; margin-bottom: 6px; word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-guide-since { display: block; font-size: 11.5px; font-weight: 700; color: var(--fbc-ink-3); margin-top: 2px; }
-#fbc-app .fbc-guide-target { font-size: 12.5px; line-height: 1.55; color: var(--fbc-ink-2); background: #ffffff; border: 1px solid var(--fbc-line-soft); border-radius: 10px; padding: 9px 11px; margin-bottom: 10px; word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-guide-target b { display: block; font-size: 11.5px; color: var(--fbc-ink-3); margin-bottom: 2px; }
-#fbc-app .fbc-guide-rows { display: grid; gap: 7px; }
-#fbc-app .fbc-guide-row { display: grid; grid-template-columns: 68px minmax(0, 1fr); gap: 8px; align-items: start; font-size: 12.5px; line-height: 1.5; }
-#fbc-app .fbc-guide-k { font-weight: 800; color: var(--fbc-ink-3); font-size: 12px; padding-top: 1px; }
-#fbc-app .fbc-guide-v { color: var(--fbc-ink); min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-mode { display: inline-block; font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 999px; margin-right: 5px; vertical-align: 1px; white-space: nowrap; }
-#fbc-app .fbc-mode-offline { background: var(--fbc-bad-bg); color: var(--fbc-bad); border: 1px solid #f0b8b4; }
-#fbc-app .fbc-mode-online { background: var(--fbc-good-bg); color: var(--fbc-good); border: 1px solid #b7e2c9; }
-#fbc-app .fbc-guide-warn { margin-top: 9px; font-size: 12.5px; line-height: 1.5; color: #6b3a00; background: var(--fbc-warn-bg); border: 1px solid #f0cf97; border-radius: 10px; padding: 8px 10px; font-weight: 600; word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-guide-note { margin-top: 9px; font-size: 12px; line-height: 1.55; color: var(--fbc-ink-3); word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-guide-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 9px; }
-#fbc-app .fbc-linkbtn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 8px 13px; border-radius: 10px; border: 1.5px solid var(--fbc-primary); color: var(--fbc-primary); background: #ffffff; font-size: 13px; font-weight: 700; text-decoration: none; line-height: 1.3; }
-#fbc-app .fbc-linkbtn:focus-visible { outline: 3px solid rgba(29, 78, 216, .4); outline-offset: 2px; }
-#fbc-app .fbc-guide-empty { font-size: 13px; line-height: 1.55; color: var(--fbc-ink-3); padding: 12px; border: 1px dashed var(--fbc-line); border-radius: 12px; word-break: keep-all; overflow-wrap: anywhere; }
-
-/* Progress & checklist */
-#fbc-app .fbc-progress-wrap { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
-#fbc-app .fbc-progress-bar { flex: 1; height: 8px; background: #e6ecf5; border-radius: 99px; overflow: hidden; }
-#fbc-app .fbc-progress-fill { display: block; height: 100%; width: 0%; background: linear-gradient(90deg, #2563eb, #0f6e44); border-radius: 99px; transition: width .2s; }
-#fbc-app .fbc-progress-text { font-size: 12.5px; font-weight: 700; color: var(--fbc-ink-2); white-space: nowrap; font-variant-numeric: tabular-nums; }
-#fbc-app .fbc-checklist { list-style: none; margin: 0 0 6px; padding: 0; }
+/* ---------- Checklist & progress ---------- */
+#fbc-app .fbc-checklist { list-style: none; margin: 0; padding: 0; }
 #fbc-app .fbc-checklist li { margin: 0; }
-#fbc-app .fbc-item { min-height: 52px; padding: 11px 12px; margin-bottom: 8px; }
-#fbc-app .fbc-checklist-note { font-size: 12px; line-height: 1.55; color: var(--fbc-ink-3); margin-top: 6px; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-item { margin-bottom: 8px; }
+#fbc-app .fbc-progress-wrap { display: flex; align-items: center; gap: 12px; margin: 0 0 14px; }
+#fbc-app .fbc-progress-bar { flex: 1 1 auto; height: 8px; background: var(--fbc-fill); overflow: hidden; border-radius: 2px; }
+#fbc-app .fbc-progress-fill { display: block; height: 100%; width: 0%; background: var(--fbc-accent); transition: width .22s ease; }
+#fbc-app .fbc-progress-text { flex: none; font-size: 12px; font-weight: 600; color: var(--fbc-ink3); white-space: nowrap; font-variant-numeric: tabular-nums; }
+#fbc-app .fbc-pathnote { margin: 0 0 14px; padding: 10px 12px; border-left: 2px solid var(--fbc-accent-line); background: var(--fbc-accent-soft); font-size: 12.5px; font-weight: 500; color: var(--fbc-ink2); line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
 
-/* Verdict (scam self-check) */
-#fbc-app .fbc-verdict { border-radius: 14px; padding: 14px 15px; border: 1.5px solid var(--fbc-line); margin: 4px 0 12px; background: #f7f9fc; color: var(--fbc-ink-2); }
-#fbc-app .fbc-verdict-label { font-size: 15.5px; font-weight: 800; display: flex; align-items: flex-start; gap: 8px; line-height: 1.4; color: inherit; word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-verdict-detail { margin: 5px 0 0; font-size: 13px; line-height: 1.55; color: inherit; opacity: .95; word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-vdot { flex: none; width: 10px; height: 10px; border-radius: 50%; margin-top: 7px; background: currentColor; }
-#fbc-app .fbc-verdict-good { color: var(--fbc-good); background: var(--fbc-good-bg); border-color: #b7e2c9; }
-#fbc-app .fbc-verdict-bad { color: var(--fbc-bad); background: var(--fbc-bad-bg); border-color: #f0b8b4; }
+/* ---------- Verdict ---------- */
+#fbc-app .fbc-verdict { padding: 15px 16px 14px; border: 1px solid var(--fbc-line2); border-left-width: 3px; border-radius: 6px; background: #FAFAFA; }
+#fbc-app .fbc-verdict-label { display: flex; align-items: flex-start; gap: 9px; font-size: 16.5px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.4; color: var(--fbc-ink); word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-vdot { flex: none; width: 8px; height: 8px; margin-top: 8px; border-radius: 50%; background: currentColor; opacity: .85; }
+#fbc-app .fbc-verdict-detail { margin: 6px 0 0; font-size: 13px; line-height: 1.6; color: var(--fbc-ink2); word-break: keep-all; overflow-wrap: anywhere; }
 
-/* Emergency numbers */
-#fbc-app .fbc-h3-em { margin: 14px 0 8px; }
+/* ---------- Tiles ---------- */
+#fbc-app .fbc-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 12px; border: 1px solid var(--fbc-line); border-radius: 6px; overflow: hidden; background: #FFFFFF; }
+#fbc-app .fbc-tile { min-width: 0; padding: 11px 12px 12px; border-top: 1px solid var(--fbc-line); }
+#fbc-app .fbc-tile:nth-child(-n+2) { border-top: 0; }
+#fbc-app .fbc-tile:nth-child(2n) { border-left: 1px solid var(--fbc-line); }
+#fbc-app .fbc-tile:last-child:nth-child(odd) { grid-column: 1 / -1; border-left: 0; }
+#fbc-app .fbc-tile-label { font-size: 11.5px; font-weight: 600; color: var(--fbc-ink3); line-height: 1.35; overflow-wrap: anywhere; }
+#fbc-app .fbc-tile-main { margin-top: 3px; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; color: var(--fbc-ink); font-variant-numeric: tabular-nums; line-height: 1.25; overflow-wrap: anywhere; }
+#fbc-app .fbc-tile-sub { margin-top: 3px; font-size: 11.5px; color: var(--fbc-ink3); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
+#fbc-app .fbc-t-good .fbc-tile-main { color: var(--fbc-accent); }
+#fbc-app .fbc-t-warn .fbc-tile-main, #fbc-app .fbc-t-bad .fbc-tile-main { color: var(--fbc-red); }
+#fbc-app .fbc-t-none .fbc-tile-main { color: var(--fbc-ink3); }
+
+/* ---------- Issues ---------- */
+#fbc-app .fbc-issues { list-style: none; margin: 12px 0 0; padding: 0; }
+#fbc-app .fbc-issue { position: relative; padding: 9px 0 9px 14px; border-top: 1px solid var(--fbc-line); font-size: 12.5px; line-height: 1.6; color: var(--fbc-ink2); word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-issue:first-child { border-top: 0; }
+#fbc-app .fbc-issue::before { content: ""; position: absolute; left: 0; top: 15px; width: 6px; height: 6px; border-radius: 50%; background: var(--fbc-ink3); }
+#fbc-app .fbc-issue-good::before { background: var(--fbc-accent); }
+#fbc-app .fbc-issue-warn::before, #fbc-app .fbc-issue-bad::before { background: var(--fbc-red); }
+#fbc-app .fbc-issue-info::before { background: var(--fbc-ink3); }
+#fbc-app .fbc-issue b { color: var(--fbc-ink); font-weight: 700; }
+#fbc-app .fbc-ico { display: none; }
+
+/* ---------- Statement (정산 명세서) ---------- */
+#fbc-app .fbc-net { background: var(--fbc-paper); border: 1px solid var(--fbc-line2); border-top: 3px solid var(--fbc-accent); border-radius: 8px; overflow: hidden; }
+#fbc-app .fbc-net-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 11px 18px; border-bottom: 1px solid var(--fbc-line); font-size: 13.5px; color: var(--fbc-ink2); line-height: 1.45; }
+#fbc-app .fbc-net-row > span:first-child { min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-net-row > span:last-child { flex: none; text-align: right; font-weight: 600; color: var(--fbc-ink); font-variant-numeric: tabular-nums; }
+#fbc-app .fbc-net-row:has(+ .fbc-net-total) { border-bottom: 0; }
+#fbc-app .fbc-sub-row > span:first-child { padding-left: 10px; color: var(--fbc-ink3); }
+#fbc-app .fbc-sub-row > span:last-child { font-weight: 500; color: var(--fbc-ink2); }
+#fbc-app .fbc-net-total { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 15px 18px 14px; border-top: 1px solid var(--fbc-ink); background: #FAFAFA; }
+#fbc-app .fbc-net-total-label { min-width: 0; font-size: 14px; font-weight: 700; color: var(--fbc-ink); }
+#fbc-app .fbc-net-total-value { flex: none; font-size: 29px; font-weight: 800; letter-spacing: -0.025em; color: var(--fbc-accent); font-variant-numeric: tabular-nums; white-space: nowrap; line-height: 1.15; }
+#fbc-app .fbc-net-zero .fbc-net-total-value { color: var(--fbc-ink3); }
+#fbc-app .fbc-net-neg .fbc-net-total-value { color: var(--fbc-red); }
+#fbc-app .fbc-net-note { margin: 10px 0 0; font-size: 12.5px; color: var(--fbc-ink2); line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-net-note.fbc-note-good { color: var(--fbc-accent-deep); }
+#fbc-app .fbc-net-note.fbc-note-warn { color: var(--fbc-red); }
+#fbc-app .fbc-net-note.fbc-note-bad { color: var(--fbc-red); font-weight: 600; }
+
+/* ---------- Buttons, toast, letters ---------- */
+#fbc-app .fbc-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 16px; }
+#fbc-app .fbc-btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; min-height: 48px; padding: 0 20px; border: 1px solid var(--fbc-accent); border-radius: 6px; background: var(--fbc-accent); color: #FFFFFF; font-size: 14px; font-weight: 700; line-height: 1.3; text-decoration: none; cursor: pointer; transition: background .12s, border-color .12s; }
+#fbc-app .fbc-btn:hover { background: var(--fbc-accent-deep); border-color: var(--fbc-accent-deep); }
+#fbc-app .fbc-btn:active { background: #093A30; }
+#fbc-app .fbc-btn:focus-visible { outline: 2px solid var(--fbc-accent); outline-offset: 3px; }
+#fbc-app .fbc-btn:disabled { background: var(--fbc-line); border-color: var(--fbc-line); color: var(--fbc-ink3); cursor: default; }
+#fbc-app .fbc-btn-ghost { background: #FFFFFF; color: var(--fbc-ink2); border-color: var(--fbc-line2); }
+#fbc-app .fbc-btn-ghost:hover { background: var(--fbc-fill); border-color: #9CA3AF; color: var(--fbc-ink); }
+#fbc-app .fbc-toast { margin: 10px 0 0; min-height: 1.4em; font-size: 12.5px; font-weight: 700; color: var(--fbc-accent); line-height: 1.45; }
+#fbc-app .fbc-toast.fbc-toast-bad { color: var(--fbc-red); }
+#fbc-app .fbc-counsel, #fbc-app .fbc-letter { display: block; width: 100%; min-height: 360px; margin-top: 4px; padding: 16px; border: 1px solid var(--fbc-line2); border-radius: 6px; background: #FFFFFF; font-family: inherit; font-size: 13.5px; line-height: 1.7; color: var(--fbc-ink); resize: vertical; white-space: pre-wrap; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-counsel:focus, #fbc-app .fbc-letter:focus { outline: none; border-color: var(--fbc-accent); box-shadow: 0 0 0 3px rgba(15, 92, 77, .18); }
+
+/* ---------- Footer / disclaimer ---------- */
+#fbc-app .fbc-disclaimer { margin-top: 36px; padding: 22px 0 0; border: 0; border-top: 1px solid var(--fbc-line2); border-radius: 0; background: none; }
+#fbc-app .fbc-disclaimer h2 { margin: 0 0 8px; font-size: 13px; font-weight: 800; letter-spacing: -0.005em; color: var(--fbc-ink); }
+#fbc-app .fbc-disclaimer ul { list-style: none; margin: 0 0 16px; padding: 0; }
+#fbc-app .fbc-disclaimer li { position: relative; padding: 7px 0 7px 14px; border-top: 1px solid var(--fbc-line); font-size: 12.5px; color: var(--fbc-ink2); line-height: 1.65; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-disclaimer li:first-child { border-top: 0; }
+#fbc-app .fbc-disclaimer li::before { content: ""; position: absolute; left: 0; top: 15px; width: 4px; height: 4px; background: var(--fbc-ink3); }
+#fbc-app .fbc-disclaimer li strong { color: var(--fbc-ink); font-weight: 700; }
+#fbc-app .fbc-src { list-style: none; margin: 0 0 14px; padding: 0; }
+#fbc-app .fbc-src li { padding: 7px 0; border-top: 1px solid var(--fbc-line); font-size: 12.5px; color: var(--fbc-ink2); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-src li:first-child { border-top: 0; }
+#fbc-app .fbc-src a { color: var(--fbc-accent-deep); text-decoration: underline; text-underline-offset: 2px; word-break: break-all; }
+#fbc-app .fbc-meta { margin-top: 14px; font-size: 11.5px; color: var(--fbc-ink3); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+
+/* ---------- Mobile live summary bar ---------- */
+#fbc-app .fbc-mbar { display: none; }
+#fbc-app .fbc-verdict, #fbc-app .fbc-net { scroll-margin-top: 20px; }
+@media (max-width: 959px) {
+  #fbc-app { padding-bottom: 92px; }
+  #fbc-app .fbc-mbar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 16px; background: #FFFFFF; border-top: 1px solid var(--fbc-line2); }
+  #fbc-app .fbc-mbar-info { flex: 1 1 auto; min-width: 0; }
+  #fbc-app .fbc-mbar-label { display: block; font-size: 11px; font-weight: 700; letter-spacing: .06em; color: var(--fbc-ink3); line-height: 1.3; }
+  #fbc-app .fbc-mbar-value { display: block; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: var(--fbc-accent); font-variant-numeric: tabular-nums; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  #fbc-app .fbc-mbar-value.fbc-mbar-zero { color: var(--fbc-ink3); }
+  #fbc-app .fbc-mbar-value.fbc-mbar-text { font-size: 15px; letter-spacing: -0.01em; color: var(--fbc-ink); }
+  #fbc-app .fbc-mbar-btn { flex: none; min-height: 44px; padding: 0 15px; border: 1px solid var(--fbc-accent); border-radius: 6px; background: var(--fbc-accent); color: #FFFFFF; font-family: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; }
+  #fbc-app .fbc-mbar-btn:active { background: var(--fbc-accent-deep); }
+  #fbc-app .fbc-mbar-btn:focus-visible { outline: 2px solid var(--fbc-accent); outline-offset: 2px; }
+}
+@media (min-width: 760px) {
+  #fbc-app .fbc-checklist { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; align-items: stretch; }
+  #fbc-app .fbc-checklist li { display: flex; }
+  #fbc-app .fbc-checklist .fbc-item { flex: 1; margin-bottom: 0; }
+}
+@media (max-width: 480px) {
+  #fbc-app { --fbc-pad: 14px; padding-bottom: 92px; }
+  #fbc-app .fbc-hero { padding: 28px 0 20px; }
+  #fbc-app .fbc-hero h1 { font-size: 27px; letter-spacing: -0.03em; }
+  #fbc-app .fbc-lead { font-size: 14.5px; }
+  #fbc-app .fbc-card > h2, #fbc-app .fbc-post > h2 { font-size: 15px; }
+  #fbc-app .fbc-net-total-value { font-size: 25px; }
+  #fbc-app .fbc-tile-main { font-size: 16px; }
+  #fbc-app .fbc-net-row { padding: 10px 14px; }
+  #fbc-app .fbc-net-total { padding: 13px 14px 12px; }
+  #fbc-app .fbc-counsel, #fbc-app .fbc-letter { min-height: 420px; padding: 13px; font-size: 13px; }
+  #fbc-app .fbc-actions .fbc-btn { flex: 1 1 100%; }
+}
+@media (max-width: 360px) {
+  #fbc-app .fbc-hero h1 { font-size: 24px; }
+  #fbc-app .fbc-net-total-value { font-size: 23px; }
+  #fbc-app .fbc-tile { padding: 10px 9px 11px; }
+  #fbc-app .fbc-tile-main { font-size: 15px; }
+  #fbc-app .fbc-check, #fbc-app .fbc-radio { gap: 9px; padding: 11px 10px; }
+  #fbc-app .fbc-check-text, #fbc-app .fbc-radio-text { font-size: 13.5px; }
+  #fbc-app .fbc-net-row { padding: 10px 12px; font-size: 13px; }
+  #fbc-app .fbc-net-total { padding: 12px 12px 11px; }
+}
+@media (min-width: 960px) {
+  #fbc-app { --fbc-pad: 28px; }
+  #fbc-app .fbc-hero { padding: 52px 0 30px; }
+  #fbc-app .fbc-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: 44px; align-items: start; }
+  #fbc-app .fbc-aside { position: sticky; top: 24px; }
+}
+@media (min-width: 1100px) {
+  #fbc-app .fbc-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 470px); }
+}
+#fbc-app .fbc-card { padding: 28px 0; border-top: 1px solid var(--fbc-line2); }
+#fbc-app .fbc-col-main > .fbc-card:first-child, #fbc-app .fbc-aside > .fbc-card:first-child { border-top: 0; padding-top: 0; }
+#fbc-app .fbc-banner { max-width: 760px; margin: 22px 0 0; padding: 12px 14px; border-left: 2px solid var(--fbc-red); background: var(--fbc-red-soft); font-size: 13px; color: #7A1A12; line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-banner strong { display: block; margin-bottom: 2px; font-size: 13.5px; font-weight: 800; color: #8F1D14; }
+#fbc-app .fbc-aside .fbc-h3 { margin: 0 0 2px; font-size: 16px; font-weight: 800; letter-spacing: -0.015em; line-height: 1.4; }
+#fbc-app .fbc-presets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0 0 10px; }
+#fbc-app .fbc-preset { min-height: 48px; padding: 8px 10px; border: 1px solid var(--fbc-line2); border-radius: 6px; background: #FFFFFF; color: var(--fbc-ink); font-size: 13.5px; font-weight: 700; line-height: 1.3; cursor: pointer; word-break: keep-all; overflow-wrap: anywhere; transition: background .12s, border-color .12s, color .12s; }
+#fbc-app .fbc-preset:hover { border-color: #9CA3AF; background: var(--fbc-fill); }
+#fbc-app .fbc-preset.is-active { background: var(--fbc-ink); border-color: var(--fbc-ink); color: #FFFFFF; }
+#fbc-app .fbc-preset:focus-visible { outline: 2px solid var(--fbc-accent); outline-offset: 2px; }
+#fbc-app .fbc-preset-ghost { background: #FFFFFF; color: var(--fbc-ink2); }
+#fbc-app .fbc-preset-note { margin: 0 0 16px; font-size: 12.5px; color: var(--fbc-ink2); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-tag { display: inline-block; margin-left: 5px; padding: 1px 5px; border: 1px solid var(--fbc-line); border-radius: 4px; font-size: 11.5px; font-weight: 500; color: var(--fbc-ink3); vertical-align: 1px; }
+#fbc-app .fbc-banners { display: grid; gap: 8px; margin: 16px 0 0; }
+#fbc-app .fbc-msg { padding: 11px 13px; border: 1px solid var(--fbc-line); border-left-width: 2px; border-radius: 6px; background: #FAFAFA; font-size: 12.5px; line-height: 1.6; color: var(--fbc-ink2); word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-msg-title { display: block; margin-bottom: 2px; font-size: 13px; font-weight: 800; color: var(--fbc-ink); }
+#fbc-app .fbc-msg-text { display: block; }
+#fbc-app .fbc-msg-warn { background: var(--fbc-red-soft); border-color: var(--fbc-red-line); border-left-color: var(--fbc-red); color: #7A1A12; }
+#fbc-app .fbc-msg-warn .fbc-msg-title { color: #8F1D14; }
+#fbc-app .fbc-msg-info { background: #FAFAFA; border-color: var(--fbc-line); border-left-color: var(--fbc-line2); }
+#fbc-app .fbc-msg-bad { background: var(--fbc-red-soft); border-color: var(--fbc-red-line); border-left-color: var(--fbc-red); color: #7A1A12; }
+#fbc-app .fbc-msg-bad .fbc-msg-title { color: #8F1D14; }
+#fbc-app .fbc-msg-good { background: var(--fbc-accent-soft); border-color: var(--fbc-accent-line); border-left-color: var(--fbc-accent); color: var(--fbc-accent-deep); }
+#fbc-app .fbc-msg-good .fbc-msg-title { color: var(--fbc-accent-deep); }
+#fbc-app .fbc-impacts { display: grid; grid-template-columns: 1fr; gap: 8px; margin-top: 12px; }
+#fbc-app .fbc-impact { min-width: 0; padding: 11px 13px; border: 1px solid var(--fbc-line); border-left-width: 2px; border-radius: 6px; background: #FFFFFF; }
+#fbc-app .fbc-impact-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; margin-bottom: 4px; }
+#fbc-app .fbc-impact-label { min-width: 0; font-size: 13.5px; font-weight: 800; color: var(--fbc-ink); line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-status { flex: none; padding: 2px 7px; border: 1px solid var(--fbc-line); border-radius: 4px; background: #FAFAFA; color: var(--fbc-ink2); font-size: 11.5px; font-weight: 700; white-space: nowrap; line-height: 1.5; font-variant-numeric: tabular-nums; }
+#fbc-app .fbc-impact-text { font-size: 12.5px; line-height: 1.6; color: var(--fbc-ink2); word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-s-block { border-color: var(--fbc-red-line); border-left-color: var(--fbc-red); background: var(--fbc-red-soft); }
+#fbc-app .fbc-s-block .fbc-status { background: var(--fbc-red); border-color: var(--fbc-red); color: #FFFFFF; }
+#fbc-app .fbc-s-block .fbc-impact-text { color: #7A1A12; }
+#fbc-app .fbc-s-caution { border-color: var(--fbc-red-line); border-left-color: var(--fbc-red); }
+#fbc-app .fbc-s-caution .fbc-status { background: var(--fbc-red-soft); border-color: var(--fbc-red-line); color: var(--fbc-red); }
+#fbc-app .fbc-s-verify { border-color: var(--fbc-line2); border-left-color: var(--fbc-ink3); }
+#fbc-app .fbc-s-verify .fbc-status { background: #FAFAFA; border-color: var(--fbc-line2); color: var(--fbc-ink2); }
+#fbc-app .fbc-s-keep { border-color: var(--fbc-line); }
+#fbc-app .fbc-s-keep .fbc-status { background: var(--fbc-accent-soft); border-color: var(--fbc-accent-line); color: var(--fbc-accent-deep); }
+#fbc-app .fbc-note { margin: 10px 0 0; font-size: 12.5px; line-height: 1.55; color: var(--fbc-ink2); word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-note.fbc-note-warn { color: var(--fbc-red); font-weight: 700; }
+#fbc-app .fbc-note.fbc-note-good { color: var(--fbc-accent-deep); font-weight: 700; }
+#fbc-app .fbc-guides { display: grid; gap: 10px; }
+#fbc-app .fbc-guide { min-width: 0; padding: 14px 16px 15px; border: 1px solid var(--fbc-line); border-top: 2px solid var(--fbc-accent); border-radius: 6px; background: #FFFFFF; }
+#fbc-app .fbc-guide-name { display: block; margin-bottom: 8px; font-size: 15px; font-weight: 800; color: var(--fbc-ink); line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-guide-since { display: block; margin-top: 2px; font-size: 11.5px; font-weight: 600; color: var(--fbc-ink3); }
+#fbc-app .fbc-guide-target { margin: 0 0 10px; font-size: 12.5px; line-height: 1.6; color: var(--fbc-ink2); word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-guide-target b { display: block; margin-bottom: 2px; font-size: 11.5px; font-weight: 700; color: var(--fbc-ink3); }
+#fbc-app .fbc-guide-rows { display: grid; border-top: 1px solid var(--fbc-line); }
+#fbc-app .fbc-guide-row { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 10px; align-items: start; padding: 8px 0; border-bottom: 1px solid var(--fbc-line); font-size: 12.5px; line-height: 1.55; }
+#fbc-app .fbc-guide-row:last-child { border-bottom: 0; }
+#fbc-app .fbc-guide-k { padding-top: 1px; font-size: 12px; font-weight: 700; color: var(--fbc-ink3); }
+#fbc-app .fbc-guide-v { min-width: 0; color: var(--fbc-ink); word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-mode { display: inline-block; margin-right: 6px; padding: 1px 6px; border: 1px solid var(--fbc-line2); border-radius: 4px; font-size: 11px; font-weight: 700; white-space: nowrap; vertical-align: 1px; }
+#fbc-app .fbc-mode-offline { background: var(--fbc-red-soft); border-color: var(--fbc-red-line); color: var(--fbc-red); }
+#fbc-app .fbc-mode-online { background: var(--fbc-accent-soft); border-color: var(--fbc-accent-line); color: var(--fbc-accent-deep); }
+#fbc-app .fbc-guide-warn { margin: 10px 0 0; padding: 8px 10px; border-left: 2px solid var(--fbc-red); background: var(--fbc-red-soft); font-size: 12.5px; font-weight: 500; line-height: 1.55; color: #7A1A12; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-guide-note { margin: 10px 0 0; font-size: 12px; line-height: 1.6; color: var(--fbc-ink3); word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-guide-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+#fbc-app .fbc-guide-empty { margin: 0; padding: 12px 13px; border: 1px solid var(--fbc-line); border-left: 2px solid var(--fbc-line2); border-radius: 6px; background: #FAFAFA; font-size: 12.5px; color: var(--fbc-ink3); line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-linkbtn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 14px; border: 1px solid var(--fbc-line2); border-radius: 6px; background: #FFFFFF; color: var(--fbc-accent-deep); font-size: 13px; font-weight: 700; line-height: 1.3; text-decoration: none; }
+#fbc-app .fbc-linkbtn:hover { border-color: var(--fbc-accent); background: var(--fbc-accent-soft); }
+#fbc-app .fbc-linkbtn:focus-visible { outline: 2px solid var(--fbc-accent); outline-offset: 2px; }
+#fbc-app .fbc-checklist-note { margin: 10px 0 0; font-size: 12px; line-height: 1.6; color: var(--fbc-ink3); word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-h3-em { margin: 18px 0 8px; }
 #fbc-app .fbc-emergency { display: grid; grid-template-columns: 1fr; gap: 8px; }
-#fbc-app .fbc-em { display: flex; align-items: center; gap: 11px; min-height: 56px; padding: 10px 12px; border-radius: 12px; border: 1.5px solid var(--fbc-line); background: #fbfcfe; text-decoration: none; color: var(--fbc-ink); }
-#fbc-app .fbc-em:focus-visible { outline: 3px solid rgba(29, 78, 216, .4); outline-offset: 2px; }
-#fbc-app .fbc-em-num { flex: none; min-width: 62px; text-align: center; font-size: 18px; font-weight: 800; color: #ffffff; background: var(--fbc-navy); border-radius: 10px; padding: 7px 6px; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+#fbc-app .fbc-em { display: flex; align-items: center; gap: 11px; min-height: 56px; padding: 10px 12px; border: 1px solid var(--fbc-line2); border-radius: 6px; background: #FFFFFF; color: var(--fbc-ink); text-decoration: none; }
+#fbc-app .fbc-em:hover { border-color: var(--fbc-accent); }
+#fbc-app .fbc-em:focus-visible { outline: 2px solid var(--fbc-accent); outline-offset: 2px; }
+#fbc-app .fbc-em-num { flex: none; min-width: 62px; padding: 7px 6px; border: 1px solid var(--fbc-accent-line); border-radius: 4px; background: var(--fbc-accent-soft); text-align: center; font-size: 18px; font-weight: 800; letter-spacing: -0.01em; color: var(--fbc-accent-deep); font-variant-numeric: tabular-nums; }
 #fbc-app .fbc-em-body { min-width: 0; }
-#fbc-app .fbc-em-name { display: block; font-size: 13.5px; font-weight: 800; color: var(--fbc-navy); line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-em-desc { display: block; font-size: 12px; color: var(--fbc-ink-2); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; }
-
-/* Buttons & toast */
-#fbc-app .fbc-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-#fbc-app .fbc-btn { min-height: 48px; padding: 11px 16px; border-radius: 12px; font-size: 14px; font-weight: 700; cursor: pointer; border: 1.5px solid var(--fbc-line); background: #ffffff; color: var(--fbc-ink-2); line-height: 1.3; }
-#fbc-app .fbc-btn:focus-visible { outline: 3px solid rgba(29, 78, 216, .4); outline-offset: 2px; }
-#fbc-app .fbc-toast { margin: 8px 0 0; font-size: 13px; font-weight: 700; color: var(--fbc-good); min-height: 1.4em; }
-#fbc-app .fbc-toast.fbc-toast-bad { color: var(--fbc-bad); }
-
-/* Disclaimer */
-#fbc-app .fbc-disclaimer { background: #ffffff; border: 1px dashed #b3c1d6; border-radius: 16px; padding: 16px 15px; margin-bottom: 4px; }
-#fbc-app .fbc-disclaimer h2 { display: block; font-size: 15px; font-weight: 800; margin: 0 0 8px; color: var(--fbc-navy); }
-#fbc-app .fbc-disclaimer ul { list-style: disc; margin: 0 0 10px; padding-left: 18px; font-size: 12.5px; line-height: 1.65; color: var(--fbc-ink-2); }
-#fbc-app .fbc-disclaimer li { margin-bottom: 4px; word-break: keep-all; overflow-wrap: anywhere; }
-#fbc-app .fbc-disclaimer li strong { color: var(--fbc-ink); }
-#fbc-app .fbc-src a { color: var(--fbc-primary); text-decoration: underline; overflow-wrap: anywhere; word-break: break-all; }
-#fbc-app .fbc-meta { font-size: 11.5px; color: var(--fbc-ink-3); line-height: 1.55; margin: 0; }
-
+#fbc-app .fbc-em-name { display: block; font-size: 13.5px; font-weight: 800; color: var(--fbc-ink); line-height: 1.4; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-em-desc { display: block; font-size: 12px; color: var(--fbc-ink2); line-height: 1.45; word-break: keep-all; overflow-wrap: anywhere; }
+#fbc-app .fbc-verdict-good { background: var(--fbc-accent-soft); border-color: var(--fbc-accent-line); border-left-color: var(--fbc-accent); }
+#fbc-app .fbc-verdict-good .fbc-verdict-label { color: var(--fbc-accent-deep); }
+#fbc-app .fbc-verdict-bad { background: var(--fbc-red-soft); border-color: var(--fbc-red-line); border-left-color: var(--fbc-red); }
+#fbc-app .fbc-verdict-bad .fbc-verdict-label { color: #8F1D14; }
+#fbc-app .fbc-verdict-idle { background: #FAFAFA; border-color: var(--fbc-line2); border-left-color: var(--fbc-line2); }
 @media (min-width: 560px) {
-  #fbc-app { padding: 18px; }
-  #fbc-app .fbc-hero { padding: 26px 24px 22px; }
-  #fbc-app .fbc-hero h1 { font-size: 27px; }
-  #fbc-app .fbc-card { padding: 22px 20px; }
-  #fbc-app .fbc-presets { grid-template-columns: repeat(4, 1fr); }
-  #fbc-app .fbc-impacts { grid-template-columns: 1fr 1fr; }
-  #fbc-app .fbc-emergency { grid-template-columns: repeat(3, 1fr); }
+  #fbc-app .fbc-presets { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  #fbc-app .fbc-emergency { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   #fbc-app .fbc-em { flex-direction: column; align-items: flex-start; gap: 7px; }
-  #fbc-app .fbc-em-num { min-width: 72px; }
-  #fbc-app .fbc-guide-row { grid-template-columns: 84px minmax(0, 1fr); }
+  #fbc-app .fbc-impact-head { align-items: baseline; }
+}
+@media (min-width: 800px) {
+  #fbc-app .fbc-guides { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
 }
 </style>
 
 <div id="fbc-app" class="fbc-app">
 
-  <header class="fbc-hero">
+<header class="fbc-hero">
     <div class="fbc-badges">
       <span class="fbc-badge">무료 도구</span>
       <span class="fbc-badge">서버 전송 없음</span>
@@ -229,177 +366,200 @@ body.fbc-standalone { margin: 0; padding: 12px 0; background: #e8edf5; }
     신청은 스마트폰(어카운트인포·은행 앱)으로도 되지만, 해제는 사기범의 무단 해제를 막기 위해 영업점 대면 본인 확인만 됩니다. 오픈뱅킹 안심차단은 오픈뱅킹을 쓰는 간편결제·지역사랑상품권을 중단시킬 수 있으니 켜기 전에 꼭 확인하세요.
   </div>
 
-  <!-- ===== 1단: 조합별 생활거래 영향 시뮬레이터 ===== -->
-  <section class="fbc-card" aria-labelledby="fbc-h-sim">
-    <h2 id="fbc-h-sim"><span class="fbc-step">1</span>조합별 생활거래 영향 시뮬레이터</h2>
-    <p class="fbc-desc">켜고 싶은 차단을 고르면 <strong>신규 대출·카드발급, 기존 카드·계좌, 비대면 입출금계좌 개설, 오픈뱅킹 간편결제·지역사랑상품권, 타 금융권 전파, 휴대폰 신규 개통</strong>이 각각 어떻게 되는지 실시간으로 표시합니다.</p>
+  <div class="fbc-layout">
+    <div class="fbc-col-main">
 
-    <div class="fbc-presets" role="group" aria-label="프리셋 조합">
-      <button type="button" class="fbc-preset" id="fbc-preset-all" data-preset="all" aria-pressed="false">전체 방어</button>
-      <button type="button" class="fbc-preset" id="fbc-preset-keepPay" data-preset="keepPay" aria-pressed="false">간편결제 유지형</button>
-      <button type="button" class="fbc-preset" id="fbc-preset-idLost" data-preset="idLost" aria-pressed="false">신분증 분실 즉시</button>
-      <button type="button" class="fbc-preset fbc-preset-ghost" id="fbc-preset-reset" data-preset="reset">초기화</button>
-    </div>
-    <p class="fbc-preset-note" id="fbc-preset-note">프리셋을 누르면 조합이 한 번에 켜지고, 아래 토글을 직접 바꿔도 됩니다.</p>
+      <!-- ===== 1단: 조합별 생활거래 영향 시뮬레이터 ===== -->
+      <section class="fbc-card" aria-labelledby="fbc-h-sim">
+        <h2 id="fbc-h-sim"><span class="fbc-step">01</span>조합별 생활거래 영향 시뮬레이터</h2>
+        <p class="fbc-desc">켜고 싶은 차단을 고르면 <strong>신규 대출·카드발급, 기존 카드·계좌, 비대면 입출금계좌 개설, 오픈뱅킹 간편결제·지역사랑상품권, 타 금융권 전파, 휴대폰 신규 개통</strong>이 각각 어떻게 되는지 실시간으로 표시합니다.</p>
 
-    <fieldset class="fbc-fieldset">
-      <legend>차단·등록할 항목 선택 (여러 개 가능)</legend>
+        <div class="fbc-presets" role="group" aria-label="프리셋 조합">
+          <button type="button" class="fbc-preset" id="fbc-preset-all" data-preset="all" aria-pressed="false">전체 방어</button>
+          <button type="button" class="fbc-preset" id="fbc-preset-keepPay" data-preset="keepPay" aria-pressed="false">간편결제 유지형</button>
+          <button type="button" class="fbc-preset" id="fbc-preset-idLost" data-preset="idLost" aria-pressed="false">신분증 분실 즉시</button>
+          <button type="button" class="fbc-preset fbc-preset-ghost" id="fbc-preset-reset" data-preset="reset">초기화</button>
+        </div>
+        <p class="fbc-preset-note" id="fbc-preset-note">프리셋을 누르면 조합이 한 번에 켜지고, 아래 토글을 직접 바꿔도 됩니다.</p>
 
-      <label class="fbc-check">
-        <input type="checkbox" id="fbc-t-credit" data-toggle="credit">
-        <span class="fbc-checkbox-ui"></span>
-        <span class="fbc-check-text"><b>여신거래 안심차단</b>
-          <small>2024-08-23 시행 · 신용대출·카드론·신용카드 발급·할부금융·예·적금 담보대출 등 개인 명의 여신거래 차단</small>
-        </span>
-      </label>
+        <fieldset class="fbc-fieldset">
+          <legend>차단·등록할 항목 선택 (여러 개 가능)</legend>
 
-      <label class="fbc-check">
-        <input type="checkbox" id="fbc-t-account" data-toggle="account">
-        <span class="fbc-checkbox-ui"></span>
-        <span class="fbc-check-text"><b>비대면 계좌개설 안심차단</b>
-          <small>2025-03-12 시행 · 비대면 입출금계좌 개설 차단(대포통장 예방)</small>
-        </span>
-      </label>
+          <label class="fbc-check">
+            <input type="checkbox" id="fbc-t-credit" data-toggle="credit">
+            <span class="fbc-checkbox-ui"></span>
+            <span class="fbc-check-text"><b>여신거래 안심차단</b>
+              <small>2024-08-23 시행 · 신용대출·카드론·신용카드 발급·할부금융·예·적금 담보대출 등 개인 명의 여신거래 차단</small>
+            </span>
+          </label>
 
-      <label class="fbc-check">
-        <input type="checkbox" id="fbc-t-openbanking" data-toggle="openbanking">
-        <span class="fbc-checkbox-ui"></span>
-        <span class="fbc-check-text"><b>오픈뱅킹 안심차단</b>
-          <small>2025-11-14 시행 · 선택한 금융회사 계좌의 오픈뱅킹 신규 등록과 이미 등록된 계좌의 출금이체·잔액조회·거래내역조회 차단</small>
-        </span>
-      </label>
+          <label class="fbc-check">
+            <input type="checkbox" id="fbc-t-account" data-toggle="account">
+            <span class="fbc-checkbox-ui"></span>
+            <span class="fbc-check-text"><b>비대면 계좌개설 안심차단</b>
+              <small>2025-03-12 시행 · 비대면 입출금계좌 개설 차단(대포통장 예방)</small>
+            </span>
+          </label>
 
-      <label class="fbc-check">
-        <input type="checkbox" id="fbc-t-pd" data-toggle="pd">
-        <span class="fbc-checkbox-ui"></span>
-        <span class="fbc-check-text"><b>개인정보노출자 등록</b>
-          <small>금감원 pd.fss.or.kr · 노출 사실을 전 금융권에 공유해 신규 계좌개설·신용카드 발급 등에서 본인확인 강화</small>
-        </span>
-      </label>
+          <label class="fbc-check">
+            <input type="checkbox" id="fbc-t-openbanking" data-toggle="openbanking">
+            <span class="fbc-checkbox-ui"></span>
+            <span class="fbc-check-text"><b>오픈뱅킹 안심차단</b>
+              <small>2025-11-14 시행 · 선택한 금융회사 계좌의 오픈뱅킹 신규 등록과 이미 등록된 계좌의 출금이체·잔액조회·거래내역조회 차단</small>
+            </span>
+          </label>
 
-      <label class="fbc-check fbc-check-opt">
-        <input type="checkbox" id="fbc-t-msafer" data-toggle="msafer">
-        <span class="fbc-checkbox-ui"></span>
-        <span class="fbc-check-text"><b>엠세이퍼 가입제한 <span class="fbc-tag">선택</span></b>
-          <small>한국정보통신진흥협회 · 이동전화 신규 개통·번호이동·기기변경·명의변경 사전 차단(이동통신3사·알뜰폰)</small>
-        </span>
-      </label>
-    </fieldset>
+          <label class="fbc-check">
+            <input type="checkbox" id="fbc-t-pd" data-toggle="pd">
+            <span class="fbc-checkbox-ui"></span>
+            <span class="fbc-check-text"><b>개인정보노출자 등록</b>
+              <small>금감원 pd.fss.or.kr · 노출 사실을 전 금융권에 공유해 신규 계좌개설·신용카드 발급 등에서 본인확인 강화</small>
+            </span>
+          </label>
 
-    <div id="fbc-banners" class="fbc-banners" aria-live="polite"></div>
+          <label class="fbc-check fbc-check-opt">
+            <input type="checkbox" id="fbc-t-msafer" data-toggle="msafer">
+            <span class="fbc-checkbox-ui"></span>
+            <span class="fbc-check-text"><b>엠세이퍼 가입제한 <span class="fbc-tag">선택</span></b>
+              <small>한국정보통신진흥협회 · 이동전화 신규 개통·번호이동·기기변경·명의변경 사전 차단(이동통신3사·알뜰폰)</small>
+            </span>
+          </label>
+        </fieldset>
 
-    <h3 class="fbc-h3">선택 조합의 생활거래 영향</h3>
-    <div class="fbc-impacts" id="fbc-impacts"></div>
-    <p class="fbc-note" id="fbc-sim-note" aria-live="polite"></p>
-  </section>
+        <div id="fbc-banners" class="fbc-banners" aria-live="polite"></div>
 
-  <!-- ===== 2단: 신청·조회·해제 경로 판별기 ===== -->
-  <section class="fbc-card" aria-labelledby="fbc-h-guide">
-    <h2 id="fbc-h-guide"><span class="fbc-step">2</span>신청·조회·해제 경로 판별기</h2>
-    <p class="fbc-desc">1단에서 고른 서비스별로 <strong>어디서 신청하고, 어디서 조회하고, 어떻게 해제하는지</strong> 정리합니다. 해제가 <strong>영업점 대면 필수</strong>인지 <strong>온라인도 가능</strong>인지, 해제하면 언제부터 다시 쓸 수 있는지 함께 표시합니다.</p>
-    <p class="fbc-pathnote" id="fbc-guide-note">1단에서 서비스를 선택하면 선택한 서비스의 신청·조회·해제 경로가 여기에 정리됩니다.</p>
-    <div id="fbc-guide" class="fbc-guides"></div>
-  </section>
+    
+      </section>
 
-  <!-- ===== 2단 부속: 법정대리인 위임서류 체크리스트 ===== -->
-  <section class="fbc-card" aria-labelledby="fbc-h-agent">
-    <h2 id="fbc-h-agent"><span class="fbc-step">2</span>법정대리인 대리 신청·해제 서류 체크리스트</h2>
-    <p class="fbc-desc">본인 대신 <strong>법정대리인</strong>이 영업점에서 대리 신청·해제할 때 필요한 위임서류입니다. 금융위원회 오픈뱅킹 안심차단 Q&amp;A 기준으로 <strong>위임장, 인감증명서, 인감도장, 대리인 신분증 등</strong>이 필요합니다. 체크 상태는 이 브라우저에만 저장됩니다.</p>
-
-    <div class="fbc-progress-wrap">
-      <div class="fbc-progress-bar" role="progressbar" aria-label="대리인 서류 체크리스트 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="fbc-progress-bar"><span class="fbc-progress-fill" id="fbc-progress-fill"></span></div>
-      <span class="fbc-progress-text" id="fbc-progress-text">0 / 0 완료</span>
     </div>
 
-    <ul class="fbc-checklist" id="fbc-checklist"></ul>
+    <aside class="fbc-aside" id="fbc-aside" aria-label="선택 조합의 생활거래 영향">
 
-    <div class="fbc-actions">
-      <button type="button" class="fbc-btn" id="fbc-reset">체크 초기화</button>
+      <section class="fbc-card">
+        <div class="fbc-kicker">실시간 영향</div>
+      <h3 class="fbc-h3">선택 조합의 생활거래 영향</h3>
+          <div class="fbc-impacts" id="fbc-impacts"></div>
+          <p class="fbc-note" id="fbc-sim-note" aria-live="polite"></p>
+      </section>
+
+    </aside>
+  </div>
+
+    <!-- ===== 2단: 신청·조회·해제 경로 판별기 ===== -->
+    <section class="fbc-card" aria-labelledby="fbc-h-guide">
+      <h2 id="fbc-h-guide"><span class="fbc-step">02</span>신청·조회·해제 경로 판별기</h2>
+      <p class="fbc-desc">1단에서 고른 서비스별로 <strong>어디서 신청하고, 어디서 조회하고, 어떻게 해제하는지</strong> 정리합니다. 해제가 <strong>영업점 대면 필수</strong>인지 <strong>온라인도 가능</strong>인지, 해제하면 언제부터 다시 쓸 수 있는지 함께 표시합니다.</p>
+      <p class="fbc-pathnote" id="fbc-guide-note">1단에서 서비스를 선택하면 선택한 서비스의 신청·조회·해제 경로가 여기에 정리됩니다.</p>
+      <div id="fbc-guide" class="fbc-guides"></div>
+    </section>
+
+    <!-- ===== 2단 부속: 법정대리인 위임서류 체크리스트 ===== -->
+    <section class="fbc-card" aria-labelledby="fbc-h-agent">
+      <h2 id="fbc-h-agent"><span class="fbc-step">03</span>법정대리인 대리 신청·해제 서류 체크리스트</h2>
+      <p class="fbc-desc">본인 대신 <strong>법정대리인</strong>이 영업점에서 대리 신청·해제할 때 필요한 위임서류입니다. 금융위원회 오픈뱅킹 안심차단 Q&amp;A 기준으로 <strong>위임장, 인감증명서, 인감도장, 대리인 신분증 등</strong>이 필요합니다. 체크 상태는 이 브라우저에만 저장됩니다.</p>
+
+      <div class="fbc-progress-wrap">
+        <div class="fbc-progress-bar" role="progressbar" aria-label="대리인 서류 체크리스트 진행률" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="fbc-progress-bar"><span class="fbc-progress-fill" id="fbc-progress-fill"></span></div>
+        <span class="fbc-progress-text" id="fbc-progress-text">0 / 0 완료</span>
+      </div>
+
+      <ul class="fbc-checklist" id="fbc-checklist"></ul>
+
+      <div class="fbc-actions">
+        <button type="button" class="fbc-btn" id="fbc-reset">체크 초기화</button>
+      </div>
+      <p class="fbc-toast" id="fbc-toast" role="status" aria-live="polite"></p>
+      <p class="fbc-checklist-note">대리 신청·해제는 영업점 대면만 가능하며, 금융회사에 따라 추가 서류를 요청할 수 있습니다. 개인정보노출자 등록과 엠세이퍼 가입제한은 명의자 본인인증 방식이라 대리 절차가 다를 수 있으니 방문 전에 확인하세요.</p>
+    </section>
+
+    <!-- ===== 사기 문자 자가 점검 ===== -->
+    <section class="fbc-card" aria-labelledby="fbc-h-scam">
+      <h2 id="fbc-h-scam"><span class="fbc-step">04</span>사기 문자·전화 자가 점검</h2>
+      <p class="fbc-desc">최근 받은 문자·전화에서 아래 요구가 있었다면 체크하세요. 하나라도 해당하면 <strong>송금·앱 설치를 멈추고</strong> 바로 확인해야 합니다.</p>
+
+      <fieldset class="fbc-fieldset">
+        <legend>해당하는 항목 체크</legend>
+
+        <label class="fbc-check">
+          <input type="checkbox" id="fbc-scam-url" data-scam="scam-url">
+          <span class="fbc-checkbox-ui"></span>
+          <span class="fbc-check-text"><b>문자에 있는 인터넷 주소(URL)를 눌렀다</b>
+            <small>금융회사·금융당국은 개인정보 유출 안내나 피해보상 등 어떠한 이유로도 URL을 보내지 않습니다.</small>
+          </span>
+        </label>
+
+        <label class="fbc-check">
+          <input type="checkbox" id="fbc-scam-remote" data-scam="scam-remote">
+          <span class="fbc-checkbox-ui"></span>
+          <span class="fbc-check-text"><b>원격제어·앱 설치를 요구받았다</b>
+            <small>대출 상담을 가장하며 앱 설치를 요구하거나 화면을 함께 보자고 원격제어 앱을 깔라고 하면 사기입니다.</small>
+          </span>
+        </label>
+
+        <label class="fbc-check">
+          <input type="checkbox" id="fbc-scam-money" data-scam="scam-money">
+          <span class="fbc-checkbox-ui"></span>
+          <span class="fbc-check-text"><b>선입금·기존 대출 상환·자금 이체를 요구받았다</b>
+            <small>대출을 이유로 선입금·기존 대출 상환·특정 계좌 이체를 요구하면 사기입니다. 비밀번호·인증번호도 요구하지 않습니다.</small>
+          </span>
+        </label>
+      </fieldset>
+
+      <div id="fbc-scam-verdict" class="fbc-verdict" role="status" aria-live="polite">
+        <div class="fbc-verdict-label"><span class="fbc-vdot"></span><span id="fbc-scam-label">해당하는 항목을 체크하면 결과가 표시됩니다</span></div>
+        <p class="fbc-verdict-detail" id="fbc-scam-detail">아직 체크한 항목이 없습니다.</p>
+      </div>
+
+      <h3 class="fbc-h3 fbc-h3-em">긴급 번호</h3>
+      <div class="fbc-emergency">
+        <a class="fbc-em" href="tel:1394">
+          <span class="fbc-em-num">1394</span>
+          <span class="fbc-em-body"><span class="fbc-em-name">경찰청 전기통신금융사기 통합대응단</span><span class="fbc-em-desc">보이스피싱·스미싱 의심 상담</span></span>
+        </a>
+        <a class="fbc-em" href="tel:112">
+          <span class="fbc-em-num">112</span>
+          <span class="fbc-em-body"><span class="fbc-em-name">경찰</span><span class="fbc-em-desc">실제 금전 피해 발생 시 신고·지급정지 요청</span></span>
+        </a>
+        <a class="fbc-em" href="tel:1332">
+          <span class="fbc-em-num">1332</span>
+          <span class="fbc-em-body"><span class="fbc-em-name">금융감독원 콜센터</span><span class="fbc-em-desc">금융회사·개인정보노출자·안심차단 상담</span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== 면책 및 출처 ===== -->
+    <section class="fbc-disclaimer" aria-labelledby="fbc-h-disc">
+      <h2 id="fbc-h-disc">면책 및 참고 안내</h2>
+      <ul>
+        <li>이 도구의 판정은 선택한 조합을 공개 자료 기준으로 정리한 <strong>참고용 안내</strong>이며 법적 효력이 없습니다. 실제 차단 범위·해제 절차·처리 시간은 거래 금융회사, 금융결제원, 금융감독원 안내에 따릅니다.</li>
+        <li><strong>금융거래 안심차단 3종</strong>은 여신거래(2024-08-23 시행), 비대면 계좌개설(2025-03-12 시행), 오픈뱅킹(2025-11-14 시행) 순으로 시행되었습니다. 신청은 거래 금융회사 영업점·어카운트인포(payinfo.or.kr)·은행 모바일앱 등으로 하고, 해제는 영업점 방문 대면 본인 확인으로만 됩니다. 해제하면 실시간으로 처리되어 곧바로 다시 이용할 수 있습니다.</li>
+        <li><strong>오픈뱅킹 안심차단</strong>은 오픈뱅킹에 등록된 3,608개 금융회사(은행·증권사·저축은행·상호금융 단위조합 등)가 참여하며, 만 19세 이상 내국인 개인만 가입할 수 있습니다(개인사업자·외국인·미성년자·사망자 가입 불가). 가입하면 해당 금융회사가 연 1회 가입사실을 통지합니다. 오픈뱅킹을 이용하는 간편결제·지역사랑상품권 구매 등이 중단될 수 있습니다.</li>
+        <li><strong>개인정보노출자 사고예방시스템</strong>(금융감독원 파인, pd.fss.or.kr)은 등록 정보를 금융회사에 실시간 전파(최소 30초~최대 1시간 주기, 일부 기관 지연 가능)하며, 전파기관 목록에 없는 금융회사에는 반영되지 않습니다. 신규 계좌개설·신용카드 발급·휴대전화 단말기 할부구입 보증보험·오픈뱅킹 등 일부 거래가 제한되거나 본인확인 강화 절차가 생길 수 있고, 무조건 전면 거절로 보기는 어렵습니다. 등록·해제 모두 온라인 또는 영업점에서 할 수 있으며, 등록해제 기록은 1년간 보존됩니다.</li>
+        <li><strong>엠세이퍼(Msafer)</strong>는 전기통신사업법 제32조의6에 따른 무료 명의도용방지서비스(한국정보통신진흥협회 운영)입니다. 가입제한은 이동통신3사·알뜰폰(MVNO)의 이동전화 개통(신규·번호이동·기기변경·명의변경)을 사전 차단하며, 신청·해제는 09:00~22:00에 온라인 또는 통신사 지점에서 할 수 있습니다.</li>
+        <li>2026년 8월 말 기준 안심차단서비스 가입자는 약 700만 명(중복 가입 포함)입니다. 보이스피싱·스미싱 의심 상담은 경찰청 전기통신금융사기 통합대응단(1394), 실제 금전 피해 발생 시에는 112 또는 금융회사 콜센터에 지급정지를 요청하세요.</li>
+        <li>법정대리인 대리 신청·해제는 영업점 대면 채널로 가능하며 위임장·인감증명서·인감도장·대리인 신분증 등 위임서류가 필요합니다(금융위 Q&amp;A). 금융회사에 따라 추가 서류를 요청할 수 있습니다.</li>
+        <li>선택한 조합·자가 점검 입력값은 어느 서버로도 전송·저장되지 않으며 브라우저 안에서만 처리됩니다. 대리인 서류 체크리스트 상태만 이 기기의 브라우저 저장소(localStorage)에 저장됩니다. (페이지 방문 통계용 Cloudflare Web Analytics 비콘만 익명으로 전송됩니다.)</li>
+        <li>이 도구는 금융회사·공공기관과 무관한 참고 도구이며, 공식 신청·조회는 아래 공식 누리집에서 하세요.</li>
+      </ul>
+      <h2>공식 출처</h2>
+      <ul class="fbc-src">
+        <li><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=D010030000&amp;nttId=12560" target="_blank" rel="noopener noreferrer">개인정보보호위원회 보도참고 (2026-10-06) — 최근 금융권 개인정보 유출사고에 따른 보이스피싱·스미싱 등 피해에 주의하세요</a></li>
+        <li><a href="https://fsc.go.kr/no010101/85644" target="_blank" rel="noopener noreferrer">금융위원회 보도자료 (2025-11-14) — 오픈뱅킹 안심차단서비스로 예방하세요</a></li>
+        <li><a href="https://fsc.go.kr/po020201/85645" target="_blank" rel="noopener noreferrer">금융위원회 Q&amp;A (2025-11-14) — 오픈뱅킹 안심차단서비스 관련 Q&amp;A</a></li>
+        <li><a href="https://www.payinfo.or.kr" target="_blank" rel="noopener noreferrer">어카운트인포(금융결제원) — 안심차단 신청·조회</a></li>
+        <li><a href="https://pd.fss.or.kr" target="_blank" rel="noopener noreferrer">개인정보노출자 사고예방시스템(금융감독원 파인)</a></li>
+        <li><a href="https://www.msafer.or.kr" target="_blank" rel="noopener noreferrer">엠세이퍼(Msafer) — 명의도용방지서비스</a></li>
+      </ul>
+      <p class="fbc-meta">근거: 개인정보보호위원회 보도참고(2026-10-06) / 금융위원회 보도자료·Q&amp;A(2025-11-14) / 개인정보노출자 사고예방시스템 유의사항(pd.fss.or.kr) / 엠세이퍼 안내(msafer.or.kr) / 2027-01 기준</p>
+    </section>
+
+  <div class="fbc-mbar" id="fbc-mbar" role="region" aria-label="실시간 요약">
+    <div class="fbc-mbar-info">
+      <span class="fbc-mbar-label" id="fbc-mbar-label">안심차단 조합</span>
+      <span class="fbc-mbar-value" id="fbc-mbar-value">선택 없음</span>
     </div>
-    <p class="fbc-toast" id="fbc-toast" role="status" aria-live="polite"></p>
-    <p class="fbc-checklist-note">대리 신청·해제는 영업점 대면만 가능하며, 금융회사에 따라 추가 서류를 요청할 수 있습니다. 개인정보노출자 등록과 엠세이퍼 가입제한은 명의자 본인인증 방식이라 대리 절차가 다를 수 있으니 방문 전에 확인하세요.</p>
-  </section>
-
-  <!-- ===== 사기 문자 자가 점검 ===== -->
-  <section class="fbc-card" aria-labelledby="fbc-h-scam">
-    <h2 id="fbc-h-scam"><span class="fbc-step">3</span>사기 문자·전화 자가 점검</h2>
-    <p class="fbc-desc">최근 받은 문자·전화에서 아래 요구가 있었다면 체크하세요. 하나라도 해당하면 <strong>송금·앱 설치를 멈추고</strong> 바로 확인해야 합니다.</p>
-
-    <fieldset class="fbc-fieldset">
-      <legend>해당하는 항목 체크</legend>
-
-      <label class="fbc-check">
-        <input type="checkbox" id="fbc-scam-url" data-scam="scam-url">
-        <span class="fbc-checkbox-ui"></span>
-        <span class="fbc-check-text"><b>문자에 있는 인터넷 주소(URL)를 눌렀다</b>
-          <small>금융회사·금융당국은 개인정보 유출 안내나 피해보상 등 어떠한 이유로도 URL을 보내지 않습니다.</small>
-        </span>
-      </label>
-
-      <label class="fbc-check">
-        <input type="checkbox" id="fbc-scam-remote" data-scam="scam-remote">
-        <span class="fbc-checkbox-ui"></span>
-        <span class="fbc-check-text"><b>원격제어·앱 설치를 요구받았다</b>
-          <small>대출 상담을 가장하며 앱 설치를 요구하거나 화면을 함께 보자고 원격제어 앱을 깔라고 하면 사기입니다.</small>
-        </span>
-      </label>
-
-      <label class="fbc-check">
-        <input type="checkbox" id="fbc-scam-money" data-scam="scam-money">
-        <span class="fbc-checkbox-ui"></span>
-        <span class="fbc-check-text"><b>선입금·기존 대출 상환·자금 이체를 요구받았다</b>
-          <small>대출을 이유로 선입금·기존 대출 상환·특정 계좌 이체를 요구하면 사기입니다. 비밀번호·인증번호도 요구하지 않습니다.</small>
-        </span>
-      </label>
-    </fieldset>
-
-    <div id="fbc-scam-verdict" class="fbc-verdict" role="status" aria-live="polite">
-      <div class="fbc-verdict-label"><span class="fbc-vdot"></span><span id="fbc-scam-label">해당하는 항목을 체크하면 결과가 표시됩니다</span></div>
-      <p class="fbc-verdict-detail" id="fbc-scam-detail">아직 체크한 항목이 없습니다.</p>
-    </div>
-
-    <h3 class="fbc-h3 fbc-h3-em">긴급 번호</h3>
-    <div class="fbc-emergency">
-      <a class="fbc-em" href="tel:1394">
-        <span class="fbc-em-num">1394</span>
-        <span class="fbc-em-body"><span class="fbc-em-name">경찰청 전기통신금융사기 통합대응단</span><span class="fbc-em-desc">보이스피싱·스미싱 의심 상담</span></span>
-      </a>
-      <a class="fbc-em" href="tel:112">
-        <span class="fbc-em-num">112</span>
-        <span class="fbc-em-body"><span class="fbc-em-name">경찰</span><span class="fbc-em-desc">실제 금전 피해 발생 시 신고·지급정지 요청</span></span>
-      </a>
-      <a class="fbc-em" href="tel:1332">
-        <span class="fbc-em-num">1332</span>
-        <span class="fbc-em-body"><span class="fbc-em-name">금융감독원 콜센터</span><span class="fbc-em-desc">금융회사·개인정보노출자·안심차단 상담</span></span>
-      </a>
-    </div>
-  </section>
-
-  <!-- ===== 면책 및 출처 ===== -->
-  <section class="fbc-disclaimer" aria-labelledby="fbc-h-disc">
-    <h2 id="fbc-h-disc">면책 및 참고 안내</h2>
-    <ul>
-      <li>이 도구의 판정은 선택한 조합을 공개 자료 기준으로 정리한 <strong>참고용 안내</strong>이며 법적 효력이 없습니다. 실제 차단 범위·해제 절차·처리 시간은 거래 금융회사, 금융결제원, 금융감독원 안내에 따릅니다.</li>
-      <li><strong>금융거래 안심차단 3종</strong>은 여신거래(2024-08-23 시행), 비대면 계좌개설(2025-03-12 시행), 오픈뱅킹(2025-11-14 시행) 순으로 시행되었습니다. 신청은 거래 금융회사 영업점·어카운트인포(payinfo.or.kr)·은행 모바일앱 등으로 하고, 해제는 영업점 방문 대면 본인 확인으로만 됩니다. 해제하면 실시간으로 처리되어 곧바로 다시 이용할 수 있습니다.</li>
-      <li><strong>오픈뱅킹 안심차단</strong>은 오픈뱅킹에 등록된 3,608개 금융회사(은행·증권사·저축은행·상호금융 단위조합 등)가 참여하며, 만 19세 이상 내국인 개인만 가입할 수 있습니다(개인사업자·외국인·미성년자·사망자 가입 불가). 가입하면 해당 금융회사가 연 1회 가입사실을 통지합니다. 오픈뱅킹을 이용하는 간편결제·지역사랑상품권 구매 등이 중단될 수 있습니다.</li>
-      <li><strong>개인정보노출자 사고예방시스템</strong>(금융감독원 파인, pd.fss.or.kr)은 등록 정보를 금융회사에 실시간 전파(최소 30초~최대 1시간 주기, 일부 기관 지연 가능)하며, 전파기관 목록에 없는 금융회사에는 반영되지 않습니다. 신규 계좌개설·신용카드 발급·휴대전화 단말기 할부구입 보증보험·오픈뱅킹 등 일부 거래가 제한되거나 본인확인 강화 절차가 생길 수 있고, 무조건 전면 거절로 보기는 어렵습니다. 등록·해제 모두 온라인 또는 영업점에서 할 수 있으며, 등록해제 기록은 1년간 보존됩니다.</li>
-      <li><strong>엠세이퍼(Msafer)</strong>는 전기통신사업법 제32조의6에 따른 무료 명의도용방지서비스(한국정보통신진흥협회 운영)입니다. 가입제한은 이동통신3사·알뜰폰(MVNO)의 이동전화 개통(신규·번호이동·기기변경·명의변경)을 사전 차단하며, 신청·해제는 09:00~22:00에 온라인 또는 통신사 지점에서 할 수 있습니다.</li>
-      <li>2026년 8월 말 기준 안심차단서비스 가입자는 약 700만 명(중복 가입 포함)입니다. 보이스피싱·스미싱 의심 상담은 경찰청 전기통신금융사기 통합대응단(1394), 실제 금전 피해 발생 시에는 112 또는 금융회사 콜센터에 지급정지를 요청하세요.</li>
-      <li>법정대리인 대리 신청·해제는 영업점 대면 채널로 가능하며 위임장·인감증명서·인감도장·대리인 신분증 등 위임서류가 필요합니다(금융위 Q&amp;A). 금융회사에 따라 추가 서류를 요청할 수 있습니다.</li>
-      <li>선택한 조합·자가 점검 입력값은 어느 서버로도 전송·저장되지 않으며 브라우저 안에서만 처리됩니다. 대리인 서류 체크리스트 상태만 이 기기의 브라우저 저장소(localStorage)에 저장됩니다. (페이지 방문 통계용 Cloudflare Web Analytics 비콘만 익명으로 전송됩니다.)</li>
-      <li>이 도구는 금융회사·공공기관과 무관한 참고 도구이며, 공식 신청·조회는 아래 공식 누리집에서 하세요.</li>
-    </ul>
-    <h2>공식 출처</h2>
-    <ul class="fbc-src">
-      <li><a href="https://pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;mCode=D010030000&amp;nttId=12560" target="_blank" rel="noopener noreferrer">개인정보보호위원회 보도참고 (2026-10-06) — 최근 금융권 개인정보 유출사고에 따른 보이스피싱·스미싱 등 피해에 주의하세요</a></li>
-      <li><a href="https://fsc.go.kr/no010101/85644" target="_blank" rel="noopener noreferrer">금융위원회 보도자료 (2025-11-14) — 오픈뱅킹 안심차단서비스로 예방하세요</a></li>
-      <li><a href="https://fsc.go.kr/po020201/85645" target="_blank" rel="noopener noreferrer">금융위원회 Q&amp;A (2025-11-14) — 오픈뱅킹 안심차단서비스 관련 Q&amp;A</a></li>
-      <li><a href="https://www.payinfo.or.kr" target="_blank" rel="noopener noreferrer">어카운트인포(금융결제원) — 안심차단 신청·조회</a></li>
-      <li><a href="https://pd.fss.or.kr" target="_blank" rel="noopener noreferrer">개인정보노출자 사고예방시스템(금융감독원 파인)</a></li>
-      <li><a href="https://www.msafer.or.kr" target="_blank" rel="noopener noreferrer">엠세이퍼(Msafer) — 명의도용방지서비스</a></li>
-    </ul>
-    <p class="fbc-meta">근거: 개인정보보호위원회 보도참고(2026-10-06) / 금융위원회 보도자료·Q&amp;A(2025-11-14) / 개인정보노출자 사고예방시스템 유의사항(pd.fss.or.kr) / 엠세이퍼 안내(msafer.or.kr) / 2027-01 기준</p>
-  </section>
+    <button type="button" class="fbc-mbar-btn" id="fbc-mbar-btn">영향 보기</button>
+  </div>
 
 </div>
 
@@ -1011,6 +1171,15 @@ window.FinBlockCore = (function () {
     if (detail) detail.textContent = res.detail;
   }
 
+  function updateBar(ev) {
+    var label = $('fbc-mbar-label'), value = $('fbc-mbar-value');
+    if (!label || !value) return;
+    var n = ev && ev.activeCount ? ev.activeCount : 0;
+    label.textContent = '안심차단 조합';
+    value.textContent = n ? n + '개 항목 적용' : '선택 없음';
+    value.className = 'fbc-mbar-value' + (n ? '' : ' fbc-mbar-text');
+  }
+
   function render() {
     var todayEl = $('fbc-today');
     if (todayEl) {
@@ -1032,6 +1201,7 @@ window.FinBlockCore = (function () {
     var pn = $('fbc-preset-note');
     if (pn) pn.textContent = presetNoteText();
     syncPresetButtons();
+    updateBar(ev);
   }
 
   function applySelection(next, preset) {
@@ -1110,6 +1280,14 @@ window.FinBlockCore = (function () {
     toastTimer = setTimeout(function () {
       if (el) el.textContent = '';
     }, 3200);
+  }
+
+  var mbarBtn = $('fbc-mbar-btn');
+  if (mbarBtn) {
+    mbarBtn.addEventListener('click', function () {
+      var target = $('fbc-impacts') || $('fbc-aside');
+      if (target && target.scrollIntoView) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
   }
 
   renderChecklist();
